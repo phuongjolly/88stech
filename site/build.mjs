@@ -140,22 +140,23 @@ ${langMenu}
 <div><h3>${u("contact")}</h3><ul><li><a href="mailto:${company.email}">${company.email}</a></li></ul></div>
 </div><div class="wrap copy">© 2026 ${esc(company.name)}</div></footer>
 <script>document.querySelectorAll('[data-setlang]').forEach(a=>a.addEventListener('click',()=>{try{localStorage.setItem('lang',a.dataset.setlang)}catch(e){}}));
-(function(w,d){var loaded=false;function go(){if(loaded)return;loaded=true;w.dataLayer=w.dataLayer||[];function gtag(){w.dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-TB140GED1R');w.dataLayer.push({'gtm.start':Date.now(),event:'gtm.js'});['https://www.googletagmanager.com/gtm.js?id=GTM-K93V6LJG','https://www.googletagmanager.com/gtag/js?id=G-TB140GED1R'].forEach(function(u){var s=d.createElement('script');s.async=true;s.src=u;d.head.appendChild(s)})}['pointerdown','keydown','scroll','touchstart'].forEach(function(e){w.addEventListener(e,go,{once:true,passive:true})});w.addEventListener('load',function(){if('requestIdleCallback'in w)requestIdleCallback(go,{timeout:2000});else setTimeout(go,1500)},{once:true})})(window,document);</script>
+(function(w,d){var loaded=false;function go(){if(loaded)return;loaded=true;w.dataLayer=w.dataLayer||[];function gtag(){w.dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-TB140GED1R');w.dataLayer.push({'gtm.start':Date.now(),event:'gtm.js'});['https://www.googletagmanager.com/gtm.js?id=GTM-K93V6LJG','https://www.googletagmanager.com/gtag/js?id=G-TB140GED1R'].forEach(function(u){var s=d.createElement('script');s.async=true;s.src=u;d.head.appendChild(s)})}['pointerdown','keydown','scroll','touchstart'].forEach(function(e){w.addEventListener(e,go,{once:true,passive:true})});w.addEventListener('load',function(){setTimeout(go,4500)},{once:true})})(window,document);</script>
 </body></html>`;
 
   const shotAlt = (a, i) => esc(`${nm(a)} – screenshot ${i + 1}`);
-  const shotH = (a, sm) => (a.slug === "zhong" ? (sm ? 640 : 960) : (sm ? 782 : 1174));
+  const shotW = (sm) => (sm ? 240 : 540);
+  const shotH = (a, sm) => (a.slug === "zhong" ? (sm ? 427 : 960) : (sm ? 521 : 1174));
 
   if (!app) {
     const fanApps = apps.filter((a) => imgs[a.slug].shotsSm[0]);
-    const fan = fanApps.map((a, i) => `<a class="fanphone" href="${a.slug}.html" style="--d:${i - (fanApps.length - 1) / 2};--c:${a.color}"><img src="${img(a, imgs[a.slug].shotsSm[0])}" alt="${shotAlt(a, 0)}" width="360" height="${shotH(a, true)}"${i === 0 ? ' fetchpriority="high"' : ' decoding="async"'}></a>`).join("");
+    const fan = fanApps.map((a, i) => `<a class="fanphone" href="${a.slug}.html" style="--d:${i - (fanApps.length - 1) / 2};--c:${a.color}"><img src="${img(a, imgs[a.slug].shotsSm[0])}" alt="${shotAlt(a, 0)}" width="${shotW(true)}" height="${shotH(a, true)}"${i === 0 || i === fanApps.length - 1 ? ' fetchpriority="high"' : ""}></a>`).join("");
     const card = (a) => {
       const im = imgs[a.slug];
       return `<article class="card" style="--ar:${a.ar || "9/19.5"};--c:${a.color};--soft:${a.soft};--deep:${a.deep}">
 <a class="cardhead" href="${a.slug}.html">${im.icon ? `<img class="icon" src="${img(a, im.icon)}" alt="${esc(nm(a) + " icon")}" width="84" height="84" loading="lazy" decoding="async">` : ""}
 <div><h3>${tx(a.name)}</h3><p class="kind">${tx(a.kind)} · ${tx(a.platforms)}</p></div></a>
 <p class="tag">${tx(a.tagline)}</p>
-<a class="strip" href="${a.slug}.html">${im.shotsSm.slice(0, 3).map((f, i) => `<img src="${img(a, f)}" alt="${shotAlt(a, i)}" width="360" height="${shotH(a, true)}" loading="lazy" decoding="async">`).join("")}</a>
+<a class="strip" href="${a.slug}.html">${im.shotsSm.slice(0, 3).map((f, i) => `<img src="${img(a, f)}" alt="${shotAlt(a, i)}" width="${shotW(true)}" height="${shotH(a, true)}" loading="lazy" decoding="async">`).join("")}</a>
 <div class="cardfoot">${storeBtns(a)}<a class="more" href="${a.slug}.html">${u("details")} →</a></div></article>`;
     };
     const learn = apps.filter((a) => ["zhong", "momo-hsk"].includes(a.slug));
