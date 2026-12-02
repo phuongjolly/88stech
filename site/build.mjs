@@ -12,7 +12,7 @@ const ui = Object.fromEntries(Object.keys(ui1).map((k) => [k, { ...ui1[k], ...(u
 const appText = Object.fromEntries(Object.keys(at1).map((s) => {
   const a = at1[s], b = appText2[s] || {}, c = appText3[s] || {};
   const o = {};
-  for (const k of ["name", "short", "kind", "tagline", "badge"]) o[k] = { ...(a[k] || {}), ...(b[k] || {}), ...(c[k] || {}) };
+  for (const k of ["name", "short", "kind", "tagline", "badge"]) if (a[k] || b[k] || c[k]) o[k] = { ...(a[k] || {}), ...(b[k] || {}), ...(c[k] || {}) };
   o.features = a.features.map((f, i) => ({ ...f, ...((b.features || [])[i] || {}), ...((c.features || [])[i] || {}) }));
   return [s, o];
 }));
