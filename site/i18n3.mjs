@@ -29,6 +29,7 @@ export const ui3 = {
 
 export const appText3 = {
   zhong: {
+    badge: { ms: "Terlaris · +200% jualan bulan lepas", fil: "Best Seller · +200% benta noong nakaraang buwan" },
     name: { ms: "Zhong: Papan Kekunci Pinyin Cina", fil: "Zhong: Chinese Pinyin Keyboard" },
     short: { ms: "Papan Kekunci Zhong", fil: "Zhong Keyboard" },
     kind: { ms: "Papan kekunci · Pendidikan", fil: "Keyboard · Edukasyon" },

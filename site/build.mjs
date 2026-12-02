@@ -12,7 +12,7 @@ const ui = Object.fromEntries(Object.keys(ui1).map((k) => [k, { ...ui1[k], ...(u
 const appText = Object.fromEntries(Object.keys(at1).map((s) => {
   const a = at1[s], b = appText2[s] || {}, c = appText3[s] || {};
   const o = {};
-  for (const k of ["name", "short", "kind", "tagline"]) o[k] = { ...a[k], ...(b[k] || {}), ...(c[k] || {}) };
+  for (const k of ["name", "short", "kind", "tagline", "badge"]) o[k] = { ...(a[k] || {}), ...(b[k] || {}), ...(c[k] || {}) };
   o.features = a.features.map((f, i) => ({ ...f, ...((b.features || [])[i] || {}), ...((c.features || [])[i] || {}) }));
   return [s, o];
 }));
@@ -29,7 +29,7 @@ const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&
 const apps = baseApps.map((a) => {
   const x = appText[a.slug] || {};
   const m = { ...a };
-  for (const k of ["name", "short", "kind", "tagline"]) m[k] = { ...a[k], ...(x[k] || {}) };
+  for (const k of ["name", "short", "kind", "tagline", "badge"]) if (a[k] || x[k]) m[k] = { ...(a[k] || {}), ...(x[k] || {}) };
   m.features = a.features.map((f, i) => ({ ...f, ...((x.features || [])[i] || {}) }));
   return m;
 });
@@ -153,6 +153,7 @@ ${langMenu}
     const card = (a) => {
       const im = imgs[a.slug];
       return `<article class="card" style="--ar:${a.ar || "9/19.5"};--c:${a.color};--soft:${a.soft};--deep:${a.deep}">
+${a.badge ? `<span class="badge">${tx(a.badge)}</span>` : ""}
 <a class="cardhead" href="${a.slug}.html">${im.icon ? `<img class="icon" src="${img(a, im.icon)}" alt="${esc(nm(a) + " icon")}" width="84" height="84" loading="lazy" decoding="async">` : ""}
 <div><h3>${tx(a.name)}</h3><p class="kind">${tx(a.kind)} · ${tx(a.platforms)}</p></div></a>
 <p class="tag">${tx(a.tagline)}</p>
@@ -178,7 +179,7 @@ ${langMenu}
 <section class="apphero band"><div class="wrap">
 <a class="back" href="index.html">← ${u("allApps")}</a>
 <div class="apphead">${im.icon ? `<img class="icon xl" src="${img(a, im.icon)}" alt="${esc(nm(a) + " icon")}" width="128" height="128" fetchpriority="high">` : ""}
-<div><p class="kind">${tx(a.kind)}</p><h1>${tx(a.name)}</h1><p class="lead">${tx(a.tagline)}</p>
+<div>${a.badge ? `<span class="badge">${tx(a.badge)}</span>` : ""}<p class="kind">${tx(a.kind)}</p><h1>${tx(a.name)}</h1><p class="lead">${tx(a.tagline)}</p>
 ${storeBtns(a, true)}<p class="plat">${u("free")} · ${tx(a.platforms)}</p></div></div></div>
 <div class="gallery" tabindex="0" aria-label="Screenshots">${im.shots.map((f, i) => `<img src="${img(a, f)}" alt="${shotAlt(a, i)}" width="540" height="${shotH(a, false)}"${i === 0 ? ' fetchpriority="high"' : ' loading="lazy" decoding="async"'}>`).join("")}</div>
 ${im.wide.length ? `<div class="gallery wide" tabindex="0" aria-label="Apple TV">${im.wide.map((f, i) => `<img src="${img(a, f)}" alt="${esc(`${nm(a)} – Apple TV ${i + 1}`)}" width="960" height="540" loading="lazy" decoding="async">`).join("")}</div>` : ""}
