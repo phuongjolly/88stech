@@ -47,8 +47,17 @@ for (const a of apps) {
   fs.mkdirSync(dst, { recursive: true });
   const files = fs.existsSync(src) ? fs.readdirSync(src).sort() : [];
   for (const f of files) fs.copyFileSync(path.join(src, f), path.join(dst, f));
-  imgs[a.slug] = { icon: files.find((f) => f.startsWith("icon")), shots: files.filter((f) => /^s\d+\./.test(f)), wide: files.filter((f) => /^w\d+\./.test(f)) };
+  imgs[a.slug] = {
+    icon: files.find((f) => f === "icon.webp") || files.find((f) => f.startsWith("icon.")),
+    iconSm: files.find((f) => f === "icon-sm.webp") || files.find((f) => f === "icon.webp") || files.find((f) => f.startsWith("icon.")),
+    iconOg: files.find((f) => f === "icon.jpg") || files.find((f) => f.startsWith("icon.")),
+    shots: files.filter((f) => /^s\d+\.webp$/.test(f)),
+    shotsSm: files.filter((f) => /^s\d+-sm\.webp$/.test(f)),
+    shotsOg: files.filter((f) => /^s\d+\.jpg$/.test(f)),
+    wide: files.filter((f) => /^w\d+\.webp$/.test(f)),
+  };
 }
+const css = fs.readFileSync(new URL("./style.css", import.meta.url), "utf8").replace(/\/\*[\s\S]*?\*\//g, "").trim();
 fs.copyFileSync(new URL("./style.css", import.meta.url), path.join(OUT, "style.css"));
 
 const dirOf = (l) => (l === DEFAULT ? "" : `${l}/`);
@@ -72,7 +81,7 @@ function render(L, page, app) {
 
   const title = app ? `${nm(app)} · 88's Technologies` : `88's Technologies · ${ui.heroTitle[L]}`;
   const desc = app ? (app.tagline[L] ?? app.tagline.en) : ui.heroLead[L];
-  const ogImg = app ? abs(app, imgs[app.slug].icon) : abs(apps[2], imgs[apps[2].slug].shots[0]);
+  const ogImg = app ? abs(app, imgs[app.slug].iconOg) : abs(apps[2], imgs[apps[2].slug].shotsOg[0]);
   const alts = LANGS.map(([l]) => `<link rel="alternate" hreflang="${hl(l)}" href="${urlOf(l, page)}">`).join("\n") + `\n<link rel="alternate" hreflang="x-default" href="${urlOf(DEFAULT, page)}">`;
   const org = { "@type": "Organization", name: company.name, url: SITE, email: company.email };
   const appLd = (a) => ({
@@ -80,7 +89,7 @@ function render(L, page, app) {
     operatingSystem: [a.ios && (a.tvOnly ? "tvOS" : "iOS"), a.android && "Android"].filter(Boolean).join(", "),
     applicationCategory: /game/i.test(a.kind.en) ? "GameApplication" : "EducationalApplication",
     offers: { "@type": "Offer", price: "0", priceCurrency: "USD" },
-    image: abs(a, imgs[a.slug].icon), screenshot: imgs[a.slug].shots.map((f) => abs(a, f)),
+    image: abs(a, imgs[a.slug].iconOg), screenshot: imgs[a.slug].shotsOg.map((f) => abs(a, f)),
     url: urlOf(L, `${a.slug}.html`), sameAs: [a.ios, a.android].filter(Boolean), inLanguage: hl(L),
     publisher: { "@type": "Organization", name: company.name, url: SITE },
   });
@@ -90,25 +99,11 @@ function render(L, page, app) {
 
   const langMenu = `<details class="lang"><summary aria-label="Language">${esc(LANGS.find(([l]) => l === L)[1])}</summary><ul>${LANGS.map(([l, n]) => `<li><a href="${up}${dirOf(l)}${page}" hreflang="${hl(l)}" lang="${hl(l)}" data-setlang="${l}"${l === L ? ' aria-current="true"' : ""}>${esc(n)}</a></li>`).join("")}</ul></details>`;
 
+  const fontsUrl = "https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:wght@400;600;700;800&display=swap";
   const head = `<!doctype html>
 <html lang="${hl(L)}">
 <head>
 <meta charset="utf-8">
-<!-- Google Tag Manager -->
-<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
-new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
-j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
-'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
-})(window,document,'script','dataLayer','GTM-K93V6LJG');</script>
-<!-- End Google Tag Manager -->
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-TB140GED1R"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'G-TB140GED1R');
-</script>
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="claude:viewport-fit-sides" content="cover">
 <title>${esc(title)}</title>
@@ -125,15 +120,13 @@ ${alts}
 <meta name="twitter:card" content="summary_large_image">
 ${app?.ios && !app.tvOnly ? `<meta name="apple-itunes-app" content="app-id=${app.ios.match(/id(\d+)/)[1]}">\n` : ""}<link rel="icon" href="${up}favicon.ico">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="${up}style.css">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="${fontsUrl}" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="${fontsUrl}"></noscript>
+<style>${css}</style>
 <script type="application/ld+json">${JSON.stringify(ld).replace(/</g, "\\u003c")}</script>
 ${L === DEFAULT && page === "index.html" ? `<script>try{var s=localStorage.getItem('lang'),nl=(navigator.language||'').toLowerCase(),n=/^zh-(tw|hk|mo|hant)/.test(nl)?'tw':nl.slice(0,2),ok=${JSON.stringify(LANGS.map(([l]) => l))};var t=s||(ok.indexOf(n)>=0?n:'en');if(t!=='en'&&!/bot|crawl|spider/i.test(navigator.userAgent))location.replace(t+'/')}catch(e){}</script>\n` : ""}</head>
-<body>
-<!-- Google Tag Manager (noscript) -->
-<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-K93V6LJG"
-height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
-<!-- End Google Tag Manager (noscript) -->`;
+<body>`;
 
   const nav = `<header class="top"><div class="wrap topin">
 <a class="logo" href="index.html"><span class="mark">88</span><span>88's Technologies</span></a>
@@ -146,21 +139,23 @@ ${langMenu}
 <div><h3>${u("apps")}</h3><ul>${apps.map((a) => `<li><a href="${a.slug}.html">${tx(a.short)}</a></li>`).join("")}</ul></div>
 <div><h3>${u("contact")}</h3><ul><li><a href="mailto:${company.email}">${company.email}</a></li></ul></div>
 </div><div class="wrap copy">© 2026 ${esc(company.name)}</div></footer>
-<script>{document.querySelectorAll('[data-setlang]').forEach(a=>a.addEventListener('click',()=>{try{localStorage.setItem('lang',a.dataset.setlang)}catch(e){}}))}</script>
+<script>document.querySelectorAll('[data-setlang]').forEach(a=>a.addEventListener('click',()=>{try{localStorage.setItem('lang',a.dataset.setlang)}catch(e){}}));
+(function(w,d){var loaded=false;function go(){if(loaded)return;loaded=true;w.dataLayer=w.dataLayer||[];function gtag(){w.dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-TB140GED1R');w.dataLayer.push({'gtm.start':Date.now(),event:'gtm.js'});['https://www.googletagmanager.com/gtm.js?id=GTM-K93V6LJG','https://www.googletagmanager.com/gtag/js?id=G-TB140GED1R'].forEach(function(u){var s=d.createElement('script');s.async=true;s.src=u;d.head.appendChild(s)})}['pointerdown','keydown','scroll','touchstart'].forEach(function(e){w.addEventListener(e,go,{once:true,passive:true})});w.addEventListener('load',function(){if('requestIdleCallback'in w)requestIdleCallback(go,{timeout:2000});else setTimeout(go,1500)},{once:true})})(window,document);</script>
 </body></html>`;
 
   const shotAlt = (a, i) => esc(`${nm(a)} – screenshot ${i + 1}`);
+  const shotH = (a, sm) => (a.slug === "zhong" ? (sm ? 640 : 960) : (sm ? 782 : 1174));
 
   if (!app) {
-    const fanApps = apps.filter((a) => imgs[a.slug].shots[0]);
-    const fan = fanApps.map((a, i) => `<a class="fanphone" href="${a.slug}.html" style="--d:${i - (fanApps.length - 1) / 2};--c:${a.color}"><img src="${img(a, imgs[a.slug].shots[0])}" alt="${shotAlt(a, 0)}"></a>`).join("");
+    const fanApps = apps.filter((a) => imgs[a.slug].shotsSm[0]);
+    const fan = fanApps.map((a, i) => `<a class="fanphone" href="${a.slug}.html" style="--d:${i - (fanApps.length - 1) / 2};--c:${a.color}"><img src="${img(a, imgs[a.slug].shotsSm[0])}" alt="${shotAlt(a, 0)}" width="360" height="${shotH(a, true)}"${i === 0 ? ' fetchpriority="high"' : ' decoding="async"'}></a>`).join("");
     const card = (a) => {
       const im = imgs[a.slug];
       return `<article class="card" style="--ar:${a.ar || "9/19.5"};--c:${a.color};--soft:${a.soft};--deep:${a.deep}">
-<a class="cardhead" href="${a.slug}.html">${im.icon ? `<img class="icon" src="${img(a, im.icon)}" alt="${esc(nm(a) + " icon")}" width="84" height="84">` : ""}
+<a class="cardhead" href="${a.slug}.html">${im.icon ? `<img class="icon" src="${img(a, im.icon)}" alt="${esc(nm(a) + " icon")}" width="84" height="84" loading="lazy" decoding="async">` : ""}
 <div><h3>${tx(a.name)}</h3><p class="kind">${tx(a.kind)} · ${tx(a.platforms)}</p></div></a>
 <p class="tag">${tx(a.tagline)}</p>
-<a class="strip" href="${a.slug}.html">${im.shots.slice(0, 3).map((f, i) => `<img src="${img(a, f)}" alt="${shotAlt(a, i)}" loading="lazy">`).join("")}</a>
+<a class="strip" href="${a.slug}.html">${im.shotsSm.slice(0, 3).map((f, i) => `<img src="${img(a, f)}" alt="${shotAlt(a, i)}" width="360" height="${shotH(a, true)}" loading="lazy" decoding="async">`).join("")}</a>
 <div class="cardfoot">${storeBtns(a)}<a class="more" href="${a.slug}.html">${u("details")} →</a></div></article>`;
     };
     const learn = apps.filter((a) => ["zhong", "momo-hsk"].includes(a.slug));
@@ -168,7 +163,7 @@ ${langMenu}
     return `${head}${nav}<main>
 <section class="hero band"><div class="wrap heroin"><div class="herotext">
 <h1>${u("heroTitle")}</h1><p class="lead">${u("heroLead")}</p>
-<div class="chips">${apps.map((a) => `<a class="chip" href="${a.slug}.html" style="--c:${a.color}">${imgs[a.slug].icon ? `<img src="${img(a, imgs[a.slug].icon)}" alt="">` : ""}${tx(a.short)}</a>`).join("")}</div>
+<div class="chips">${apps.map((a) => `<a class="chip" href="${a.slug}.html" style="--c:${a.color}">${imgs[a.slug].iconSm ? `<img src="${img(a, imgs[a.slug].iconSm)}" alt="" width="32" height="32" decoding="async">` : ""}${tx(a.short)}</a>`).join("")}</div>
 </div><div class="fan">${fan}</div></div></section>
 <section class="band"><div class="wrap">
 <h2>${u("learn")}</h2><div class="grid">${learn.map(card).join("")}</div>
@@ -181,11 +176,11 @@ ${langMenu}
 <main style="--ar:${a.ar || "9/19.5"};--c:${a.color};--soft:${a.soft};--deep:${a.deep}">
 <section class="apphero band"><div class="wrap">
 <a class="back" href="index.html">← ${u("allApps")}</a>
-<div class="apphead">${im.icon ? `<img class="icon xl" src="${img(a, im.icon)}" alt="${esc(nm(a) + " icon")}" width="128" height="128">` : ""}
+<div class="apphead">${im.icon ? `<img class="icon xl" src="${img(a, im.icon)}" alt="${esc(nm(a) + " icon")}" width="128" height="128" fetchpriority="high">` : ""}
 <div><p class="kind">${tx(a.kind)}</p><h1>${tx(a.name)}</h1><p class="lead">${tx(a.tagline)}</p>
 ${storeBtns(a, true)}<p class="plat">${u("free")} · ${tx(a.platforms)}</p></div></div></div>
-<div class="gallery" tabindex="0" aria-label="Screenshots">${im.shots.map((f, i) => `<img src="${img(a, f)}" alt="${shotAlt(a, i)}" loading="lazy">`).join("")}</div>
-${im.wide.length ? `<div class="gallery wide" tabindex="0" aria-label="Apple TV">${im.wide.map((f, i) => `<img src="${img(a, f)}" alt="${esc(`${nm(a)} – Apple TV ${i + 1}`)}" loading="lazy">`).join("")}</div>` : ""}
+<div class="gallery" tabindex="0" aria-label="Screenshots">${im.shots.map((f, i) => `<img src="${img(a, f)}" alt="${shotAlt(a, i)}" width="540" height="${shotH(a, false)}"${i === 0 ? ' fetchpriority="high"' : ' loading="lazy" decoding="async"'}>`).join("")}</div>
+${im.wide.length ? `<div class="gallery wide" tabindex="0" aria-label="Apple TV">${im.wide.map((f, i) => `<img src="${img(a, f)}" alt="${esc(`${nm(a)} – Apple TV ${i + 1}`)}" width="960" height="540" loading="lazy" decoding="async">`).join("")}</div>` : ""}
 </section>
 <section class="band"><div class="wrap">
 <h2>${u("inside")}</h2>
@@ -193,7 +188,7 @@ ${im.wide.length ? `<div class="gallery wide" tabindex="0" aria-label="Apple TV"
 <div class="cta"><div><h2>${esc((ui.getApp[L] ?? ui.getApp.en).replace("{x}", a.short[L] ?? a.short.en))}</h2><p>${u("freeDl")}</p></div>${storeBtns(a, true)}</div>
 </div></section>
 <section class="band others"><div class="wrap"><h2>${u("more")}</h2>
-<div class="otherrow">${apps.filter((o) => o !== a).map((o) => `<a class="other" href="${o.slug}.html" style="--c:${o.color};--soft:${o.soft}">${imgs[o.slug].icon ? `<img src="${img(o, imgs[o.slug].icon)}" alt="">` : ""}<span><b>${tx(o.short)}</b><small>${tx(o.kind)}</small></span></a>`).join("")}</div>
+<div class="otherrow">${apps.filter((o) => o !== a).map((o) => `<a class="other" href="${o.slug}.html" style="--c:${o.color};--soft:${o.soft}">${imgs[o.slug].iconSm ? `<img src="${img(o, imgs[o.slug].iconSm)}" alt="" width="52" height="52" loading="lazy" decoding="async">` : ""}<span><b>${tx(o.short)}</b><small>${tx(o.kind)}</small></span></a>`).join("")}</div>
 </div></section></main>${foot}`;
 }
 
