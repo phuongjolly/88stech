@@ -96,6 +96,7 @@ export const appText2 = {
     ]),
   },
   "meow-sort": {
+    badge: { tw: "iOS 版新登場", th: "iOS เปิดตัวใหม่", id: "Baru Rilis di iOS", fr: "Nouveau sur iOS", de: "Neu für iOS", pt: "Recém-lançado no iOS", ru: "Новинка на iOS", tr: "iOS'ta Yeni", it: "Appena uscito su iOS" },
     name: { tw: "Meow Sort：貓咪回家", th: "Meow Sort: เกมจัดแมวกลับบ้าน", id: "Meow Sort: Puzzle Kucing", fr: "Meow Sort : puzzle de chats", de: "Meow Sort: Katzen-Puzzle", pt: "Meow Sort: quebra-cabeça de gatos", ru: "Meow Sort: котики-головоломка", tr: "Meow Sort: Kedi Bulmacası", it: "Meow Sort: puzzle di gatti" },
     short: { tw: "Meow Sort", th: "Meow Sort", id: "Meow Sort", fr: "Meow Sort", de: "Meow Sort", pt: "Meow Sort", ru: "Meow Sort", tr: "Meow Sort", it: "Meow Sort" },
     kind: { tw: "益智遊戲", th: "เกมปริศนา", id: "Game puzzle", fr: "Jeu de réflexion", de: "Puzzlespiel", pt: "Jogo de quebra-cabeça", ru: "Головоломка", tr: "Bulmaca oyunu", it: "Gioco rompicapo" },

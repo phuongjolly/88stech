@@ -66,6 +66,7 @@ export const apps = [
   {
     slug: "meow-sort",
     color: "#3fa45b", soft: "#e4f5e4", deep: "#1d5a2c",
+    badge: { en: "iOS Just Launched", vi: "iOS vừa ra mắt" },
     name: { en: "Meow Sort: Cozy Cat Puzzle", vi: "Chung cư Mèo: Khóa & Mèo Ngủ" },
     short: { en: "Meow Sort", vi: "Meow Sort" },
     kind: { en: "Puzzle game", vi: "Game giải đố" },
@@ -73,9 +74,9 @@ export const apps = [
       en: "Unlock doors, wake sleepy cats and bring every kitty home to its cottage.",
       vi: "Mở cửa khóa, đánh thức mèo ngủ say và đưa từng bé mèo về đúng ngôi nhà.",
     },
-    ios: "https://apps.apple.com/app/id6818905138", tvOnly: true,
+    ios: "https://apps.apple.com/app/id6818905138",
     android: "https://play.google.com/store/apps/details?id=com.eightyeight.catsort",
-    platforms: { en: "Android, Apple TV", vi: "Android, Apple TV" },
+    platforms: { en: "iPhone, iPad, Android, Apple TV", vi: "iPhone, iPad, Android, Apple TV" },
     shape: "phone",
     features: [
       { en: ["Easy to play", "Tap a cottage and its cats stroll out. Fill each house with four cats of one breed."],

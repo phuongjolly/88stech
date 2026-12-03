@@ -34,6 +34,7 @@ const apps = baseApps.map((a) => {
   return m;
 });
 const platforms = {
+  "iPhone, iPad, Android, Apple TV": { zh: "iPhone、iPad、Android、Apple TV", tw: "iPhone、iPad、Android、Apple TV", ja: "iPhone・iPad・Android・Apple TV" },
   "iPhone, iPad, Android": { zh: "iPhone、iPad、Android", tw: "iPhone、iPad、Android", ja: "iPhone・iPad・Android" },
   "iPhone, iPad": { zh: "iPhone、iPad", tw: "iPhone、iPad", ja: "iPhone・iPad" },
   "Android, Apple TV": { zh: "Android、Apple TV", tw: "Android、Apple TV", ja: "Android・Apple TV" },

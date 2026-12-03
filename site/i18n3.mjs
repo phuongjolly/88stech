@@ -64,6 +64,7 @@ export const appText3 = {
     ],
   },
   "meow-sort": {
+    badge: { ms: "Baru Dilancarkan di iOS", fil: "Kakalaunch lang sa iOS" },
     name: { ms: "Meow Sort: Teka-teki Kucing", fil: "Meow Sort: Cozy Cat Puzzle" },
     short: { ms: "Meow Sort", fil: "Meow Sort" },
     kind: { ms: "Permainan teka-teki", fil: "Puzzle game" },

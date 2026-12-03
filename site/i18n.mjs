@@ -80,6 +80,7 @@ export const appText = {
     ],
   },
   "meow-sort": {
+    badge: { zh: "iOS 版新上线", ja: "iOS 版新登場", ko: "iOS 버전 출시", es: "Recién lanzado en iOS" },
     name: { zh: "Meow Sort：猫咪回家", ja: "Meow Sort：ねこ仕分けパズル", ko: "Meow Sort: 고양이 정리 퍼즐", es: "Meow Sort: puzle de gatitos" },
     short: { zh: "Meow Sort", ja: "Meow Sort", ko: "Meow Sort", es: "Meow Sort" },
     kind: { zh: "益智游戏", ja: "パズルゲーム", ko: "퍼즐 게임", es: "Juego de puzles" },
