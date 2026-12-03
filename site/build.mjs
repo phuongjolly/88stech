@@ -144,6 +144,7 @@ ${langMenu}
 </body></html>`;
 
   const shotAlt = (a, i) => esc(`${nm(a)} – screenshot ${i + 1}`);
+  const badgeHtml = (a) => a.badge ? `<span class="badge"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.6 5.3 5.9.9-4.3 4.1 1 5.9L12 15.4 6.8 18.2l1-5.9-4.3-4.1 5.9-.9z"/></svg>${tx(a.badge)}</span>` : "";
   const shotW = (sm) => (sm ? 240 : 540);
   const shotH = (a, sm) => (a.slug === "zhong" ? (sm ? 427 : 960) : (sm ? 521 : 1174));
 
@@ -153,7 +154,7 @@ ${langMenu}
     const card = (a) => {
       const im = imgs[a.slug];
       return `<article class="card" style="--ar:${a.ar || "9/19.5"};--c:${a.color};--soft:${a.soft};--deep:${a.deep}">
-${a.badge ? `<span class="badge">${tx(a.badge)}</span>` : ""}
+${badgeHtml(a)}
 <a class="cardhead" href="${a.slug}.html">${im.icon ? `<img class="icon" src="${img(a, im.icon)}" alt="${esc(nm(a) + " icon")}" width="84" height="84" loading="lazy" decoding="async">` : ""}
 <div><h3>${tx(a.name)}</h3><p class="kind">${tx(a.kind)} · ${tx(a.platforms)}</p></div></a>
 <p class="tag">${tx(a.tagline)}</p>
@@ -179,7 +180,7 @@ ${a.badge ? `<span class="badge">${tx(a.badge)}</span>` : ""}
 <section class="apphero band"><div class="wrap">
 <a class="back" href="index.html">← ${u("allApps")}</a>
 <div class="apphead">${im.icon ? `<img class="icon xl" src="${img(a, im.icon)}" alt="${esc(nm(a) + " icon")}" width="128" height="128" fetchpriority="high">` : ""}
-<div>${a.badge ? `<span class="badge">${tx(a.badge)}</span>` : ""}<p class="kind">${tx(a.kind)}</p><h1>${tx(a.name)}</h1><p class="lead">${tx(a.tagline)}</p>
+<div>${badgeHtml(a)}<p class="kind">${tx(a.kind)}</p><h1>${tx(a.name)}</h1><p class="lead">${tx(a.tagline)}</p>
 ${storeBtns(a, true)}<p class="plat">${u("free")} · ${tx(a.platforms)}</p></div></div></div>
 <div class="gallery" tabindex="0" aria-label="Screenshots">${im.shots.map((f, i) => `<img src="${img(a, f)}" alt="${shotAlt(a, i)}" width="540" height="${shotH(a, false)}"${i === 0 ? ' fetchpriority="high"' : ' loading="lazy" decoding="async"'}>`).join("")}</div>
 ${im.wide.length ? `<div class="gallery wide" tabindex="0" aria-label="Apple TV">${im.wide.map((f, i) => `<img src="${img(a, f)}" alt="${esc(`${nm(a)} – Apple TV ${i + 1}`)}" width="960" height="540" loading="lazy" decoding="async">`).join("")}</div>` : ""}

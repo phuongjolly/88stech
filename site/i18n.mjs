@@ -41,7 +41,7 @@ export const ui = {
 // per-app text in extra languages
 export const appText = {
   zhong: {
-    badge: { zh: "热销榜首 · 上月销量 +200%", ja: "ベストセラー · 先月売上 +200%", ko: "베스트셀러 · 지난달 판매 +200%", es: "Más vendido · +200% ventas el mes pasado" },
+    badge: { zh: "下载最多 · 上月销量 +200%", ja: "最多ダウンロード · 先月売上 +200%", ko: "최다 다운로드 · 지난달 판매 +200%", es: "Más descargado · +200% ventas el mes pasado" },
     name: { zh: "Zhong：中文拼音输入法", ja: "Zhong：中国語ピンインキーボード", ko: "Zhong: 중국어 병음 키보드", es: "Zhong: teclado chino pinyin" },
     short: { zh: "Zhong 输入法", ja: "Zhong キーボード", ko: "Zhong 키보드", es: "Teclado Zhong" },
     kind: { zh: "输入法 · 教育", ja: "キーボード · 教育", ko: "키보드 · 교육", es: "Teclado · Educación" },

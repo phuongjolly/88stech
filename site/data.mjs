@@ -8,7 +8,7 @@ export const apps = [
   {
     slug: "zhong", ar: "9/16",
     color: "#e8453c", soft: "#fde8e4", deep: "#7a1d17",
-    badge: { en: "Best Seller · +200% sales last month", vi: "Bán chạy nhất · +200% doanh số tháng trước" },
+    badge: { en: "Most Downloaded · +200% sales last month", vi: "Tải nhiều nhất · +200% doanh số tháng trước" },
     name: { en: "Zhong: Chinese Pinyin Keyboard", vi: "Zhong: Bàn phím tiếng Trung" },
     short: { en: "Zhong Keyboard", vi: "Bộ gõ Zhong" },
     kind: { en: "Keyboard · Education", vi: "Bàn phím · Giáo dục" },
