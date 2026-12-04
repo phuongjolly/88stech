@@ -150,7 +150,8 @@ ${langMenu}
   const shotH = (a, sm) => (a.slug === "zhong" ? (sm ? 427 : 960) : (sm ? 521 : 1174));
 
   if (!app) {
-    const fanApps = apps.filter((a) => imgs[a.slug].shotsSm[0]);
+    // Centre phones are the most prominent and the third one sits on top: Zhong there, Meow Sort beside it.
+    const fanApps = ["momo-hsk", "meow-sort", "zhong", "momo-block"].map((s) => apps.find((a) => a.slug === s)).concat(apps).filter((a, i, all) => a && all.indexOf(a) === i && imgs[a.slug].shotsSm[0]);
     const fan = fanApps.map((a, i) => `<a class="fanphone" href="${a.slug}.html" style="--d:${i - (fanApps.length - 1) / 2};--c:${a.color}"><img src="${img(a, imgs[a.slug].shotsSm[0])}" alt="${shotAlt(a, 0)}" width="${shotW(true)}" height="${shotH(a, true)}"${i === 0 || i === fanApps.length - 1 ? ' fetchpriority="high"' : ""}></a>`).join("");
     const card = (a) => {
       const im = imgs[a.slug];
@@ -162,16 +163,16 @@ ${badgeHtml(a)}
 <a class="strip" href="${a.slug}.html">${im.shotsSm.slice(0, 3).map((f, i) => `<img src="${img(a, f)}" alt="${shotAlt(a, i)}" width="${shotW(true)}" height="${shotH(a, true)}" loading="lazy" decoding="async">`).join("")}</a>
 <div class="cardfoot">${storeBtns(a)}<a class="more" href="${a.slug}.html">${u("details")} →</a></div></article>`;
     };
-    const learn = apps.filter((a) => ["zhong", "momo-hsk"].includes(a.slug));
-    const games = apps.filter((a) => !learn.includes(a));
+    const fresh = ["zhong", "meow-sort"].map((s) => apps.find((a) => a.slug === s)).filter(Boolean);
+    const rest = apps.filter((a) => !fresh.includes(a));
     return `${head}${nav}<main>
 <section class="hero band"><div class="wrap heroin"><div class="herotext">
 <h1>${u("heroTitle")}</h1><p class="lead">${u("heroLead")}</p>
 <div class="chips">${apps.map((a) => `<a class="chip" href="${a.slug}.html" style="--c:${a.color}">${imgs[a.slug].iconSm ? `<img src="${img(a, imgs[a.slug].iconSm)}" alt="" width="32" height="32" decoding="async">` : ""}${tx(a.short)}</a>`).join("")}</div>
 </div><div class="fan">${fan}</div></div></section>
 <section class="band"><div class="wrap">
-<h2>${u("learn")}</h2><div class="grid">${learn.map(card).join("")}</div>
-<h2>${u("games")}</h2><div class="grid">${games.map(card).join("")}</div>
+<h2>${u("newRel")}</h2><div class="grid">${fresh.map(card).join("")}</div>
+<h2>${u("more")}</h2><div class="grid">${rest.map(card).join("")}</div>
 </div></section></main>${foot}`;
   }
 

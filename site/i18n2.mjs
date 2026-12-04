@@ -17,6 +17,7 @@ export const ui2 = {
     tr: "Çinceyi gülümseyerek öğrenin, sevimli bulmacalarla rahatlayın. Hepsi App Store ve Google Play'de ücretsiz.",
     it: "Impara il cinese con il sorriso e rilassati con puzzle accoglienti. Tutto gratis su App Store e Google Play.",
   },
+  newRel: { tw: "最新上架", th: "เปิดตัวใหม่", id: "Rilisan baru", fr: "Nouveautés", de: "Neu erschienen", pt: "Lançamentos", ru: "Новинки", tr: "Yeni çıkanlar", it: "Novità" },
   learn: { tw: "學中文", th: "เรียนภาษาจีน", id: "Belajar Mandarin", fr: "Apprendre le chinois", de: "Chinesisch lernen", pt: "Aprender chinês", ru: "Учим китайский", tr: "Çince öğren", it: "Impara il cinese" },
   games: { tw: "休閒遊戲", th: "เกม", id: "Game", fr: "Jeux", de: "Spiele", pt: "Jogos", ru: "Игры", tr: "Oyunlar", it: "Giochi" },
   details: { tw: "查看詳情", th: "ดูรายละเอียด", id: "Lihat detail", fr: "Voir les détails", de: "Details ansehen", pt: "Ver detalhes", ru: "Подробнее", tr: "Ayrıntılar", it: "Dettagli" },
