@@ -82,6 +82,24 @@ export const appText3 = {
       { ms: ["Petunjuk dan buat asal", "Petunjuk langkah demi langkah dan sehingga 3 kali buat asal."], fil: ["Hint at undo", "Hakbang-hakbang na hint at hanggang 3 undo bawat subok."] },
     ],
   },
+  "live-quiz-88": {
+    badge: { ms: "Baru Dilancarkan", fil: "Kakalaunch lang" },
+    name: { ms: "Live Quiz 88: Permainan Kata", fil: "Live Quiz 88: Word Games" },
+    short: { ms: "Live Quiz 88", fil: "Live Quiz 88" },
+    kind: { ms: "Permainan kata", fil: "Word game" },
+    tagline: {
+      ms: "Permainan kata secara langsung yang tidak pernah berhenti. Semua orang bermain pusingan yang sama pada masa yang sama, dan anda masih boleh bermain solo apabila bilik sunyi.",
+      fil: "Live na word games na hindi tumitigil. Sabay-sabay na nilalaro ng lahat ang parehong round, at puwede ka pa ring maglaro mag-isa kapag tahimik ang room.",
+    },
+    features: [
+      { ms: ["Word Sprint", "Huruf muncul satu demi satu. Taip perkataan sebelum orang lain untuk skor tertinggi."], fil: ["Word Sprint", "Isa-isang lumalabas ang mga letra. I-type ang salita bago ang iba para sa pinakamataas na score."] },
+      { ms: ["Word Builder", "Dapatkan 7 huruf dan cari seberapa banyak perkataan. Guna kesemua 7 untuk hadiah besar."], fil: ["Word Builder", "Kumuha ng 7 letra at maghanap ng pinakamaraming salita. Gamitin ang lahat ng 7 para sa malaking premyo."] },
+      { ms: ["Quote Scramble", "Ketik perkataan dalam petikan terkenal untuk menyusunnya semula mengikut urutan."], fil: ["Quote Scramble", "I-tap ang mga salita ng sikat na quote para maibalik sa tamang ayos."] },
+      { ms: ["Main bersama", "Sertai mana-mana permainan bila-bila masa, tanpa menunggu lobi. Jemput rakan dengan pautan dan hantar hadiah."], fil: ["Maglaro nang sama-sama", "Sumali sa kahit anong laro anumang oras, walang hinihintay na lobby. Imbitahin ang mga kaibigan gamit ang link at magpadala ng regalo."] },
+      { ms: ["Papan pendahulu dan syiling", "Papan pendahulu harian dan sepanjang masa untuk setiap permainan. Dapatkan syiling setiap pusingan; 3 teratas menang bonus."], fil: ["Leaderboards at coins", "Daily at all-time leaderboards sa bawat laro. Kumita ng coins bawat round; may bonus ang top 3."] },
+      { ms: ["Bagus untuk bahasa Inggeris", "Perkataan dan petikan bahasa Inggeris yang mesra pemula menambah kosa kata anda setiap pusingan."], fil: ["Maganda para sa English mo", "Beginner-friendly na English na salita at quotes na nagdadagdag sa vocabulary mo bawat round."] },
+    ],
+  },
   "momo-block": {
     name: { ms: "Momo: Teka-teki Blok", fil: "Momo: Block Puzzle" },
     short: { ms: "Momo Block", fil: "Momo Block" },

@@ -1,6 +1,6 @@
 # 88stechnologies.com
 
-Static showcase site for 88's Technologies apps (Zhong, Momo HSK, Meow Sort, Momo Block).
+Static showcase site for 88's Technologies apps (Meow Sort, Live Quiz 88, Zhong, Momo HSK, Momo Block).
 
 - `site/data.mjs` – app list, store links, Vietnamese/English text
 - `site/i18n.mjs` – UI strings and app text for 简体中文, 日本語, 한국어, Español
