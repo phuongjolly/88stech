@@ -82,7 +82,8 @@ function render(L, page, app) {
 
   const title = app ? `${nm(app)} · 88's Technologies` : `88's Technologies · ${ui.heroTitle[L]}`;
   const desc = app ? (app.tagline[L] ?? app.tagline.en) : ui.heroLead[L];
-  const ogImg = app ? abs(app, imgs[app.slug].iconOg) : abs(apps[2], imgs[apps[2].slug].shotsOg[0]);
+  const homeOg = apps.find((a) => a.slug === "momo-hsk");
+  const ogImg = app ? abs(app, imgs[app.slug].iconOg) : abs(homeOg, imgs[homeOg.slug].shotsOg[0]);
   const alts = LANGS.map(([l]) => `<link rel="alternate" hreflang="${hl(l)}" href="${urlOf(l, page)}">`).join("\n") + `\n<link rel="alternate" hreflang="x-default" href="${urlOf(DEFAULT, page)}">`;
   const org = { "@type": "Organization", name: company.name, url: SITE, email: company.email };
   const appLd = (a) => ({
@@ -150,8 +151,8 @@ ${langMenu}
   const shotH = (a, sm) => (a.slug === "zhong" ? (sm ? 427 : 960) : (sm ? 521 : 1174));
 
   if (!app) {
-    // Centre phones are the most prominent and the third one sits on top: Meow Sort there, Zhong beside it.
-    const fanApps = ["momo-hsk", "zhong", "meow-sort", "momo-block"].map((s) => apps.find((a) => a.slug === s)).concat(apps).filter((a, i, all) => a && all.indexOf(a) === i && imgs[a.slug].shotsSm[0]);
+    // The centre phone (third) sits on top: Meow Sort there, with Zhong and Live Quiz 88 either side.
+    const fanApps = ["momo-hsk", "zhong", "meow-sort", "live-quiz-88", "momo-block"].map((s) => apps.find((a) => a.slug === s)).concat(apps).filter((a, i, all) => a && all.indexOf(a) === i && imgs[a.slug].shotsSm[0]);
     const fan = fanApps.map((a, i) => `<a class="fanphone" href="${a.slug}.html" style="--d:${i - (fanApps.length - 1) / 2};--c:${a.color}"><img src="${img(a, imgs[a.slug].shotsSm[0])}" alt="${shotAlt(a, 0)}" width="${shotW(true)}" height="${shotH(a, true)}"${i === 0 || i === fanApps.length - 1 ? ' fetchpriority="high"' : ""}></a>`).join("");
     const card = (a) => {
       const im = imgs[a.slug];
@@ -163,7 +164,7 @@ ${badgeHtml(a)}
 <a class="strip" href="${a.slug}.html">${im.shotsSm.slice(0, 3).map((f, i) => `<img src="${img(a, f)}" alt="${shotAlt(a, i)}" width="${shotW(true)}" height="${shotH(a, true)}" loading="lazy" decoding="async">`).join("")}</a>
 <div class="cardfoot">${storeBtns(a)}<a class="more" href="${a.slug}.html">${u("details")} →</a></div></article>`;
     };
-    const fresh = ["meow-sort", "zhong"].map((s) => apps.find((a) => a.slug === s)).filter(Boolean);
+    const fresh = ["meow-sort", "live-quiz-88", "zhong"].map((s) => apps.find((a) => a.slug === s)).filter(Boolean);
     const rest = apps.filter((a) => !fresh.includes(a));
     return `${head}${nav}<main>
 <section class="hero band"><div class="wrap heroin"><div class="herotext">

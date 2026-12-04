@@ -100,6 +100,26 @@ export const appText = {
       { zh: ["提示与撤销", "逐步提示，每次最多撤销 3 步。"], ja: ["ヒントとやり直し", "ステップごとのヒントと最大 3 手のやり直し。"], ko: ["힌트와 되돌리기", "단계별 힌트, 최대 3번 되돌리기."], es: ["Pistas y deshacer", "Pistas paso a paso y hasta 3 deshacer por intento."] },
     ],
   },
+  "live-quiz-88": {
+    badge: { zh: "全新上线", ja: "新登場", ko: "새로 출시", es: "Recién lanzado" },
+    name: { zh: "Live Quiz 88：单词游戏", ja: "Live Quiz 88：ワードゲーム", ko: "Live Quiz 88: 단어 게임", es: "Live Quiz 88: juegos de palabras" },
+    short: { zh: "Live Quiz 88", ja: "Live Quiz 88", ko: "Live Quiz 88", es: "Live Quiz 88" },
+    kind: { zh: "单词游戏", ja: "ワードゲーム", ko: "단어 게임", es: "Juego de palabras" },
+    tagline: {
+      zh: "永不停歇的实时单词游戏。所有人同时玩同一轮，房间人少时也能单人游玩。",
+      ja: "終わらないライブのワードゲーム。みんなが同じラウンドを同時にプレイ。人が少ない時はひとりでも遊べます。",
+      ko: "멈추지 않는 실시간 단어 게임. 모두가 같은 라운드를 동시에 플레이하고, 방이 조용할 때는 혼자서도 즐길 수 있어요.",
+      es: "Juegos de palabras en vivo que nunca paran. Todos juegan la misma ronda a la vez, y si la sala está tranquila puedes jugar solo.",
+    },
+    features: [
+      { zh: ["Word Sprint", "字母一个个出现，抢在所有人之前打出单词，拿下最高分。"], ja: ["Word Sprint", "文字がひとつずつ現れます。誰よりも先に単語を入力して高得点を狙おう。"], ko: ["Word Sprint", "글자가 하나씩 나타나요. 누구보다 먼저 단어를 입력해 최고 점수를 노리세요."], es: ["Word Sprint", "Las letras aparecen una a una. Escribe la palabra antes que nadie y suma más puntos."] },
+      { zh: ["Word Builder", "给你 7 个字母，尽可能多地拼出单词。用上全部 7 个字母就能赢大奖。"], ja: ["Word Builder", "7 つの文字でできるだけ多くの単語を作ろう。7 文字すべて使えば大きなボーナス。"], ko: ["Word Builder", "7개의 글자로 최대한 많은 단어를 찾으세요. 7개를 모두 쓰면 큰 보상이 있어요."], es: ["Word Builder", "Recibe 7 letras y encuentra todas las palabras que puedas. Usa las 7 para el gran premio."] },
+      { zh: ["Quote Scramble", "点击名言中的单词，把它们排回正确的顺序。"], ja: ["Quote Scramble", "名言の単語をタップして、正しい順番に並べ直そう。"], ko: ["Quote Scramble", "명언의 단어를 눌러 올바른 순서로 다시 맞추세요."], es: ["Quote Scramble", "Toca las palabras de una cita famosa para ponerlas en orden."] },
+      { zh: ["一起玩", "随时加入任何游戏，无需等待开房。用链接邀请好友，还能送礼物。"], ja: ["みんなで遊ぶ", "いつでもどのゲームにも参加でき、ロビー待ちはなし。リンクで友だちを招待し、ギフトも送れます。"], ko: ["함께 플레이", "언제든 어떤 게임에나 바로 참가, 대기실을 기다릴 필요가 없어요. 링크로 친구를 초대하고 선물도 보내세요."], es: ["Juega en compañía", "Únete a cualquier partida cuando quieras, sin esperar sala. Invita a amigos con un enlace y envía regalos."] },
+      { zh: ["排行榜与金币", "每个游戏都有每日和总排行榜。每轮赚金币，前三名还有额外奖励。"], ja: ["ランキングとコイン", "各ゲームにデイリーと歴代のランキング。毎ラウンドコインを獲得、上位 3 人にはボーナス。"], ko: ["순위표와 코인", "게임마다 일간·전체 순위표. 라운드마다 코인을 얻고, 상위 3명은 보너스 코인을 받아요."], es: ["Clasificaciones y monedas", "Clasificaciones diarias e históricas en cada juego. Gana monedas cada ronda; los 3 primeros reciben extra."] },
+      { zh: ["提升英语", "单词和名言都是英文且适合初学者，每一轮都在积累词汇量。"], ja: ["英語力アップ", "単語も名言も初心者向けの英語。ラウンドごとに語彙が増えていきます。"], ko: ["영어 실력 향상", "초보자도 쉬운 영어 단어와 명언으로 라운드마다 어휘가 늘어요."], es: ["Mejora tu inglés", "Palabras y citas en inglés aptas para principiantes que amplían tu vocabulario en cada ronda."] },
+    ],
+  },
   "momo-block": {
     name: { zh: "Momo：方块拼图", ja: "Momo：ブロックパズル", ko: "Momo: 블록 퍼즐", es: "Momo: puzle de bloques" },
     short: { zh: "Momo 方块", ja: "Momo ブロック", ko: "Momo 블록", es: "Momo Block" },
