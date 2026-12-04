@@ -14,6 +14,7 @@ export const ui = {
     ko: "즐겁게 중국어를 배우고 아늑한 퍼즐로 쉬어 가세요. App Store와 Google Play에서 무료.",
     es: "Aprende chino con una sonrisa y relájate con puzles acogedores. Todo gratis en App Store y Google Play.",
   },
+  newRel: { vi: "Mới phát hành", en: "New releases", zh: "最新发布", ja: "新着アプリ", ko: "새로 출시", es: "Novedades" },
   learn: { vi: "Học tiếng Trung", en: "Learn Chinese", zh: "学中文", ja: "中国語を学ぶ", ko: "중국어 배우기", es: "Aprende chino" },
   games: { vi: "Game giải trí", en: "Games", zh: "休闲游戏", ja: "ゲーム", ko: "게임", es: "Juegos" },
   details: { vi: "Xem chi tiết", en: "See details", zh: "查看详情", ja: "詳しく見る", ko: "자세히 보기", es: "Ver detalles" },

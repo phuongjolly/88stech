@@ -7,6 +7,7 @@ export const ui3 = {
     ms: "Belajar bahasa Cina dengan gembira dan berehat dengan teka-teki yang santai. Semuanya percuma di App Store dan Google Play.",
     fil: "Mag-aral ng Chinese nang masaya at mag-relax sa mga cozy na puzzle. Libre lahat sa App Store at Google Play.",
   },
+  newRel: { ms: "Keluaran baharu", fil: "Bagong labas" },
   learn: { ms: "Belajar bahasa Cina", fil: "Mag-aral ng Chinese" },
   games: { ms: "Permainan", fil: "Mga laro" },
   details: { ms: "Lihat butiran", fil: "Tingnan ang detalye" },
