@@ -82,7 +82,7 @@ function render(L, page, app) {
 
   const title = app ? `${nm(app)} · 88's Technologies` : `88's Technologies · ${ui.heroTitle[L]}`;
   const desc = app ? (app.tagline[L] ?? app.tagline.en) : ui.heroLead[L];
-  const homeOg = apps.find((a) => a.slug === "momo-hsk");
+  const homeOg = apps.find((a) => a.slug === "meow-sort");
   const ogImg = app ? abs(app, imgs[app.slug].iconOg) : abs(homeOg, imgs[homeOg.slug].shotsOg[0]);
   const alts = LANGS.map(([l]) => `<link rel="alternate" hreflang="${hl(l)}" href="${urlOf(l, page)}">`).join("\n") + `\n<link rel="alternate" hreflang="x-default" href="${urlOf(DEFAULT, page)}">`;
   const org = { "@type": "Organization", name: company.name, url: SITE, email: company.email };
