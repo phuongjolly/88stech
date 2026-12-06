@@ -4,7 +4,6 @@
 import fs from "node:fs";
 import path from "node:path";
 import { playtestCopy } from "./playtest-copy.mjs";
-import { apps as baseApps, company } from "./data.mjs";
 import { apps as baseApps, company, otherProducts } from "./data.mjs";
 import { LANGS as L1, ui as ui1, appText as at1 } from "./i18n.mjs";
 import { LANGS2, ui2, appText2 } from "./i18n2.mjs";
