@@ -1,0 +1,9 @@
+{
+  "name": "Meow Sort",
+  "short_name": "Meow Sort",
+  "start_url": "./index.html",
+  "display": "fullscreen",
+  "orientation": "portrait",
+  "background_color": "#fbefcf",
+  "theme_color": "#fbefcf"
+}
