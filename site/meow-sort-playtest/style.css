@@ -86,8 +86,10 @@ p, h1, h2 { margin: 0; }
 .target { filter: drop-shadow(0 0 5px #49df97); }
 .coach-paw { position: absolute; width: 29%; right: 1%; bottom: 3%; animation: bop 1s ease-in-out infinite alternate; }
 @keyframes bop { to { transform: translateY(-7px); } }
-.waiting-cat { position: absolute; transform: translate(-50%, -50%); width: 56px; height: 54px; }
-.waiting-cat img { width: 100%; height: 100%; object-fit: contain; filter: drop-shadow(0 3px 2px #51341045); }
+.basket { width: 66px; height: 52px; margin-top: -26px; }
+.wicker { width: 100%; height: 100%; }
+.resting { position: absolute; top: 0; left: 9px; width: 48px; height: 42px; object-fit: contain; }
+.basket-tag { position: absolute; bottom: -12px; left: 19px; width: 28px; height: 15px; border: 1px solid #c7ad89; border-radius: 4px; background: #715238e6; color: #fff5df; font-size: 10px; line-height: 13px; }
 .actions { position: absolute; bottom: calc(var(--bottom) + 8px); left: 0; right: 0; display: flex; justify-content: center; gap: 12px; }
 .action { display: grid; justify-items: center; gap: 1px; width: 76px; }
 .action .tile { width: 60px; height: 60px; }

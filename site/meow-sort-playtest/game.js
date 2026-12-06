@@ -109,7 +109,7 @@ function geometry() {
       y: rows === 1 ? bottom - (room - cottageHeight) * 0.35 :
         (top + bottom + rows * cottageHeight + 10) / 2 - ((count === 5 ? index < 2 : index < cols) ? cottageHeight + 10 : 0),
     })),
-    baskets: board.baskets.map((_, index) => ({ x: width / 2 + (index - 2) * basketSpacing, y: height - 168 })),
+    baskets: board.baskets.map((_, index) => ({ x: width / 2 + (index - (board.unlocked - 1) / 2) * basketSpacing, y: height - 168 })),
   };
 }
 
@@ -134,18 +134,18 @@ function boardScreen() {
       ${isComplete ? `<span class="garland">${copy.sorted}</span>` : ''}
     </button>`;
   };
-  const waitingCat = (cat, index) => {
-    if (!cat) return '';
+  const basket = (cat, index) => {
     const { x, y } = baskets[index];
     const lit = highlighted?.kind === 'basket' && highlighted.index === index;
-    return `<button class="waiting-cat ${lit ? 'highlight' : ''}" data-basket="${index}" style="left:${x}px;top:${y}px"
-      aria-label="🐈 ${index + 1}" ${busy ? 'disabled' : ''}>
-      ${img('Cat_Resting_' + engine.breedOf(cat))}
+    return `<button class="basket ${lit ? 'highlight' : ''}" data-basket="${index}" style="left:${x}px;top:${y}px"
+      aria-label="${copy.basket} ${index + 1}${cat ? ' · 🐈' : ''}" ${!cat || busy ? 'disabled' : ''}>
+      ${img('WickerBasket', 'wicker')}${cat ? img('Cat_Resting_' + engine.breedOf(cat), 'resting') : ''}
+      <span class="basket-tag">${index + 1}</span>
     </button>`;
   };
   return `${hud()}
     ${board.houses.map(cottage).join('')}
-    ${board.baskets.map(waitingCat).join('')}
+    ${board.baskets.slice(0, board.unlocked).map(basket).join('')}
     <footer class="actions">
       ${action('Undo', undos, !history.length || !undos || busy)}
       ${action('Restart', null, busy)}
@@ -420,8 +420,9 @@ async function move(kind, index) {
     profile.stars[level.id] = Math.max(previous, stars);
     profile.coins += coins;
     report('meow_demo_level_complete', { level: level.id, moves: board.moves });
-    if (!profile.demoCompleted && levels.every(item => profile.stars[item.id] > 0)) {
-      profile.demoCompleted = true;
+    const playlist = levels.map(item => item.id).join(',');
+    if (profile.completedPlaylist !== playlist && levels.every(item => profile.stars[item.id] > 0)) {
+      profile.completedPlaylist = playlist;
       report('meow_demo_complete');
     }
     audio('SfxVictory');

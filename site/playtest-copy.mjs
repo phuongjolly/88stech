@@ -24,8 +24,13 @@ const rows = {
   ms: "Cuba Meow Sort|Nak cuba Meow Sort?|Nanti|Tutup|Ini versi demo. Saya janji permainan penuh akan jauh lebih seronok!|OK|Demo|Aras|Pilih aras|Jeda|Sambung|Buat asal|Mula semula|Petunjuk|Tetapan|Aras seterusnya|Aras selesai!|Tamat permainan|Tiada lagi langkah!|Mula semula aras ini?|Terus bermain|Terbaik|Sasaran|Langkah|syiling|Penuh|Kesan bunyi|Muzik|Selesai|Muat turun di App Store|Anda telah menamatkan kelima-lima aras demo!|Kedai|1 petunjuk · 30 syiling|Rumah ini kosong.|Cari kunci yang sepadan.|Keluarkan kucing yang membawa ikan untuk mengejutkan kucing yang tidur.|Tiada ruang untuk kucing ini.|Buat asal satu langkah atau mula semula.|Main lagi|Disusun|Sukar|Bos|Rekod baharu!",
   fil: "Subukan ang Meow Sort|Gusto mo bang subukan ang Meow Sort?|Mamaya na|Isara|Demo ito. Pangako, mas masaya ang buong laro!|Sige|Demo|Antas|Mga antas|I-pause|Ipagpatuloy|Bawiin|Simulan muli|Pahiwatig|Mga setting|Susunod na antas|Tapos na ang antas!|Tapos na ang laro|Wala nang galaw!|Simulan muli ang antas na ito?|Magpatuloy sa laro|Pinakamahusay|Target|Mga galaw|barya|Puno|Mga sound effect|Musika|Tapos na|I-download sa App Store|Natapos mo ang limang antas ng demo!|Tindahan|1 pahiwatig · 30 barya|Walang laman ang bahay na ito.|Hanapin ang katugmang susi.|Palabasin ang pusang may isda para gisingin ang natutulog na pusa.|Walang mapupuntahan ang pusang ito.|Bawiin ang isang galaw o simulan muli ang antas.|Laruin muli|Naayos|Mahirap|Boss|Bagong rekord!",
 };
+const basketLabels = {
+  en: "Basket", vi: "Giỏ", zh: "篮子", tw: "籃子", ja: "かご", ko: "바구니", es: "Cesta",
+  fr: "Panier", de: "Korb", pt: "Cesto", it: "Cestino", ru: "Корзина", tr: "Sepet",
+  th: "ตะกร้า", id: "Keranjang", ms: "Bakul", fil: "Basket",
+};
 export const playtestCopy = Object.fromEntries(Object.entries(rows).map(([lang, row]) => {
   const values = row.split("|");
   if (values.length !== keys.length) throw new Error(`Incomplete playtest translation: ${lang}`);
-  return [lang, Object.fromEntries(keys.map((key, index) => [key, values[index]]))];
+  return [lang, { ...Object.fromEntries(keys.map((key, index) => [key, values[index]])), basket: basketLabels[lang] }];
 }));
