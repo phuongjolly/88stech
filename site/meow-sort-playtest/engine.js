@@ -1,6 +1,6 @@
 'use strict';
 
-window.catSortEngine = (() => {
+globalThis.catSortEngine = (() => {
   const capacity = 4;
   const breedOf = cat => cat?.split('|')[0];
   const traitOf = cat => cat?.split('|')[1];

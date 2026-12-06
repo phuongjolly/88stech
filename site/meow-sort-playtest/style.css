@@ -40,7 +40,7 @@ p, h1, h2 { margin: 0; }
   inset: 0;
   border: solid transparent;
   border-width: 0 20px;
-  border-image: url(assets/Button_Resource_Cream.png) 0 70 fill / 0 20px stretch;
+  border-image: url(assets/Button_Resource_Cream.webp) 0 70 fill / 0 20px stretch;
 }
 .resource > .icon { width: 22px; height: 22px; }
 .resource > .icon:last-child { width: 19px; height: 19px; }
@@ -55,17 +55,17 @@ p, h1, h2 { margin: 0; }
 .level-label .stars img { width: 13px; height: 13px; }
 .tile, .wide { display: inline-flex; align-items: center; justify-content: center; background-repeat: no-repeat; background-size: 100% 100%; }
 .tile { width: 44px; height: 44px; flex: 0 0 auto; position: relative; }
-.tile.Cream { background-image: url(assets/ButtonTile_Cream.png); }
-.tile.Peach { background-image: url(assets/ButtonTile_Peach.png); }
-.tile.Blue { background-image: url(assets/ButtonTile_Blue.png); }
+.tile.Cream { background-image: url(assets/ButtonTile_Cream.webp); }
+.tile.Peach { background-image: url(assets/ButtonTile_Peach.webp); }
+.tile.Blue { background-image: url(assets/ButtonTile_Blue.webp); }
 .tile:active, .wide:active, button.resource:active { scale: .96; }
 .wide { min-height: 52px; width: 100%; gap: 7px; padding: 8px 15px; color: white; font-size: 17px; font-weight: 900; text-shadow: 0 1px 2px #335317; }
-.wide.Green { background-image: url(assets/Button_Green_V2.png); }
-.wide.Purple { background-image: url(assets/Button_Purple_V2.png); }
-.wide.Blue { background-image: url(assets/Button_Blue_V2.png); }
-.wide.Gold { background-image: url(assets/Button_Gold_V2.png); }
-.wide.Cream { background-image: url(assets/Button_Cream_V2.png); }
-.wide.Peach { background-image: url(assets/Button_Peach_V2.png); }
+.wide.Green { background-image: url(assets/Button_Green_V2.webp); }
+.wide.Purple { background-image: url(assets/Button_Purple_V2.webp); }
+.wide.Blue { background-image: url(assets/Button_Blue_V2.webp); }
+.wide.Gold { background-image: url(assets/Button_Gold_V2.webp); }
+.wide.Cream { background-image: url(assets/Button_Cream_V2.webp); }
+.wide.Peach { background-image: url(assets/Button_Peach_V2.webp); }
 .wide.Gold, .wide.Cream, .wide.Peach { color: var(--ink); text-shadow: none; }
 .wide small { display: block; font-size: 14px; line-height: 1; }
 .wide:disabled { opacity: .55; }
@@ -97,7 +97,9 @@ p, h1, h2 { margin: 0; }
 .action :disabled > .icon { opacity: .4; }
 .action small, .tap-cue { background: #fff2d5f2; border-radius: 12px; font-size: 11px; padding: 1px 6px; }
 .badge { position: absolute; right: -5px; top: -5px; display: grid; place-items: center; width: 23px; height: 23px; border: 2px solid white; border-radius: 50%; background: #f53435; color: white; font-size: 12px; }
-.walker { position: absolute; z-index: 6; left: 0; top: 0; width: 56px; height: 56px; object-fit: contain; pointer-events: none; }
+.walker { position: absolute; z-index: 6; left: 0; top: 0; width: 56px; height: 56px; overflow: hidden; pointer-events: none; }
+.walker img { width: 1200%; max-width: none; height: 100%; }
+.walking .cat-item, .walking .sleep { animation-play-state: paused; }
 .toast { position: absolute; z-index: 5; bottom: 218px; width: max-content; max-width: calc(100% - 24px); left: 50%; transform: translateX(-50%); border: 1px solid var(--rim); border-radius: 100px; padding: 5px 10px; background: var(--cream); text-align: center; font-size: 12px; pointer-events: none; }
 .veil, .map-veil { position: absolute; z-index: 10; inset: 0; background: #0008; padding: 14px; overflow: auto; display: grid; justify-items: center; align-items: safe center; }
 .panel { width: min(100%, 340px); outline: none; text-align: center; }
@@ -167,12 +169,15 @@ html, body { overscroll-behavior: none; }
   #game { width: 100%; min-height: 0; }
 }
 .playtest-ribbon {
-  position: absolute; z-index: 8; top: max(9px, env(safe-area-inset-top)); right: 0;
-  color: #fff6da; background: linear-gradient(180deg, #e47b30, #a84a21);
-  padding: 7px 16px 7px 23px; font-size: 18px; font-weight: 900;
-  text-shadow: 0 1px #6c2f18; clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%, 10px 50%);
-  pointer-events: none;
+  position: absolute; z-index: 8; top: max(6px, env(safe-area-inset-top)); right: 7px;
+  width: clamp(142px, 45vw, 174px); height: 41px;
+  display: grid; place-items: center;
+  padding-inline: 34px 17px;
+  color: #fff7e7; font-size: clamp(12px, 4vw, 17px); font-weight: 900;
+  background: url(assets/Playtest_Ribbon.webp) center / 100% 100% no-repeat;
+  text-align: center; text-shadow: 0 1px 2px #3c1428; pointer-events: none;
 }
+.playtest-ribbon > span { line-height: 1.02; overflow-wrap: anywhere; }
 .difficulty { font-size: 7px; padding: 2px 3px; color: white; border-radius: 4px; background: #b54339; }
 .difficulty.boss { background: #9455bc; }
 .locked-door { position: absolute; width: 51.3%; height: 72.3%; bottom: 8.8%; left: 24.35%; }
@@ -183,7 +188,7 @@ html, body { overscroll-behavior: none; }
 .transition-cloud { position: absolute; pointer-events: none; z-index: 9; width: 104%; height: 48%; object-fit: fill; }
 .flying-item { width: 31px; position: absolute; z-index: 7; top: -16px; left: -16px; pointer-events: none; }
 .particle { position: absolute; pointer-events: none; z-index: 7; }
-.particle.paw { font-size: 10px; filter: sepia(1); opacity: .5; z-index: 5; }
+.particle.paw { font-size: 10px; opacity: .5; z-index: 5; }
 .particle.spark, .particle.confetti { color: #ffe27a; text-shadow: 0 0 5px #e58b17; }
 .particle.confetti { z-index: 11; font-size: 21px; }
 .particle.color-1 { color: #ffa3b0; }
@@ -196,7 +201,7 @@ html, body { overscroll-behavior: none; }
   :root { --top: max(54px, calc(env(safe-area-inset-top) + 34px)); }
 }
 html[data-embedded] #game { width: 100%; min-height: 0; }
-html[data-embedded] .playtest-ribbon { right: 60px; }
+html[data-embedded] .playtest-ribbon { right: 62px; }
 html[data-embedded] { --top: 66px; }
 html, body { height: 100%; }
 body { display: flex; flex-direction: column; }
@@ -207,3 +212,15 @@ body { display: flex; flex-direction: column; }
   text-align: center; color: #fff3d7; background: #462712; font-size: 13px; line-height: 1.25;
 }
 .sign h1 { font-size: clamp(19px, 6vw, 28px); overflow-wrap: anywhere; }
+/* Keep the painted controls proportional while preserving the full tap target. */
+.tile[data-action="restart"], .tile[data-action="confirm"],
+.wide[data-action="restart-now"] {
+  background-size: contain;
+  background-position: center;
+}
+.wide[data-action="restart-now"] { min-height: 56px; }
+.action .tile.Cream {
+  background-image: none;
+  border: 12px solid transparent;
+  border-image: url(assets/ButtonTile_Cream.webp) 42 55 fill / 12px stretch;
+}

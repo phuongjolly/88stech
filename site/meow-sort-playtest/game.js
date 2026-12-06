@@ -12,10 +12,18 @@ const game = document.querySelector('#game');
 const shades = ['Pink', 'Blue', 'Amber', 'Green', 'Purple', 'Mint'];
 const floors = [180, 335, 495, 655];
 const motion = matchMedia('(prefers-reduced-motion: reduce)');
-Object.values(art).filter(url => /\.(png|webp|jpe?g)$/i.test(url)).forEach(url => {
-  const asset = new Image();
-  asset.src = url;
-});
+const spriteCache = new Map();
+
+function preloadWalkers() {
+  if (motion.matches) return;
+  for (const breed of new Set(level.houses.flat().map(engine.breedOf))) {
+    if (spriteCache.has(breed)) continue;
+    const image = new Image();
+    image.fetchPriority = 'low';
+    image.src = art[`Cat_${breed}_Walk`];
+    spriteCache.set(breed, image);
+  }
+}
 
 const storageKey = 'meow-sort.web-playtest.v2';
 let profile = { stars: {}, coins: 0, hints: 3, current: 1, sound: true, music: true };
@@ -50,16 +58,23 @@ function save() {
   try { localStorage.setItem(storageKey, JSON.stringify(profile)); } catch {}
 }
 
+const sounds = new Map();
+
 function audio(name) {
   if (!profile.sound || !art[name]) return;
-  const sound = new Audio(art[name]);
-  sound.volume = 0.45;
+  if (!sounds.has(name)) {
+    const sound = new Audio(art[name]);
+    sound.volume = 0.45;
+    sounds.set(name, sound);
+  }
+  const sound = sounds.get(name);
+  sound.currentTime = 0;
   sound.play().catch(() => {});
 }
 
 function syncMusic() {
-  if (profile.music && !document.hidden) music.play().catch(() => {});
-  else music.pause();
+  if (!profile.music || document.hidden) music.pause();
+  else if (music.paused) music.play().catch(() => {});
 }
 document.addEventListener('visibilitychange', syncMusic);
 
@@ -113,7 +128,7 @@ function geometry() {
   };
 }
 
-function boardScreen() {
+function boardParts() {
   const { houses, baskets, scale, cottageHeight } = geometry();
   const cottage = (cats, index) => {
     const { x, y } = houses[index];
@@ -143,15 +158,17 @@ function boardScreen() {
       <span class="basket-tag">${index + 1}</span>
     </button>`;
   };
-  return `${hud()}
-    ${board.houses.map(cottage).join('')}
-    ${board.baskets.slice(0, board.unlocked).map(basket).join('')}
-    <footer class="actions">
+  return [
+    ['hud', hud()],
+    ...board.houses.map((cats, index) => ['house-' + index, cottage(cats, index)]),
+    ...board.baskets.slice(0, board.unlocked).map((cat, index) => ['basket-' + index, basket(cat, index)]),
+    ['actions', `<footer class="actions">
       ${action('Undo', undos, !history.length || !undos || busy)}
       ${action('Restart', null, busy)}
       ${action('Hint', profile.hints, busy)}
-    </footer>
-    ${notice ? `<output role="status" class="toast">${notice}</output>` : ''}`;
+    </footer>`],
+    ...(notice ? [['toast', `<output role="status" class="toast">${notice}</output>`]] : []),
+  ];
 }
 
 const itemArt = trait => trait === 'Fish' ? 'Item_CatFood_Fish' : 'Item_Key_' + trait;
@@ -162,8 +179,9 @@ function action(name, badge, disabled) {
 }
 function panel(title, content, style = '', closable = false) {
   const sign = style === 'victory' ? 'Menu_Sign_Victory' : style === 'sad' ? 'Menu_Sign_Sad' : 'Menu_Sign';
+  const artwork = !motion.matches && art[sign + '_Animated'] ? sign + '_Animated' : sign;
   return `<div class="veil"><section class="panel" role="dialog" aria-modal="true" aria-label="${title}" tabindex="-1">
-    <div class="sign ${style}">${img(sign)}<h1>${title}</h1>
+    <div class="sign ${style}">${img(artwork)}<h1>${title}</h1>
       ${closable ? tile('close', copy.close, 'Close') : ''}</div>
     <div class="card content">${content}</div>
   </section></div>`;
@@ -209,18 +227,50 @@ function overlay() {
   }
 }
 
+game.innerHTML = `<div class="surface"></div><span class="playtest-ribbon"><span>${copy.ribbon}</span></span><div class="overlay-root"></div>`;
+const surface = game.querySelector('.surface');
+const dialogLayer = game.querySelector('.overlay-root');
+const mounted = new Map();
+const template = document.createElement('template');
+let lastOverlay = '';
 let lastModal = '';
+let background;
+
 function render() {
   const focus = document.activeElement;
   const selector = game.contains(focus) && focus.matches('button') ?
     [...focus.attributes].find(attribute => ['data-action', 'data-house', 'data-basket', 'data-level'].includes(attribute.name)) : null;
   const scene = ({4: 'Forest', 5: 'Meadow', 6: 'Village'})[board.houses.length] ?? 'Seaside';
-  game.style.backgroundImage = `url("${art['Background_' + scene]}")`;
-  game.innerHTML = `<div class="surface" ${modal ? 'inert' : ''}>${boardScreen()}</div>
-    <span class="playtest-ribbon">${copy.ribbon}</span>${overlay()}`;
-  if (lastModal !== modal && ['victory', 'download', 'stuck'].includes(modal)) animateSign();
+  if (scene !== background) {
+    game.style.backgroundImage = `url("${art['Background_' + scene]}")`;
+    background = scene;
+  }
+  const parts = new Map(boardParts());
+  for (const [key, part] of mounted) {
+    if (parts.has(key)) continue;
+    part.element.remove();
+    mounted.delete(key);
+  }
+  for (const [key, markup] of parts) {
+    const part = mounted.get(key);
+    if (part?.markup === markup) continue;
+    template.innerHTML = markup;
+    const element = template.content.firstElementChild;
+    if (part) part.element.replaceWith(element);
+    else surface.append(element);
+    mounted.set(key, { markup, element });
+  }
+  surface.inert = Boolean(modal);
+  game.classList.toggle('walking', busy);
+  const content = overlay();
+  if (content !== lastOverlay) {
+    dialogLayer.innerHTML = content;
+    lastOverlay = content;
+  }
   if (lastModal !== modal && modal) game.querySelector('[role="dialog"]')?.focus();
-  else if (selector) game.querySelector(`[${selector.name}="${selector.value}"]:not(:disabled)`)?.focus({ preventScroll: true });
+  else if (selector && !focus.isConnected) {
+    game.querySelector(`[${selector.name}="${selector.value}"]:not(:disabled)`)?.focus({ preventScroll: true });
+  }
   lastModal = modal;
 }
 
@@ -239,6 +289,7 @@ function start(id, reason) {
   save();
   render();
   entrance();
+  setTimeout(preloadWalkers, 180);
 }
 
 function indicate(text, element) {
@@ -246,9 +297,9 @@ function indicate(text, element) {
   audio('SfxWarning');
   render();
   game.querySelector(element)?.animate([
-    { marginLeft: '0px' }, { marginLeft: '-5px' }, { marginLeft: '5px' }, { marginLeft: '0px' },
+    { translate: '0' }, { translate: '-5px' }, { translate: '5px' }, { translate: '0' },
   ], { duration: 300 });
-  setTimeout(() => { if (notice === text) { notice = ''; game.querySelector('.toast')?.remove(); } }, 2100);
+  setTimeout(() => { if (notice === text) { notice = ''; render(); } }, 2100);
 }
 
 function entrance() {
@@ -258,35 +309,22 @@ function entrance() {
     cottage.animate([{ opacity: 0, translate: '0 26px' }, { opacity: 1, translate: '0 -5px' },
       { opacity: 1, translate: '0 0' }], { duration: 500, delay: 80 + i * 45, fill: 'backwards', easing: 'ease-out' });
   }
-  for (let i = 0; i < 6; i++) {
+  for (let i = 0; i < 3; i++) {
     const cloud = new Image();
     cloud.src = art['Cloud_Fluffy_' + (i % 3 + 1)];
     cloud.alt = '';
     cloud.className = 'transition-cloud';
     cloud.style.top = (i % 3 * 30 - 7) + '%';
-    cloud.style.left = (i < 3 ? '-24%' : '24%');
+    cloud.style.left = (i % 2 ? '24%' : '-24%');
     game.append(cloud);
-    const direction = i < 3 ? -1 : 1;
+    const direction = i % 2 ? 1 : -1;
     cloud.animate([{ opacity: 1, transform: 'scale(1.35)' },
       { opacity: 0, transform: `translateX(${direction * 110}%) scale(1.15)` }],
       { duration: 620, delay: i % 3 * 45, fill: 'both', easing: 'ease-in' }).finished.then(() => cloud.remove());
   }
 }
 
-function animateSign() {
-  if (motion.matches) return;
-  const sign = game.querySelector('.sign > img');
-  if (!sign) return;
-  const name = modal === 'stuck' ? 'Menu_Sign_Sad_' : 'Menu_Sign_Victory_';
-  let frame = 0;
-  sign.src = art[name + frame] ?? sign.src;
-  const timer = setInterval(() => {
-    if (!sign.isConnected || frame === 15) { clearInterval(timer); return; }
-    sign.src = art[name + ++frame] ?? sign.src;
-  }, 83);
-}
-
-function particle(x, y, symbol, dx, dy, duration, kind) {
+function particle(x, y, symbol, dx, dy, duration, kind, delay = 0) {
   const element = document.createElement('span');
   element.className = 'particle ' + kind;
   element.textContent = symbol;
@@ -295,7 +333,7 @@ function particle(x, y, symbol, dx, dy, duration, kind) {
   game.append(element);
   element.animate([{ opacity: .95, transform: 'translate(-50%, -50%) scale(.7)' },
     { opacity: 0, transform: `translate(${dx}px, ${dy}px) rotate(45deg) scale(1.25)` }],
-    { duration, easing: 'ease-out' }).finished.then(() => element.remove());
+    { duration, delay, fill: 'backwards', easing: 'ease-out' }).finished.then(() => element.remove());
 }
 
 function celebrate(houses, victory) {
@@ -304,16 +342,16 @@ function celebrate(houses, victory) {
   for (const index of houses) {
     const point = layout.houses[index];
     game.querySelector(`[data-house="${index}"]`)?.animate([
-      { scale: '1' }, { scale: '1.055', filter: 'drop-shadow(0 0 10px #ffe45f)' }, { scale: '1' },
+      { scale: '1' }, { scale: '1.055' }, { scale: '1' },
     ], { duration: 460, easing: 'ease-out' });
-    for (let i = 0; i < 9; i++) {
-      const angle = Math.PI * 2 * i / 9;
+    for (let i = 0; i < 6; i++) {
+      const angle = Math.PI * 2 * i / 6;
       particle(point.x, point.y - layout.cottageHeight / 2, i % 3 ? '✧' : '✦',
         Math.cos(angle) * 64, Math.sin(angle) * 64, 560 + i * 22, 'spark');
     }
   }
-  if (victory) for (let i = 0; i < 28; i++) {
-    const x = game.clientWidth * ((i * 13 % 29) / 28);
+  if (victory) for (let i = 0; i < 16; i++) {
+    const x = game.clientWidth * ((i * 11 % 17) / 16);
     particle(x, game.clientHeight * .2, ['✦', '▪', '✧'][i % 3], (i % 2 ? -1 : 1) * 35,
       game.clientHeight * (.4 + (i % 7) * .04), 850 + (i % 7) * 115, 'confetti color-' + (i % 4));
   }
@@ -329,9 +367,13 @@ async function walk(routes, previousLocks = []) {
   await Promise.all(routes.map(async (route, index) => {
     const from = point(route.kind, route.source);
     const to = point(route.targetKind, route.target);
-    const cat = new Image();
-    cat.alt = '';
+    const cat = document.createElement('span');
     cat.className = 'walker';
+    cat.setAttribute('aria-hidden', 'true');
+    const sheet = new Image();
+    sheet.alt = '';
+    sheet.src = art[`Cat_${route.breed}_Walk`];
+    cat.append(sheet);
     const direction = from.x > to.x ? -1 : 1;
     const path = Array.from({ length: 9 }, (_, i) => {
       const t = i / 8;
@@ -339,7 +381,6 @@ async function walk(routes, previousLocks = []) {
       const y = from.y + (to.y - from.y) * t + Math.sin(Math.PI * t) * 37;
       return { transform: `translate(${x}px, ${y}px) translate(-50%, -80%) scaleX(${direction})` };
     });
-    cat.src = art[`Cat_${route.breed}_Walk_0`];
     if (route.trait) {
       const item = new Image();
       item.alt = '';
@@ -355,25 +396,20 @@ async function walk(routes, previousLocks = []) {
       ], { duration: 625, fill: 'both', easing: 'ease-out' }).finished.then(() => item.remove());
     }
     game.append(cat);
-    const animation = cat.animate(path, { duration: 420 + Math.abs(to.x - from.x) * 1.25, delay: index * 125, fill: 'both' });
-    cat.style.visibility = 'hidden';
-    let lastPaw = -1;
-    const frames = setInterval(() => {
-      const elapsed = Number(animation.currentTime) - index * 125;
-      if (elapsed < 0) return;
-      cat.style.visibility = 'visible';
-      const frame = Math.floor(elapsed / 55) % 12;
-      const paw = Math.floor(elapsed / 132);
-      if (paw !== lastPaw) {
-        lastPaw = paw;
-        const t = Math.min(1, elapsed / (420 + Math.abs(to.x - from.x) * 1.25));
+    const duration = 380 + Math.hypot(to.x - from.x, to.y - from.y) * .85;
+    const delay = index * 82;
+    const animation = cat.animate(path, { duration, delay, fill: 'both' });
+    cat.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 1, delay, fill: 'both' });
+    sheet.animate([{ transform: 'translateX(0)' }, { transform: 'translateX(-91.666667%)' }],
+      { duration: 660, delay, iterations: Infinity, easing: 'steps(12, jump-none)' });
+    if (index === 0) {
+      for (const t of [.2, .48, .76]) {
         particle(from.x + (to.x - from.x) * t, from.y + (to.y - from.y) * t + Math.sin(Math.PI * t) * 37,
-          '🐾', 0, 5, 370, 'paw');
-        if (index === 0) audio('SfxPawA');
+          '🐾', 0, 5, 280, 'paw', delay + t * duration);
       }
-      cat.src = art[`Cat_${route.breed}_Walk_${frame}`] ?? art['CatHead_' + route.breed];
-    }, 32);
-    try { await animation.finished; } finally { clearInterval(frames); cat.remove(); }
+      audio('SfxPawA');
+    }
+    try { await animation.finished; } finally { cat.remove(); }
   }));
 }
 
@@ -437,6 +473,43 @@ async function move(kind, index) {
   celebrate([...new Set([...unlocked, ...freshlySorted])], engine.won(board));
 }
 
+let pendingHint = false;
+let hintWorker;
+
+function solveHint(snapshot) {
+  if (location.protocol === 'file:') return Promise.resolve(engine.hint(snapshot));
+  hintWorker ??= new Worker('hint-worker.js');
+  return new Promise((resolve, reject) => {
+    hintWorker.onmessage = event => resolve(event.data);
+    hintWorker.onerror = error => {
+      hintWorker.terminate();
+      hintWorker = null;
+      reject(error);
+    };
+    hintWorker.postMessage(snapshot);
+  });
+}
+
+async function requestHint() {
+  const snapshot = board;
+  const control = game.querySelector('[data-action="hint"]');
+  pendingHint = true;
+  control?.setAttribute('aria-busy', 'true');
+  let hint;
+  try { hint = await solveHint(snapshot); } catch { hint = null; }
+  finally {
+    pendingHint = false;
+    control?.removeAttribute('aria-busy');
+  }
+  if (snapshot !== board || busy || modal) return;
+  if (!hint) { indicate(copy.noHint, '[data-action="hint"]'); return; }
+  highlighted = hint;
+  profile.hints--;
+  audio('SfxHint');
+  save();
+  render();
+}
+
 let returnModal = '';
 game.addEventListener('click', event => {
   if (event.target.closest('a.store')) {
@@ -478,13 +551,11 @@ game.addEventListener('click', event => {
       modal = '';
       break;
     case 'hint':
+      if (pendingHint) return;
       if (highlighted) { highlighted = null; break; }
       if (!profile.hints) { modal = 'shop'; break; }
-      highlighted = engine.hint(board);
-      if (!highlighted) { indicate(copy.noHint, '[data-action="hint"]'); return; }
-      profile.hints--;
-      audio('SfxHint');
-      break;
+      void requestHint();
+      return;
     case 'buy-hint':
       if (profile.coins >= 30) { profile.coins -= 30; profile.hints++; }
       break;
@@ -531,3 +602,4 @@ new ResizeObserver(() => {
 render();
 report('meow_demo_open');
 if (!modal) entrance();
+setTimeout(preloadWalkers, 180);

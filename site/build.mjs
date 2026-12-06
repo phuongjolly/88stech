@@ -90,13 +90,18 @@ function render(L, page, app) {
 
   const playtest = playtestCopy[L] ?? playtestCopy.en;
   const hasPlaytest = !app || app.slug === "meow-sort";
-  const playButton = `<button type="button" class="playtest-button" data-playtest-open>${esc(playtest.try)}</button>`;
+  const meowApp = apps.find((item) => item.slug === "meow-sort");
+  const meowIcon = img(meowApp, imgs[meowApp.slug].iconSm);
+  const playButton = (floating = false) => `<button type="button" class="chip playtest-button${floating ? " playtest-floating" : ""}" data-playtest-open style="--c:${meowApp.color}">
+    <img src="${meowIcon}" width="32" height="32" alt="" decoding="async">
+    <span class="playtest-button-copy"><span>${esc(playtest.try)}</span><small>${esc(playtest.noDownload)}</small></span><span class="playtest-play-mark" aria-hidden="true"></span>
+  </button>`;
   const playtestDialogs = hasPlaytest ? `
 <dialog class="playtest-prompt" data-playtest-prompt aria-labelledby="playtest-question"${app ? ' data-show-on-entry' : ''}>
   <h2 id="playtest-question">${esc(playtest.ask)}</h2>
   <form method="dialog">
     <button value="later" autofocus>${esc(playtest.later)}</button>
-    <button class="playtest-button" value="play">${esc(playtest.ok)}</button>
+    <button class="playtest-confirm" value="play">${esc(playtest.ok)}</button>
   </form>
 </dialog>
 <dialog class="playtest-modal" data-playtest-modal data-game-src="${up}meow-sort-playtest/index.html?embedded&amp;lang=${L}" aria-label="${esc(playtest.try)}">
@@ -201,11 +206,11 @@ ${badgeHtml(a)}
 <section class="hero band"><div class="wrap heroin"><div class="herotext">
 <h1>${u("heroTitle")}</h1><p class="lead">${u("heroLead")}</p>
 <div class="chips">${apps.map((a) => `<a class="chip" href="${a.slug}.html" style="--c:${a.color}">${imgs[a.slug].iconSm ? `<img src="${img(a, imgs[a.slug].iconSm)}" alt="" width="32" height="32" decoding="async">` : ""}${tx(a.short)}</a>`).join("")}</div>
-${playButton}</div><div class="fan">${fan}</div></div></section>
+</div><div class="fan">${fan}</div></div></section>
 <section class="band"><div class="wrap">
 <h2>${u("newRel")}</h2><div class="grid">${fresh.map(card).join("")}</div>
 <h2>${u("more")}</h2><div class="grid">${rest.map(card).join("")}${otherProducts.map(extCard).join("")}</div>
-</div></section></main>${foot}`;
+</div></section>${playButton(true)}</main>${foot}`;
   }
 
   const a = app, im = imgs[a.slug];
@@ -215,7 +220,7 @@ ${playButton}</div><div class="fan">${fan}</div></div></section>
 <a class="back" href="index.html">← ${u("allApps")}</a>
 <div class="apphead">${im.icon ? `<img class="icon xl" src="${img(a, im.icon)}" alt="${esc(nm(a) + " icon")}" width="128" height="128" fetchpriority="high">` : ""}
 <div>${badgeHtml(a)}<p class="kind">${tx(a.kind)}</p><h1>${tx(a.name)}</h1><p class="lead">${tx(a.tagline)}</p>
-${storeBtns(a, true)}${hasPlaytest ? playButton : ""}<p class="plat">${u("free")} · ${tx(a.platforms)}</p></div></div></div>
+${storeBtns(a, true)}${hasPlaytest ? playButton() : ""}<p class="plat">${u("free")} · ${tx(a.platforms)}</p></div></div></div>
 <div class="gallery" tabindex="0" aria-label="Screenshots">${im.shots.map((f, i) => `<img src="${img(a, f)}" alt="${shotAlt(a, i)}" width="540" height="${shotH(a, false)}"${i === 0 ? ' fetchpriority="high"' : ' loading="lazy" decoding="async"'}>`).join("")}</div>
 ${im.wide.length ? `<div class="gallery wide" tabindex="0" aria-label="Apple TV">${im.wide.map((f, i) => `<img src="${img(a, f)}" alt="${esc(`${nm(a)} – Apple TV ${i + 1}`)}" width="960" height="540" loading="lazy" decoding="async">`).join("")}</div>` : ""}
 </section>

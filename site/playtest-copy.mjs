@@ -29,8 +29,15 @@ const basketLabels = {
   fr: "Panier", de: "Korb", pt: "Cesto", it: "Cestino", ru: "Корзина", tr: "Sepet",
   th: "ตะกร้า", id: "Keranjang", ms: "Bakul", fil: "Basket",
 };
+const noDownloadLabels = {
+  en: "No download needed", vi: "Không cần tải", zh: "无需下载", tw: "無需下載",
+  ja: "ダウンロード不要", ko: "다운로드 없이", es: "Sin descarga", fr: "Sans téléchargement",
+  de: "Ohne Download", pt: "Sem precisar baixar", it: "Senza scaricare",
+  ru: "Без скачивания", tr: "İndirme gerekmez", th: "ไม่ต้องดาวน์โหลด",
+  id: "Tanpa unduhan", ms: "Tanpa muat turun", fil: "Hindi kailangang mag-download",
+};
 export const playtestCopy = Object.fromEntries(Object.entries(rows).map(([lang, row]) => {
   const values = row.split("|");
   if (values.length !== keys.length) throw new Error(`Incomplete playtest translation: ${lang}`);
-  return [lang, { ...Object.fromEntries(keys.map((key, index) => [key, values[index]])), basket: basketLabels[lang] }];
+  return [lang, { ...Object.fromEntries(keys.map((key, index) => [key, values[index]])), basket: basketLabels[lang], noDownload: noDownloadLabels[lang] }];
 }));
