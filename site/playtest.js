@@ -4,7 +4,7 @@ const invitation = document.querySelector('[data-playtest-prompt]');
 const playtest = document.querySelector('[data-playtest-modal]');
 const playfield = playtest.querySelector('[data-playtest-screen]');
 const exit = playtest.querySelector('[data-playtest-close]');
-const levels = [1, 30, 60, 98, 115];
+const levels = [1, 29, 60, 98, 115];
 let returnFocus;
 let entrySource;
 let loadedFrame;
