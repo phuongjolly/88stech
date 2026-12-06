@@ -92,18 +92,11 @@ function render(L, page, app) {
   const hasPlaytest = !app || app.slug === "meow-sort";
   const meowApp = apps.find((item) => item.slug === "meow-sort");
   const meowIcon = img(meowApp, imgs[meowApp.slug].iconSm);
-  const playButton = (floating = false) => `<button type="button" class="chip playtest-button${floating ? " playtest-floating" : ""}" data-playtest-open style="--c:${meowApp.color}">
+  const playButton = (floating = false) => `<button type="button" class="chip playtest-button${floating ? " playtest-floating" : ""}" data-playtest-open="${floating ? "home" : "app_button"}" style="--c:${meowApp.color}">
     <img src="${meowIcon}" width="32" height="32" alt="" decoding="async">
     <span class="playtest-button-copy"><span>${esc(playtest.try)}</span><small>${esc(playtest.noDownload)}</small></span><span class="playtest-play-mark" aria-hidden="true"></span>
   </button>`;
   const playtestDialogs = hasPlaytest ? `
-<dialog class="playtest-prompt" data-playtest-prompt aria-labelledby="playtest-question"${app ? ' data-show-on-entry' : ''}>
-  <h2 id="playtest-question">${esc(playtest.ask)}</h2>
-  <form method="dialog">
-    <button value="later" autofocus>${esc(playtest.later)}</button>
-    <button class="playtest-confirm" value="play">${esc(playtest.ok)}</button>
-  </form>
-</dialog>
 <dialog class="playtest-modal" data-playtest-modal data-game-src="${up}meow-sort-playtest/index.html?embedded&amp;lang=${L}" aria-label="${esc(playtest.try)}">
   <div class="playtest-phone">
     <button type="button" class="playtest-close" data-playtest-close aria-label="${esc(playtest.close)}" autofocus>×</button>
@@ -220,7 +213,8 @@ ${badgeHtml(a)}
 <a class="back" href="index.html">← ${u("allApps")}</a>
 <div class="apphead">${im.icon ? `<img class="icon xl" src="${img(a, im.icon)}" alt="${esc(nm(a) + " icon")}" width="128" height="128" fetchpriority="high">` : ""}
 <div>${badgeHtml(a)}<p class="kind">${tx(a.kind)}</p><h1>${tx(a.name)}</h1><p class="lead">${tx(a.tagline)}</p>
-${storeBtns(a, true)}${hasPlaytest ? playButton() : ""}<p class="plat">${u("free")} · ${tx(a.platforms)}</p></div></div></div>
+${storeBtns(a, true)}<p class="plat">${u("free")} · ${tx(a.platforms)}</p>
+${hasPlaytest ? `<div class="playtest-inline"><p>${esc(playtest.ask)}</p>${playButton()}</div>` : ""}</div></div></div>
 <div class="gallery" tabindex="0" aria-label="Screenshots">${im.shots.map((f, i) => `<img src="${img(a, f)}" alt="${shotAlt(a, i)}" width="540" height="${shotH(a, false)}"${i === 0 ? ' fetchpriority="high"' : ' loading="lazy" decoding="async"'}>`).join("")}</div>
 ${im.wide.length ? `<div class="gallery wide" tabindex="0" aria-label="Apple TV">${im.wide.map((f, i) => `<img src="${img(a, f)}" alt="${esc(`${nm(a)} – Apple TV ${i + 1}`)}" width="960" height="540" loading="lazy" decoding="async">`).join("")}</div>` : ""}
 </section>

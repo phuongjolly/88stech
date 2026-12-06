@@ -1,6 +1,5 @@
 'use strict';
 
-const invitation = document.querySelector('[data-playtest-prompt]');
 const playtest = document.querySelector('[data-playtest-modal]');
 const playfield = playtest.querySelector('[data-playtest-screen]');
 const exit = playtest.querySelector('[data-playtest-close]');
@@ -46,11 +45,8 @@ function showGame(trigger, source) {
 }
 
 for (const button of document.querySelectorAll('[data-playtest-open]')) {
-  button.addEventListener('click', () => showGame(button, invitation.hasAttribute('data-show-on-entry') ? "app_button" : "home"));
+  button.addEventListener('click', () => showGame(button, button.dataset.playtestOpen));
 }
-invitation.addEventListener('close', () => {
-  if (invitation.returnValue === 'play') showGame(document.querySelector('[data-playtest-open]'), "app_prompt");
-});
 exit.addEventListener('click', closeGame);
 playtest.addEventListener('cancel', event => {
   event.preventDefault();
@@ -59,7 +55,6 @@ playtest.addEventListener('cancel', event => {
 playtest.addEventListener('close', () => {
   if (!playtest.open) returnFocus?.focus({ preventScroll: true });
 });
-if (invitation.hasAttribute('data-show-on-entry')) invitation.showModal();
 
 window.addEventListener('message', event => {
   if (event.origin !== window.location.origin || event.source !== loadedFrame?.contentWindow || !playtest.open) return;
