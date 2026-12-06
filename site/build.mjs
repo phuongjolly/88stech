@@ -3,6 +3,8 @@
 // English lives at the root, every other language in /<lang>/.
 import fs from "node:fs";
 import path from "node:path";
+import { playtestCopy } from "./playtest-copy.mjs";
+import { apps as baseApps, company } from "./data.mjs";
 import { apps as baseApps, company, otherProducts } from "./data.mjs";
 import { LANGS as L1, ui as ui1, appText as at1 } from "./i18n.mjs";
 import { LANGS2, ui2, appText2 } from "./i18n2.mjs";
@@ -31,6 +33,7 @@ const apps = baseApps.filter((a) => !a.hidden).map((a) => {
   const m = { ...a };
   for (const k of ["name", "short", "kind", "tagline", "badge"]) if (a[k] || x[k]) m[k] = { ...(a[k] || {}), ...(x[k] || {}) };
   m.features = a.features.map((f, i) => ({ ...f, ...((x.features || [])[i] || {}) }));
+  if (a.slug === "live-quiz-88") m.features = m.features.filter((feature) => !["Word Sprint", "Word Builder"].includes(feature.en[0]));
   return m;
 });
 const platforms = {
@@ -61,6 +64,12 @@ for (const a of apps) {
 const css = fs.readFileSync(new URL("./style.css", import.meta.url), "utf8").replace(/\/\*[\s\S]*?\*\//g, "").trim();
 fs.copyFileSync(new URL("./style.css", import.meta.url), path.join(OUT, "style.css"));
 
+const playtestSource = new URL("./meow-sort-playtest/", import.meta.url);
+fs.cpSync(playtestSource, path.join(OUT, "meow-sort-playtest"), { recursive: true });
+fs.copyFileSync(new URL("./playtest.js", import.meta.url), path.join(OUT, "playtest.js"));
+
+fs.writeFileSync(path.join(OUT, "meow-sort-playtest", "copy.js"), `window.meowSortCopy = ${JSON.stringify(playtestCopy)};\n`);
+
 const dirOf = (l) => (l === DEFAULT ? "" : `${l}/`);
 const urlOf = (l, page) => `${SITE}/${dirOf(l)}${page === "index.html" ? "" : page}`;
 const hl = (l) => ({ zh: "zh-Hans", tw: "zh-Hant" }[l] || l);
@@ -80,6 +89,24 @@ function render(L, page, app) {
     return `<div class="stores">${b.join("")}</div>`;
   };
 
+  const playtest = playtestCopy[L] ?? playtestCopy.en;
+  const hasPlaytest = !app || app.slug === "meow-sort";
+  const playButton = `<button type="button" class="playtest-button" data-playtest-open>${esc(playtest.try)}</button>`;
+  const playtestDialogs = hasPlaytest ? `
+<dialog class="playtest-prompt" data-playtest-prompt aria-labelledby="playtest-question"${app ? ' data-show-on-entry' : ''}>
+  <h2 id="playtest-question">${esc(playtest.ask)}</h2>
+  <form method="dialog">
+    <button value="later" autofocus>${esc(playtest.later)}</button>
+    <button class="playtest-button" value="play">${esc(playtest.ok)}</button>
+  </form>
+</dialog>
+<dialog class="playtest-modal" data-playtest-modal data-game-src="${up}meow-sort-playtest/index.html?embedded&amp;lang=${L}" aria-label="${esc(playtest.try)}">
+  <div class="playtest-phone">
+    <button type="button" class="playtest-close" data-playtest-close aria-label="${esc(playtest.close)}" autofocus>×</button>
+    <div class="playtest-screen" data-playtest-screen></div>
+  </div>
+</dialog>
+<script src="${up}playtest.js" defer></script>` : "";
   const title = app ? `${nm(app)} · 88's Technologies` : `88's Technologies · ${ui.heroTitle[L]}`;
   const desc = app ? (app.tagline[L] ?? app.tagline.en) : ui.heroLead[L];
   const homeOg = apps.find((a) => a.slug === "meow-sort");
@@ -142,8 +169,8 @@ ${langMenu}
 <div><h3>${u("contact")}</h3><ul><li><a href="mailto:${company.email}">${company.email}</a></li></ul></div>
 </div><div class="wrap copy">© 2026 ${esc(company.name)}</div></footer>
 <script>document.querySelectorAll('[data-setlang]').forEach(a=>a.addEventListener('click',()=>{try{localStorage.setItem('lang',a.dataset.setlang)}catch(e){}}));
-(function(w,d){var loaded=false;function go(){if(loaded)return;loaded=true;w.dataLayer=w.dataLayer||[];function gtag(){w.dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-TB140GED1R');w.dataLayer.push({'gtm.start':Date.now(),event:'gtm.js'});['https://www.googletagmanager.com/gtm.js?id=GTM-K93V6LJG','https://www.googletagmanager.com/gtag/js?id=G-TB140GED1R'].forEach(function(u){var s=d.createElement('script');s.async=true;s.src=u;d.head.appendChild(s)})}['pointerdown','keydown','scroll','touchstart'].forEach(function(e){w.addEventListener(e,go,{once:true,passive:true})});w.addEventListener('load',function(){setTimeout(go,4500)},{once:true})})(window,document);</script>
-</body></html>`;
+(function(w,d){var loaded=false;function go(){if(loaded)return;loaded=true;w.dataLayer=w.dataLayer||[];function gtag(){w.dataLayer.push(arguments)}w.gtag=gtag;gtag('js',new Date());gtag('config','G-TB140GED1R');for(var event of w.meowDemoQueue||[])gtag('event',event[0],event[1]);w.meowDemoQueue=[];w.dataLayer.push({'gtm.start':Date.now(),event:'gtm.js'});['https://www.googletagmanager.com/gtm.js?id=GTM-K93V6LJG','https://www.googletagmanager.com/gtag/js?id=G-TB140GED1R'].forEach(function(u){var s=d.createElement('script');s.async=true;s.src=u;d.head.appendChild(s)})}['pointerdown','keydown','scroll','touchstart'].forEach(function(e){w.addEventListener(e,go,{once:true,passive:true})});w.addEventListener('load',function(){setTimeout(go,4500)},{once:true})})(window,document);</script>
+${playtestDialogs}</body></html>`;
 
   const shotAlt = (a, i) => esc(`${nm(a)} – screenshot ${i + 1}`);
   const badgeHtml = (a) => a.badge ? `<span class="badge"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.6 5.3 5.9.9-4.3 4.1 1 5.9L12 15.4 6.8 18.2l1-5.9-4.3-4.1 5.9-.9z"/></svg>${tx(a.badge)}</span>` : "";
@@ -175,7 +202,7 @@ ${badgeHtml(a)}
 <section class="hero band"><div class="wrap heroin"><div class="herotext">
 <h1>${u("heroTitle")}</h1><p class="lead">${u("heroLead")}</p>
 <div class="chips">${apps.map((a) => `<a class="chip" href="${a.slug}.html" style="--c:${a.color}">${imgs[a.slug].iconSm ? `<img src="${img(a, imgs[a.slug].iconSm)}" alt="" width="32" height="32" decoding="async">` : ""}${tx(a.short)}</a>`).join("")}</div>
-</div><div class="fan">${fan}</div></div></section>
+${playButton}</div><div class="fan">${fan}</div></div></section>
 <section class="band"><div class="wrap">
 <h2>${u("newRel")}</h2><div class="grid">${fresh.map(card).join("")}</div>
 <h2>${u("more")}</h2><div class="grid">${rest.map(card).join("")}${otherProducts.map(extCard).join("")}</div>
@@ -189,7 +216,7 @@ ${badgeHtml(a)}
 <a class="back" href="index.html">← ${u("allApps")}</a>
 <div class="apphead">${im.icon ? `<img class="icon xl" src="${img(a, im.icon)}" alt="${esc(nm(a) + " icon")}" width="128" height="128" fetchpriority="high">` : ""}
 <div>${badgeHtml(a)}<p class="kind">${tx(a.kind)}</p><h1>${tx(a.name)}</h1><p class="lead">${tx(a.tagline)}</p>
-${storeBtns(a, true)}<p class="plat">${u("free")} · ${tx(a.platforms)}</p></div></div></div>
+${storeBtns(a, true)}${hasPlaytest ? playButton : ""}<p class="plat">${u("free")} · ${tx(a.platforms)}</p></div></div></div>
 <div class="gallery" tabindex="0" aria-label="Screenshots">${im.shots.map((f, i) => `<img src="${img(a, f)}" alt="${shotAlt(a, i)}" width="540" height="${shotH(a, false)}"${i === 0 ? ' fetchpriority="high"' : ' loading="lazy" decoding="async"'}>`).join("")}</div>
 ${im.wide.length ? `<div class="gallery wide" tabindex="0" aria-label="Apple TV">${im.wide.map((f, i) => `<img src="${img(a, f)}" alt="${esc(`${nm(a)} – Apple TV ${i + 1}`)}" width="960" height="540" loading="lazy" decoding="async">`).join("")}</div>` : ""}
 </section>
