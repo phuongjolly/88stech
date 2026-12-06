@@ -63,6 +63,7 @@ h2{font-size:clamp(28px,4vw,40px);margin:8px 0 20px}
 .card{background:var(--soft);border-radius:28px;padding:20px;display:flex;flex-direction:column;gap:14px;color:#2b2233}
 .cardhead{display:flex;gap:14px;align-items:center;text-decoration:none}
 .icon{width:84px;height:84px;border-radius:22%;box-shadow:0 4px 12px -4px rgba(0,0,0,.25);flex:none;background:#fff}
+.kmark{display:grid;place-items:center;background:#1d1724;color:#fff;font-family:"Baloo 2",sans-serif;font-weight:800;font-size:44px;line-height:1}
 .icon.xl{width:clamp(96px,12vw,128px);height:clamp(96px,12vw,128px)}
 .card h3{font-size:24px}
 .kind{margin:2px 0 0;font-weight:700;font-size:14px;color:var(--deep)}
