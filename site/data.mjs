@@ -124,6 +124,7 @@ export const apps = [
   },
   {
     slug: "momo-block",
+    hidden: true,
     color: "#2f8fd8", soft: "#e2f0fb", deep: "#123f63",
     name: { en: "Momo: Block Puzzle", vi: "Momo: Block Puzzle" },
     short: { en: "Momo Block", vi: "Momo Block" },
@@ -145,5 +146,37 @@ export const apps = [
       { en: ["Leaderboards", "Compete on Game Center and earn level trophies."],
         vi: ["Bảng xếp hạng", "Thi đấu trên Game Center và nhận cúp theo cấp."] },
     ],
+  },
+];
+
+export const otherProducts = [
+  {
+    url: "https://www.getkeyin.app",
+    color: "#3d3548", soft: "#f2eff6", deep: "#1d1724",
+    iconText: "K",
+    name: {
+      en: "KeyIn: Multilingual Keyboard",
+      vi: "KeyIn: Bộ gõ Anh · Việt · Trung",
+      zh: "KeyIn：英越中智能输入法",
+      tw: "KeyIn：英越中智慧輸入法",
+      ja: "KeyIn：英・越・中スマートキーボード",
+      ko: "KeyIn: 다국어 스마트 키보드",
+    },
+    kind: {
+      en: "Keyboard · Mac, Windows",
+      vi: "Bàn phím · Mac, Windows",
+      zh: "输入法 · Mac、Windows",
+      tw: "輸入法 · Mac、Windows",
+      ja: "キーボード · Mac・Windows",
+      ko: "키보드 · Mac, Windows",
+    },
+    tagline: {
+      en: "Type English, Vietnamese Telex and Chinese Pinyin together — KeyIn knows which language you're typing, no switching key needed.",
+      vi: "Bộ gõ cho Mac và Windows. Gõ lẫn tiếng Anh, tiếng Việt Telex và tiếng Trung Pinyin; KeyIn tự biết bạn đang gõ tiếng gì, khỏi bấm phím chuyển.",
+      zh: "适用于 Mac 和 Windows 的输入法。混打英语、越南语 Telex 和中文拼音，无需手动切换语言。",
+      tw: "適用於 Mac 與 Windows 的輸入法。混打英語、越南語 Telex 與中文拼音，無需手動切換語言。",
+      ja: "Mac・Windows 向けキーボード。英語・ベトナム語 Telex・中国語ピンインを切り替えなしで自動判別して入力できます。",
+      ko: "Mac과 Windows용 키보드. 영어, 베트남어 Telex, 중국어 병음을 전환 키 없이 자동으로 인식해 입력합니다.",
+    },
   },
 ];

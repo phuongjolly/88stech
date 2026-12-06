@@ -5,6 +5,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { playtestCopy } from "./playtest-copy.mjs";
 import { apps as baseApps, company } from "./data.mjs";
+import { apps as baseApps, company, otherProducts } from "./data.mjs";
 import { LANGS as L1, ui as ui1, appText as at1 } from "./i18n.mjs";
 import { LANGS2, ui2, appText2 } from "./i18n2.mjs";
 import { LANGS3, ui3, appText3 } from "./i18n3.mjs";
@@ -27,7 +28,7 @@ fs.mkdirSync(OUT, { recursive: true });
 const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 
 // merge extra languages into app data
-const apps = baseApps.map((a) => {
+const apps = baseApps.filter((a) => !a.hidden).map((a) => {
   const x = appText[a.slug] || {};
   const m = { ...a };
   for (const k of ["name", "short", "kind", "tagline", "badge"]) if (a[k] || x[k]) m[k] = { ...(a[k] || {}), ...(x[k] || {}) };
@@ -108,7 +109,7 @@ function render(L, page, app) {
 <script src="${up}playtest.js" defer></script>` : "";
   const title = app ? `${nm(app)} · 88's Technologies` : `88's Technologies · ${ui.heroTitle[L]}`;
   const desc = app ? (app.tagline[L] ?? app.tagline.en) : ui.heroLead[L];
-  const homeOg = apps.find((a) => a.slug === "momo-hsk");
+  const homeOg = apps.find((a) => a.slug === "meow-sort");
   const ogImg = app ? abs(app, imgs[app.slug].iconOg) : abs(homeOg, imgs[homeOg.slug].shotsOg[0]);
   const alts = LANGS.map(([l]) => `<link rel="alternate" hreflang="${hl(l)}" href="${urlOf(l, page)}">`).join("\n") + `\n<link rel="alternate" hreflang="x-default" href="${urlOf(DEFAULT, page)}">`;
   const org = { "@type": "Organization", name: company.name, url: SITE, email: company.email };
@@ -192,6 +193,11 @@ ${badgeHtml(a)}
     };
     const fresh = ["meow-sort", "live-quiz-88", "zhong"].map((s) => apps.find((a) => a.slug === s)).filter(Boolean);
     const rest = apps.filter((a) => !fresh.includes(a));
+    const extCard = (p) => `<article class="card" style="--c:${p.color};--soft:${p.soft};--deep:${p.deep}">
+<a class="cardhead" href="${p.url}" target="_blank" rel="noopener"><span class="icon kmark" aria-hidden="true">${esc(p.iconText)}</span>
+<div><h3>${tx(p.name)}</h3><p class="kind">${tx(p.kind)}</p></div></a>
+<p class="tag">${tx(p.tagline)}</p>
+<div class="cardfoot"><a class="store" href="${p.url}" target="_blank" rel="noopener"><span><small>Mac &amp; Windows</small>getkeyin.app</span></a><a class="more" href="${p.url}" target="_blank" rel="noopener">${u("details")} →</a></div></article>`;
     return `${head}${nav}<main>
 <section class="hero band"><div class="wrap heroin"><div class="herotext">
 <h1>${u("heroTitle")}</h1><p class="lead">${u("heroLead")}</p>
@@ -199,7 +205,7 @@ ${badgeHtml(a)}
 ${playButton}</div><div class="fan">${fan}</div></div></section>
 <section class="band"><div class="wrap">
 <h2>${u("newRel")}</h2><div class="grid">${fresh.map(card).join("")}</div>
-<h2>${u("more")}</h2><div class="grid">${rest.map(card).join("")}</div>
+<h2>${u("more")}</h2><div class="grid">${rest.map(card).join("")}${otherProducts.map(extCard).join("")}</div>
 </div></section></main>${foot}`;
   }
 
