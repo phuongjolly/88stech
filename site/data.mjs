@@ -2,6 +2,7 @@
 export const company = {
   name: "88's Technologies Inc.",
   email: "info@88stechnologies.com",
+  sameAs: ["https://apps.apple.com/developer/id1813227110", "https://play.google.com/store/apps/developer?id=88stechnologies"],
 };
 
 export const apps = [
