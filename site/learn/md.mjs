@@ -1,6 +1,6 @@
 // A small Markdown subset for the guides: headings, paragraphs, lists, tables, > notes, **bold**, *emphasis* (one word), `code`,
 // links and [[blocks]]. {ma1} becomes a button that plays the syllable.
-// Links: [text](key:page-key), [text](app:zhong) or a full URL. An unknown key fails the build.
+// Links: [text](key:page-key), [text](app:zhong), [text](#heading-on-this-page) or a full URL. An unknown key fails the build.
 import { mark, SYLLABLES } from "./js/zh-core.js";
 
 const esc = (s) => s.replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
@@ -25,7 +25,7 @@ export function md(src, { link, block, cjkPage }) {
       .replace(/`([^`]+)`/g, (_, c) => hold(`<kbd>${c}</kbd>`))
       .replace(/\{([a-z]+)([1-5])\}/g, (_, a, n) => hold(say(a, n)))
       .replace(/\[([^\]]+)\]\(([^)]+)\)/g, (_, text, to) => {
-        const url = /^https?:/.test(to) ? to : link(to);
+        const url = /^(https?:|#)/.test(to) ? to : link(to);
         return hold(`<a href="${url}"${/^https?:/.test(url) ? ' rel="noopener"' : ""}>${inline(text)}</a>`);
       })
       .replace(/\*\*([^*]+)\*\*/g, (_, b) => `${hold("<strong>")}${b}${hold("</strong>")}`)

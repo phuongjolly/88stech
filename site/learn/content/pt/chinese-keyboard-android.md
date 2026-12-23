@@ -1,15 +1,16 @@
 ---
 title: Como colocar um teclado chinês no Android
 seo: Como colocar teclado chinês no Android e Samsung (pinyin)
-desc: Configure o teclado chinês Zhong no seu celular Android e digite frases inteiras em pinyin ou desenhe caracteres em qualquer app. Passos claros, dicas e soluções.
+desc: Dois jeitos de colocar teclado chinês no Android: Zhong, com frases inteiras em pinyin e significado, ou Gboard e Teclado Samsung. Passos claros e soluções.
 card: Instale o Zhong, ative e digite em qualquer app.
 lead: Este guia configura o Zhong, nosso teclado chinês para Android. Você digita frases inteiras em pinyin, ele prevê a próxima palavra e mostra o significado quando você tem dúvida.
 ---
 > **Resposta rápida:** instale o **Zhong** pelo Google Play, abra e ative quando ele pedir. Depois toque em um campo de texto, toque no ícone de teclado na parte de baixo da tela e escolha Zhong.
+> Prefere o Gboard ou o Teclado Samsung? [Veja a opção 2 mais abaixo](#opcao-2-o-teclado-que-ja-vem-no-celular).
 
 [[cta:zhong]]
 
-## Ative passo a passo
+## Opção 1: Zhong, passo a passo
 
 1. Instale o **Zhong** pelo Google Play e abra o app. É grátis.
 2. Ative o **Zhong** quando o app pedir. Também dá para ativar em **Configurações › Sistema › Teclado › Teclado na tela**. Nos aparelhos Samsung, fica na lista de teclados em **Configurações › Gerenciamento geral**.
@@ -41,6 +42,28 @@ Muitas palavras chinesas têm o mesmo som. Toque em **⌄** para ver todas as op
 [[shot:4|Desenhe 学 e o Zhong encontra.]]
 
 O Zhong Pro, pago, traz também tradução de frases e revisão gramatical com IA que roda no próprio celular.
+
+## Opção 2: o teclado que já vem no celular
+
+O Gboard e o Teclado Samsung também digitam em chinês. Eles mostram só os caracteres, sem pinyin nem significado, então combinam com quem já lê bem em chinês. Também escrevem caracteres tradicionais, o que o Zhong não faz.
+
+### Gboard (a maioria dos celulares)
+
+1. Abra um app em que dê para escrever e toque no campo de texto.
+2. Toque no ícone **⚙ Configurações** acima das teclas.
+3. Toque em **Idiomas** e depois em **Adicionar teclado**.
+4. Escolha **Chinês (simplificado)** ou **Chinês (tradicional)**.
+5. Escolha um layout, como **Pinyin** ou **Escrita à mão**, e toque em **Concluído**.
+
+**Para trocar:** segure a barra de espaço e escolha o idioma.
+
+### Teclado Samsung (Galaxy)
+
+1. Abra **Configurações › Gerenciamento geral › Configurações do Teclado Samsung**.
+2. Toque em **Idiomas e tipos** e depois em **Gerenciar idiomas de entrada**.
+3. Procure o chinês, toque no ícone de download e ative.
+
+**Para trocar:** toque na tecla do globo.
 
 ## Se algo não funcionar
 

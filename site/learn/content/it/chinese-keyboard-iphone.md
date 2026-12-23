@@ -1,15 +1,16 @@
 ---
 title: Come aggiungere la tastiera cinese su iPhone e iPad
 seo: Tastiera cinese su iPhone e iPad: come aggiungerla (pinyin)
-desc: Installa la tastiera cinese Zhong su iPhone o iPad in un minuto e scrivi frasi intere in pinyin, solo le iniziali o a mano in qualsiasi app. Con immagini.
+desc: Due modi per avere la tastiera cinese su iPhone o iPad: Zhong, con frasi intere in pinyin e significati, oppure quella già inclusa da Apple. Con immagini.
 card: Installa Zhong, attivala e scrivi la prima frase.
 lead: Questa guida configura Zhong, la nostra tastiera cinese per iPhone e iPad. È abbastanza veloce per un'intera giornata di messaggi di lavoro e ti mostra il significato quando hai un dubbio. Ci vuole circa un minuto.
 ---
 > **In breve:** installa **Zhong** dall'App Store, aprila, tocca **Open Settings › Tastiere** e attiva **Zhong**. Poi, in qualsiasi app, tieni premuto 🌐 e scegli Zhong.
+> Preferisci la tastiera già inclusa da Apple? [Vedi l'opzione 2 più sotto](#opzione-2-la-tastiera-gia-presente-su-iphone).
 
 [[cta:zhong]]
 
-## Attivala passo dopo passo
+## Opzione 1: Zhong, passo dopo passo
 
 1. Installa **Zhong** e aprila. È gratis e richiede iOS 16 o successivo. L'app è in inglese.
 2. Provala prima dentro l'app: scrivi `nihao` e tocca 你好.
@@ -59,6 +60,18 @@ Il tasto **中** passa alle lettere latine e torna al cinese.
 No. Scrittura, significati, ricerca, grafia a mano e controllo grammaticale funzionano senza. Serve solo per la traduzione delle frasi, una funzione di Zhong Pro (a pagamento) su iOS 26, e per la vibrazione dei tasti.
 
 iOS mostra lo stesso avviso per ogni tastiera aggiunta. Zhong non ha server: quello che scrivi resta sul tuo iPhone. Inoltre non impara nulla nei campi per email, telefono, codici o password.
+
+## Opzione 2: la tastiera già presente su iPhone
+
+iPhone e iPad hanno già una tastiera cinese di Apple. Mostra solo i caratteri, senza pinyin né significato, quindi va bene per chi legge già bene il cinese. Scrive anche i caratteri tradizionali, cosa che Zhong non fa.
+
+1. Apri **Impostazioni**, tocca **Generali**, poi **Tastiera**.
+2. Tocca **Tastiere** in alto, poi **Aggiungi nuova tastiera…**
+3. Scegli **Cinese semplificato** (Cina continentale, Singapore) o **Cinese tradizionale** (Taiwan, Hong Kong).
+4. Spunta **Pinyin – QWERTY**. Spunta anche **Scrittura a mano** se vuoi disegnare i caratteri. Tocca **Fine**.
+5. Tocca un campo di testo e tieni premuto il tasto 🌐 o quello emoji. Scegli la tastiera cinese, indicata come 简体拼音.
+
+Puoi tenerle attive entrambe. Tieni premuto 🌐 per passare dall'una all'altra.
 
 ## Se qualcosa non va
 

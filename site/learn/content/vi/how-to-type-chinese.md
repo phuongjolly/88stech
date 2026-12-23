@@ -43,6 +43,26 @@ KeyIn cho Windows là bản mới ra mắt, dành cho Windows 10 và 11 bản 64
 
 Trên cả hai hệ máy, bạn gõ Pinyin rồi bấm phím cách để lấy gợi ý đầu tiên, hoặc `1` đến `9` để lấy gợi ý khác. Nếu KeyIn đoán sai ngôn ngữ của một từ, bấm `Tab`.
 
+## Bàn phím có sẵn trên Windows và Mac
+
+Windows và macOS đều có sẵn bàn phím tiếng Trung. Hãy dùng nó nếu máy của bạn chưa chạy được KeyIn.
+
+### Windows 11 và 10
+
+1. Mở **Cài đặt › Thời gian & ngôn ngữ › Ngôn ngữ & khu vực** (Windows 10 là **Ngôn ngữ**).
+2. Bấm **Thêm ngôn ngữ** và chọn **Tiếng Trung (Giản thể, Trung Quốc)**. Bạn có thể bỏ chọn phần ngôn ngữ hiển thị.
+3. Nhấn `Win` + `Space` để chuyển sang Microsoft Pinyin.
+4. Nhấn `Shift` để đổi qua lại giữa chữ Hán và chữ Latinh khi đang gõ.
+
+### Mac
+
+1. Mở **Cài đặt hệ thống › Bàn phím**.
+2. Ở mục **Đầu vào văn bản**, bấm **Sửa**, rồi **+**.
+3. Chọn **Tiếng Trung giản thể › Pinyin – Giản thể** và bấm **Thêm**.
+4. Chuyển bằng `Control` + `Space` hoặc phím 🌐.
+
+Trên điện thoại, bàn phím có sẵn là lựa chọn 2 trong bài [iPhone](key:chinese-keyboard-iphone) và [Android](key:chinese-keyboard-android).
+
 ## Trên máy tính của người khác
 
 Dùng [bàn phím tiếng Trung online](key:chinese-keyboard). Công cụ này chạy trên trình duyệt, không cần cài đặt và viết được cả chữ phồn thể.

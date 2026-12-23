@@ -1,15 +1,16 @@
 ---
 title: Como colocar um teclado chinês no iPhone e no iPad
 seo: Como colocar teclado chinês no iPhone e no iPad (pinyin)
-desc: Configure o teclado chinês Zhong no iPhone ou iPad em um minuto e digite frases inteiras em pinyin, só as iniciais ou à mão em qualquer app. Com imagens.
+desc: Dois jeitos de colocar teclado chinês no iPhone ou iPad: Zhong, com frases inteiras em pinyin e significado, ou o teclado que já vem da Apple. Com imagens.
 card: Instale o Zhong, ative e digite sua primeira frase.
 lead: Este guia configura o Zhong, nosso teclado chinês para iPhone e iPad. Ele é rápido o bastante para um dia inteiro de mensagens de trabalho e mostra o significado quando você tem dúvida. Leva cerca de um minuto.
 ---
 > **Resposta rápida:** instale o **Zhong** pela App Store, abra o app, toque em **Abrir Ajustes › Teclados** e ative o **Zhong**. Depois, em qualquer app, segure 🌐 e escolha o Zhong.
+> Prefere o teclado que já vem da Apple? [Veja a opção 2 mais abaixo](#opcao-2-o-teclado-que-ja-vem-no-iphone).
 
 [[cta:zhong]]
 
-## Ative passo a passo
+## Opção 1: Zhong, passo a passo
 
 1. Instale o **Zhong** e abra o app. É grátis e precisa do iOS 16 ou mais recente.
 2. Experimente primeiro dentro do app: digite `nihao` e toque em 你好.
@@ -59,6 +60,18 @@ A tecla **中** muda para letras latinas e volta para o chinês.
 Não. Digitar, ver significados, pesquisar, desenhar e revisar a gramática funciona sem ele. Ele só é necessário para traduzir frases, um recurso do Zhong Pro (pago) no iOS 26, e para a vibração das teclas.
 
 O iOS mostra o mesmo aviso para qualquer teclado que você adicionar. O Zhong não tem servidores: o que você digita fica no seu iPhone. Ele também não aprende em campos de e-mail, telefone, código ou senha.
+
+## Opção 2: o teclado que já vem no iPhone
+
+O iPhone e o iPad já trazem um teclado chinês da Apple. Ele mostra só os caracteres, sem pinyin nem significado, então combina com quem já lê bem em chinês. Ele também escreve caracteres tradicionais, o que o Zhong não faz.
+
+1. Abra **Ajustes**, toque em **Geral** e depois em **Teclado**.
+2. Toque em **Teclados**, no topo, e em **Adicionar Novo Teclado…**
+3. Escolha **Chinês simplificado** (China continental, Singapura) ou **Chinês tradicional** (Taiwan, Hong Kong).
+4. Marque **Pinyin – QWERTY**. Marque também **Escrita à mão** se quiser desenhar os caracteres. Toque em **OK**.
+5. Toque em um campo de texto e segure a tecla 🌐 ou a de emoji. Escolha o teclado chinês, que aparece como 简体拼音.
+
+Dá para deixar os dois ativados. Segure 🌐 para ir de um para o outro.
 
 ## Se algo não funcionar
 

@@ -1,15 +1,16 @@
 ---
 title: Installer un clavier chinois sur iPhone et iPad
 seo: Clavier chinois sur iPhone et iPad : l'installer (pinyin)
-desc: Installez le clavier chinois Zhong sur iPhone ou iPad en une minute, puis tapez des phrases entières en pinyin, des initiales ou à la main dans toutes vos apps.
+desc: Deux façons d'ajouter un clavier chinois sur iPhone ou iPad : Zhong, avec phrases entières en pinyin et sens des mots, ou le clavier intégré d'Apple. En images.
 card: Installez Zhong, activez-le et tapez votre première phrase.
 lead: Ce guide installe Zhong, notre clavier chinois pour iPhone et iPad. Il est assez rapide pour une journée de messages professionnels, et il montre le sens d'un mot quand vous hésitez. Comptez une minute.
 ---
 > **En bref :** installez **Zhong** depuis l'App Store, ouvrez-le, touchez **Ouvrir Réglages › Claviers** et activez **Zhong**. Ensuite, dans n'importe quelle app, maintenez 🌐 et choisissez Zhong.
+> Vous préférez le clavier intégré d'Apple ? [Voyez l'option 2 plus bas](#option-2-le-clavier-deja-present-sur-l-iphone).
 
 [[cta:zhong]]
 
-## L'activer pas à pas
+## Option 1 : Zhong, pas à pas
 
 1. Installez **Zhong** et ouvrez-le. Il est gratuit et demande iOS 16 ou plus récent.
 2. Essayez-le d'abord dans l'app : tapez `nihao` et touchez 你好.
@@ -59,6 +60,18 @@ La touche **中** passe aux lettres latines et revient au chinois.
 Non. La saisie, le sens des mots, la recherche, l'écriture manuscrite et la grammaire fonctionnent sans. Il ne sert qu'à la traduction de phrases, une fonction de Zhong Pro (payant) sous iOS 26, et à la vibration des touches.
 
 iOS affiche le même avertissement pour chaque clavier ajouté. Zhong n'a pas de serveur : ce que vous tapez reste sur votre iPhone. Il n'apprend rien dans les champs d'e-mail, de téléphone, de code ou de mot de passe.
+
+## Option 2 : le clavier déjà présent sur l'iPhone
+
+L'iPhone et l'iPad contiennent un clavier chinois d'Apple. Il n'affiche que des caractères, sans pinyin ni sens : il convient donc à ceux qui lisent déjà bien le chinois. Il écrit aussi les caractères traditionnels, ce que Zhong ne fait pas.
+
+1. Ouvrez **Réglages**, touchez **Général**, puis **Clavier**.
+2. Touchez **Claviers** en haut, puis **Ajouter un clavier…**
+3. Choisissez **Chinois simplifié** (Chine continentale, Singapour) ou **Chinois traditionnel** (Taïwan, Hong Kong).
+4. Cochez **Pinyin – QWERTY**. Cochez aussi **Écriture manuscrite** pour dessiner les caractères. Touchez **OK**.
+5. Touchez un champ de texte, puis maintenez la touche 🌐 ou emoji. Choisissez le clavier chinois, affiché sous le nom 简体拼音.
+
+Vous pouvez garder les deux. Maintenez 🌐 pour passer de l'un à l'autre.
 
 ## Si quelque chose ne marche pas
 

@@ -1,15 +1,16 @@
 ---
 title: iPhone ve iPad'e Çince klavye nasıl eklenir?
 seo: iPhone'a Çince Klavye Ekleme (Pinyin), Resimli Anlatım
-desc: Zhong Çince klavyesini iPhone veya iPad'inize bir dakikada kurun. Her uygulamada cümlenin tamamını pinyin ile, ilk harflerle ya da elle yazın.
+desc: iPhone veya iPad'e Çince klavye eklemenin iki yolu: anlamları göstererek bütün cümle yazan Zhong ya da Apple'ın hazır klavyesi. Resimli adımlar ve çözümler.
 card: Zhong'u kurun, açın, ilk cümlenizi yazın.
 lead: Bu rehberde iPhone ve iPad için Çince klavyemiz Zhong'u kuruyoruz. Bütün gün iş mesajı yazacak kadar hızlıdır, emin olmadığınızda da kelimenin anlamını gösterir. Kurulum yaklaşık bir dakika sürer.
 ---
 > **Kısaca:** App Store'dan **Zhong**'u kurun, uygulamayı açın, **Open Settings › Klavyeler**'e dokunun ve **Zhong**'u açın. Sonra herhangi bir uygulamada 🌐 tuşunu basılı tutup Zhong'u seçin.
+> Apple'ın hazır klavyesini mi istiyorsunuz? [Aşağıdaki 2. seçeneğe bakın](#2-secenek-iphone-da-hazır-gelen-klavye).
 
 [[cta:zhong]]
 
-## Adım adım kurulum
+## 1. seçenek: adım adım Zhong
 
 1. **Zhong**'u kurup açın. Ücretsizdir ve iOS 16 veya üstünü ister. Uygulamanın dili İngilizcedir.
 2. Önce uygulamanın içinde deneyin: `nihao` yazın ve 你好 seçeneğine dokunun.
@@ -59,6 +60,18 @@ lead: Bu rehberde iPhone ve iPad için Çince klavyemiz Zhong'u kuruyoruz. Büt�
 Hayır. Yazma, anlamlar, sözlük, el yazısı ve dil bilgisi denetimi onsuz çalışır. Yalnızca iOS 26'da ücretli Zhong Pro'nun cümle çevirisi ve tuş titreşimi için gerekir.
 
 iOS aynı uyarıyı eklediğiniz her klavye için gösterir. Zhong'un sunucusu yoktur: yazdıklarınız iPhone'unuzda kalır. E-posta, telefon, kod ve şifre alanlarından da bir şey öğrenmez.
+
+## 2. seçenek: iPhone'da hazır gelen klavye
+
+iPhone ve iPad'de Apple'ın Çince klavyesi hazır gelir. Yalnızca karakterleri gösterir, pinyin ve anlam göstermez; bu yüzden Çinceyi zaten iyi okuyanlara uygundur. Zhong'un yazamadığı geleneksel karakterleri de yazar.
+
+1. **Ayarlar**'ı açın, **Genel**'e, ardından **Klavye**'ye dokunun.
+2. Üstteki **Klavyeler**'e, sonra **Yeni Klavye Ekle…** seçeneğine dokunun.
+3. **Basitleştirilmiş Çince** (Çin anakarası, Singapur) ya da **Geleneksel Çince** (Tayvan, Hong Kong) seçin.
+4. **Pinyin – QWERTY** kutusunu işaretleyin. Karakterleri çizmek isterseniz **El Yazısı**'nı da işaretleyin. **Bitti**'ye dokunun.
+5. Bir metin alanına dokunun, 🌐 ya da emoji tuşunu basılı tutun. 简体拼音 adıyla görünen Çince klavyeyi seçin.
+
+İkisini birden açık tutabilirsiniz. Geçiş için 🌐 tuşunu basılı tutun.
 
 ## Bir şey çalışmazsa
 

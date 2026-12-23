@@ -43,6 +43,26 @@ O KeyIn para Windows é uma versão inicial para Windows 10 e 11 de 64 bits.
 
 Nos dois sistemas, digite em pinyin e aperte espaço para a primeira sugestão, ou de `1` a `9` para outra. Se o KeyIn errar o idioma de uma palavra, aperte `Tab`. Se você não escreve em vietnamita, desative esse idioma nos ajustes do KeyIn.
 
+## Os teclados que já vêm no Windows e no Mac
+
+O Windows e o macOS têm um teclado chinês próprio. Use esse se o KeyIn ainda não funciona no seu computador.
+
+### Windows 11 e 10
+
+1. Abra **Configurações › Hora e idioma › Idioma e região** (**Idioma** no Windows 10).
+2. Clique em **Adicionar um idioma** e escolha **Chinês (Simplificado, China)**. Pode desmarcar o idioma de exibição.
+3. Aperte `Win` + `Espaço` para trocar para o Microsoft Pinyin.
+4. Aperte `Shift` para alternar entre chinês e letras enquanto digita.
+
+### Mac
+
+1. Abra **Ajustes do Sistema › Teclado**.
+2. Ao lado de **Entrada de Texto**, clique em **Editar** e depois em **+**.
+3. Escolha **Chinês simplificado › Pinyin – Simplificado** e clique em **Adicionar**.
+4. Troque com `Control` + `Espaço` ou com a tecla 🌐.
+
+No celular, o teclado que já vem instalado é a opção 2 dos guias para [iPhone](key:chinese-keyboard-iphone) e [Android](key:chinese-keyboard-android).
+
 ## Em um computador que não é seu
 
 Use o [teclado chinês online](key:chinese-keyboard). Ele roda no navegador, sem instalar nada, e também escreve caracteres tradicionais.

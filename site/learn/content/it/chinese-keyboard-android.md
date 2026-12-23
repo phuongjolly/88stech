@@ -1,15 +1,16 @@
 ---
 title: Come aggiungere la tastiera cinese su Android
 seo: Tastiera cinese su Android e Samsung: come aggiungerla
-desc: Installa la tastiera cinese Zhong sul tuo telefono Android e scrivi frasi intere in pinyin o disegna i caratteri in qualsiasi app. Passi chiari, consigli e soluzioni.
+desc: Due modi per avere la tastiera cinese su Android: Zhong, con frasi intere in pinyin e significati, oppure Gboard e la tastiera Samsung. Passi chiari e soluzioni.
 card: Installa Zhong, attivala e scrivi in ogni app.
 lead: Questa guida configura Zhong, la nostra tastiera cinese per Android. Scrivi frasi intere in pinyin, lei prevede la parola dopo e ti mostra il significato quando hai un dubbio.
 ---
 > **In breve:** installa **Zhong** da Google Play, aprila e attivala quando te lo chiede. Poi tocca un campo di testo, tocca l'icona della tastiera in fondo allo schermo e scegli Zhong.
+> Preferisci Gboard o la tastiera Samsung? [Vedi l'opzione 2 più sotto](#opzione-2-la-tastiera-gia-presente-sul-telefono).
 
 [[cta:zhong]]
 
-## Attivala passo dopo passo
+## Opzione 1: Zhong, passo dopo passo
 
 1. Installa **Zhong** da Google Play e aprila. È gratis. L'app è in inglese.
 2. Attiva **Zhong** quando l'app lo chiede. Puoi farlo anche da **Impostazioni › Sistema › Tastiera › Tastiera sullo schermo**. Sui Samsung la trovi nell'elenco delle tastiere in **Impostazioni › Gestione generale**.
@@ -41,6 +42,28 @@ Molte parole cinesi hanno lo stesso suono. Tocca **⌄** per vedere tutte le sce
 [[shot:4|Disegna 学 e Zhong lo trova.]]
 
 Zhong Pro, a pagamento, aggiunge la traduzione delle frasi e un controllo grammaticale con IA che gira sul telefono.
+
+## Opzione 2: la tastiera già presente sul telefono
+
+Anche Gboard e la tastiera Samsung scrivono in cinese. Mostrano solo i caratteri, senza pinyin né significato, quindi vanno bene per chi legge già bene il cinese. Scrivono anche i caratteri tradizionali, cosa che Zhong non fa.
+
+### Gboard (la maggior parte dei telefoni)
+
+1. Apri un'app in cui puoi scrivere e tocca il campo di testo.
+2. Tocca l'icona **⚙ Impostazioni** sopra i tasti.
+3. Tocca **Lingue**, poi **Aggiungi tastiera**.
+4. Scegli **Cinese (semplificato)** o **Cinese (tradizionale)**.
+5. Scegli un layout, come **Pinyin** o **Scrittura a mano**, e tocca **Fine**.
+
+**Per cambiare:** tieni premuta la barra spaziatrice e scegli la lingua.
+
+### Tastiera Samsung (Galaxy)
+
+1. Apri **Impostazioni › Gestione generale › Impostazioni Tastiera Samsung**.
+2. Tocca **Lingue e tipi**, poi **Gestione lingue di inserimento**.
+3. Trova il cinese, tocca l'icona di download e attivalo.
+
+**Per cambiare:** tocca il tasto con il globo.
 
 ## Se qualcosa non va
 
