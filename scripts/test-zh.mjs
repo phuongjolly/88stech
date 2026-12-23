@@ -33,6 +33,8 @@ console.log(`typing: ${ok}/${Object.keys(typed).length} right first time`);
 assert.ok(ok / Object.keys(typed).length >= 0.85, "typing accuracy dropped");
 const pick = dict.candidates("nihaoma").find((c) => c.w === "你好"); assert.equal(pick.end, 5);
 assert.equal(dict.candidates("xi'an").find((c) => c.w === "西").end, 3);
+// other keyboards: Russian layout, Turkish ı, typed tone marks, ü
+for (const [a, w] of [["тшрфщ", "你好"], ["nıhao", "你好"], ["nǐhǎo", "你好"], ["lüxing", "旅行"], ["lǚxíng", "旅行"]]) assert.equal(dict.candidates(a)[0].w, w, a);
 
 // reading
 const read1 = (t) => dict.segment(t).map((x) => (x.entry ? dict.pinyin(x.entry).replace(/ /g, "") : x.text)).join(" ");

@@ -186,6 +186,7 @@ export class Dict {
   }
 }
 
+const CYR = "йцукенгшщзфывапролдячсмить", LAT = "qwertyuiopasdfghjklzxcvbnm";
 // Lower-case letters only; `raw` maps positions back to the input, `cuts` holds forced syllable breaks.
 function normalise(input) {
   let s = ""; const raw = [0], cuts = new Set();
@@ -193,7 +194,11 @@ function normalise(input) {
   for (let i = 0; i < t.length; i++) {
     const c = t[i].toLowerCase();
     if (c === "'" || c === "’" || c === " ") { if (s) cuts.add(s.length); raw[s.length] = i + 1; continue; }
-    if (c === "ü") s += "v"; else if (/[a-z]/.test(c)) s += c; else continue;
+    if (/^u.*\u0308/.test(c.normalize("NFD"))) s += "v"; else {
+      // á, ı or İ still mean a or i; Cyrillic letters are read as the Latin keys they share.
+      const k = CYR.indexOf(c), l = k >= 0 ? LAT[k] : c === "ı" ? "i" : c.normalize("NFD")[0];
+      if (/[a-z]/.test(l)) s += l; else continue;
+    }
     raw[s.length] = i + 1;
   }
   return { s, raw, cuts };
