@@ -17,7 +17,7 @@
 .prose a:not(.store,.who,.toolcta),.src a{color:var(--ac);font-weight:700}
 .prose ol{padding-left:0;list-style:none;counter-reset:n}
 .prose ol>li{counter-increment:n;position:relative;padding-left:44px;min-height:32px}
-.prose ol>li::before{content:counter(n);position:absolute;left:0;top:0;width:30px;height:30px;border-radius:10px;display:grid;place-items:center;background:var(--soft);color:var(--deep);font:800 16px "Baloo 2",sans-serif}
+.prose ol>li::before{content:counter(n);position:absolute;left:0;top:0;width:30px;height:30px;border-radius:10px;display:grid;place-items:center;background:var(--soft);color:var(--deep);font:800 16px "Baloo 2","Baloo Alt",sans-serif}
 .toc{border:2px solid var(--line);border-radius:20px;padding:14px 18px;margin-bottom:24px;font-size:16px}
 .prose .toc ol{margin:6px 0 0;counter-reset:none}
 .prose .toc li{padding:0;margin:0;min-height:0}
@@ -30,7 +30,7 @@ kbd{font:700 .86em ui-monospace,Menlo,Consolas,monospace;background:var(--panel)
 [lang^=zh],.hz,.art{font-family:"PingFang SC","Hiragino Sans GB","Noto Sans SC","Noto Sans CJK SC","Microsoft YaHei",sans-serif}
 [lang=zh-Hant]{font-family:"PingFang TC","Noto Sans TC","Noto Sans CJK TC","Microsoft JhengHei",sans-serif}
 .learn kbd+kbd{margin-inline-start:4px}
-.tm{font-family:Nunito,system-ui,sans-serif}
+.tm{font-family:Nunito,"Nunito Alt",system-ui,sans-serif}
 .py,.say,.marks b,.vowels button,#result,.chart button{font-family:system-ui,"Segoe UI",Roboto,"Noto Sans",sans-serif}
 .tablewrap{overflow-x:auto;margin:0 0 20px;border:2px solid var(--line);border-radius:18px}
 .tablewrap table{border-collapse:collapse;width:100%;font-size:16px}
@@ -39,7 +39,7 @@ kbd{font:700 .86em ui-monospace,Menlo,Consolas,monospace;background:var(--panel)
 .tablewrap thead th{background:color-mix(in srgb,var(--line) 45%,transparent);font-weight:800}
 .marks b{font-size:22px}
 .marks code{color:var(--mute);font-size:13px}
-.say{font-size:1em;font-weight:700;border:0;border-radius:99px;background:var(--soft);color:var(--deep);padding:2px 12px 2px 10px;min-height:28px;cursor:pointer;margin:1px 0}
+.say{font-size:1em;font-weight:700;border:0;border-radius:99px;background:var(--soft);color:var(--deep);padding:2px 12px 2px 10px;min-height:28px;cursor:pointer;margin:1px 0;white-space:nowrap}
 .say::before{content:"";display:inline-block;border-block:5px solid transparent;border-inline-start:8px solid currentColor;margin-inline-end:7px}
 .say:hover,.tone:hover,.tonecard:hover{outline:2px solid var(--c)}
 .tones{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:0 0 20px}
@@ -60,11 +60,11 @@ kbd{font:700 .86em ui-monospace,Menlo,Consolas,monospace;background:var(--panel)
 .appcta{background:var(--soft);color:#2b2233;border-radius:24px;padding:20px;margin:28px 0;display:grid;gap:14px}
 .who{display:flex;gap:14px;align-items:center;text-decoration:none}
 .who img{border-radius:16px;flex:none}
-.who b{display:block;font:800 21px/1.15 "Baloo 2",Nunito,sans-serif}
+.who b{display:block;font:800 21px/1.15 "Baloo 2","Baloo Alt",Nunito,"Nunito Alt",sans-serif}
 .who small{display:block;font-size:15.5px;line-height:1.4;margin-top:2px}
 .appcta .plat{margin:0;font-size:14px;color:var(--deep)}
 .toolcta{display:flex;gap:16px;align-items:center;border:2px solid var(--line);border-radius:20px;padding:14px 18px;margin:0 0 20px;text-decoration:none}
-.toolcta b,.lcard b{display:block;font:800 19px/1.2 "Baloo 2",Nunito,sans-serif}
+.toolcta b,.lcard b{display:block;font:800 19px/1.2 "Baloo 2","Baloo Alt",Nunito,"Nunito Alt",sans-serif}
 .toolcta small,.lcard small{font-size:15px;line-height:1.4;color:var(--mute)}
 .toolcta .art{flex:none;font-size:26px;font-weight:700;color:var(--ac)}
 .toolcta:hover{border-color:var(--c)}
@@ -86,7 +86,7 @@ kbd{font:700 .86em ui-monospace,Menlo,Consolas,monospace;background:var(--panel)
 .cand .n{position:absolute;right:9px;top:7px;font-size:12px;color:var(--mute)}
 .cand.more{padding:7px 16px;font-size:22px}
 .tbar,.vowels{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
-.tbtn{font:800 15px Nunito,system-ui,sans-serif;min-height:44px;padding:8px 18px;border-radius:99px;border:2px solid var(--line);background:var(--panel);color:var(--ink);cursor:pointer}
+.tbtn{font:800 15px Nunito,"Nunito Alt",system-ui,sans-serif;min-height:44px;padding:8px 18px;border-radius:99px;border:2px solid var(--line);background:var(--panel);color:var(--ink);cursor:pointer}
 .tbtn:hover{border-color:var(--c)}
 #copy,.tbtn.big{background:var(--btn);color:var(--btnink);border-color:var(--btn)}
 .check{display:flex;gap:8px;align-items:center;min-height:44px}
@@ -128,7 +128,7 @@ kbd{font:700 .86em ui-monospace,Menlo,Consolas,monospace;background:var(--panel)
 .lgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,210px),1fr));gap:14px;margin-bottom:36px}
 .lcard{display:flex;flex-direction:column;gap:6px;background:var(--soft);color:#2b2233;border-radius:22px;padding:18px;text-decoration:none}
 .lcard small{color:#5d5266}
-.lcard .tm{font-family:Nunito,system-ui,sans-serif}
+.lcard .tm{font-family:Nunito,"Nunito Alt",system-ui,sans-serif}
 .lcard .art{font-size:24px;font-weight:700;color:color-mix(in srgb,var(--c) 72%,#000);min-height:36px}
 .lcard:hover{outline:3px solid var(--c)}
 .abar{position:fixed;z-index:6;inset-inline:0;bottom:0;display:flex;gap:10px;align-items:center;background:var(--panel);border-top:1px solid var(--line);padding:8px 10px calc(8px + env(safe-area-inset-bottom,0px));box-shadow:0 -6px 20px -12px rgba(0,0,0,.4)}

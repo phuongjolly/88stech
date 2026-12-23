@@ -21,6 +21,8 @@ const INITIALS = ["", "b", "p", "m", "f", "d", "t", "n", "l", "g", "k", "h", "j"
 const FINALS = "a o e -i er ai ei ao ou an en ang eng ong i ia iao ie iu ian in iang ing iong u ua uo uai ui uan un uang ueng ü üe üan ün".split(" ");
 const ZERO = { "-i": "", ong: "", i: "yi", ia: "ya", iao: "yao", ie: "ye", iu: "you", ian: "yan", in: "yin", iang: "yang", ing: "ying", iong: "yong", u: "wu", ua: "wa", uo: "wo", uai: "wai", ui: "wei", uan: "wan", un: "wen", uang: "wang", ueng: "weng", ü: "yu", üe: "yue", üan: "yuan", ün: "yun" };
 const dict = new Dict(dictText);
+// Example characters follow the page: Traditional for Taiwan, Simplified elsewhere.
+const han = (L, s) => (L === "tw" ? dict.convert(s, "trad") : s), zhTag = (L) => (L === "tw" ? "zh-Hant" : "zh-Hans");
 const chars = {}; // syllable → [most common character for tones 1–4]
 for (const e of [...dict.entries].filter((x) => x.w.length === 1 && x.c < 135).sort((a, b) => a.c - b.c)) {
   if (dict.words.get(e.w) !== e || e.t === "5") continue;
@@ -70,7 +72,7 @@ export function buildLearn({ LANGS, ui, apps, imgs, OUT, shell, storeBtns, urlOf
       if (kind !== "key" || !p) throw new Error(`${L}: unknown link "${to}"`);
       return `${home}${p.path}`;
     };
-    const card = (k) => { const p = pages.find((x) => x.key === k); return `<a class="lcard" href="${home}${p.path}" style="--c:${appOf(p.app).color};--soft:${appOf(p.app).soft}"><span class="art" lang="zh-Hans" aria-hidden="true">${esc(p.art[1])}</span><b>${pinyinFont(esc(text[L][k].title))}</b><small>${esc(text[L][k].card)}</small></a>`; };
+    const card = (k) => { const p = pages.find((x) => x.key === k); return `<a class="lcard" href="${home}${p.path}" style="--c:${appOf(p.app).color};--soft:${appOf(p.app).soft}"><span class="art" lang="${zhTag(L)}" aria-hidden="true">${esc(han(L, p.art[1]))}</span><b>${pinyinFont(esc(text[L][k].title))}</b><small>${esc(text[L][k].card)}</small></a>`; };
     const cta = (slug, key) => {
       const a = appOf(slug), im = imgs[slug];
       return `<aside class="appcta" style="--c:${a.color};--soft:${a.soft};--deep:${a.deep}"><a class="who" href="${home}${slug}.html"><img src="${up}img/${slug}/${im.iconSm}" alt="" width="64" height="64" loading="lazy" decoding="async"><span><b>${tx(a.name)}</b><small>${tx(a.tagline)}</small></span></a>${storeBtns(L, a, { place: key })}<p class="plat">${tx(ui.free)} · ${tx(a.platforms)}</p></aside>`;
@@ -79,33 +81,33 @@ export function buildLearn({ LANGS, ui, apps, imgs, OUT, shell, storeBtns, urlOf
     const S = ios[L] ?? ios.en;
     const block = (key) => (name, arg) => {
       if (name === "cta") return cta(arg, key);
-      if (name === "tool") { const p = pages.find((x) => x.key === arg); return `<a class="toolcta" href="${home}${p.path}"><span class="art" lang="zh-Hans" aria-hidden="true">${esc(p.art[1])}</span><span><b>${pinyinFont(esc(text[L][arg].title))}</b><small>${esc(text[L][arg].card)}</small></span></a>`; }
+      if (name === "tool") { const p = pages.find((x) => x.key === arg); return `<a class="toolcta" href="${home}${p.path}"><span class="art" lang="${zhTag(L)}" aria-hidden="true">${esc(han(L, p.art[1]))}</span><span><b>${pinyinFont(esc(text[L][arg].title))}</b><small>${esc(text[L][arg].card)}</small></span></a>`; }
       if (name === "screens") return `<div class="screens" role="img" aria-label="${esc([S.settings, S.general, S.keyboard, S.keyboards, S.add, S.chs, "Pinyin"].join(" › "))}">${[
         [S.settings, ["", `*${S.general}`, ""]], [S.keyboard, [`*${S.keyboards}`, "", ""]], [S.keyboards, ["English", `*${S.add}`, ""]], [S.chs, ["*Pinyin – QWERTY ✓", "Pinyin – 10 Key", S.hand]],
       ].map(([a, b]) => screen(a, b)).join("")}</div>`;
-      if (name === "tones") return `<div class="tones">${[1, 2, 3, 4].map((n) => `<button type="button" class="tonecard" data-say="ma${n}">${toneSvg[n - 1]}<b>${mark("ma", n)}</b><span class="hz" lang="zh-Hans">${["妈", "麻", "马", "骂"][n - 1]}</span><small>${esc(t[`tone${n}`])}</small></button>`).join("")}</div>`;
+      if (name === "tones") return `<div class="tones">${[1, 2, 3, 4].map((n) => `<button type="button" class="tonecard" data-say="ma${n}">${toneSvg[n - 1]}<b>${mark("ma", n)}</b><span class="hz" lang="${zhTag(L)}">${han(L, "妈麻马骂")[n - 1]}</span><small>${esc(t[`tone${n}`])}</small></button>`).join("")}</div>`;
       if (name === "marks") return `<div class="tablewrap" tabindex="0"><table class="marks"><thead><tr><td></td>${[1, 2, 3, 4].map((n) => `<th scope="col">${esc(t.toneN.replace("{n}", n))}</th>`).join("")}</tr></thead><tbody>${VOWELS.map((v) => `<tr><th scope="row">${v}</th>${[1, 2, 3, 4].map((n) => { const m = mark(v, n); return `<td><b>${m}</b> <code>${m.codePointAt(0).toString(16).toUpperCase().padStart(4, "0")}</code></td>`; }).join("")}</tr>`).join("")}</tbody></table></div>`;
-      if (name === "hsk") return `<div class="tablewrap" tabindex="0"><table><thead><tr><th scope="col">HSK 3.0</th><th scope="col">${esc(t.words)}</th><th scope="col">${esc(t.newWords)}</th><th scope="col">${esc(t.words)} (HSK 2.0)</th></tr></thead><tbody>${[["1", 300, 300, 150], ["2", 500, 200, 300], ["3", 1000, 500, 600], ["4", 2000, 1000, 1200], ["5", 3600, 1600, 2500], ["6", 5400, 1800, 5000], ["7–9", 11000, 5600, "–"]].map((r) => `<tr><th scope="row">HSK ${r[0]}</th>${r.slice(1).map((c) => `<td>${typeof c === "number" ? c.toLocaleString(hl(L)) : c}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`;
+      if (name === "hsk") return `<div class="tablewrap" tabindex="0"><table><thead><tr><th scope="col">HSK 3.0</th><th scope="col">${esc(t.words)}</th><th scope="col">${esc(t.newWords)}</th><th scope="col">${esc(t.words)} (HSK 2.0)</th></tr></thead><tbody>${[["1", 300, 300, 150], ["2", 500, 200, 300], ["3", 1000, 500, 600], ["4", 2000, 1000, 1200], ["5", 3600, 1600, 2500], ["6", 5400, 1800, 5000], ["7–9", 11000, 5600, "–"]].map((r) => `<tr><th scope="row">HSK&nbsp;${r[0]}</th>${r.slice(1).map((c) => `<td>${typeof c === "number" ? c.toLocaleString(hl(L)) : c}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`;
       throw new Error(`unknown block [[${name}]]`);
     };
 
     const btn = (id, label) => `<button type="button" id="${id}" class="tbtn">${esc(label)}</button>`;
     const styles = `<fieldset class="seg"><legend class="vh">${esc(t.format)}</legend>${[["marks", "nǐ hǎo"], ["nums", "ni3 hao3"], ["none", "ni hao"]].map(([v, s], i) => `<label><input type="radio" name="style" value="${v}"${i ? "" : " checked"}><span>${s}</span></label>`).join("")}</fieldset>`;
-    const word = (py, hz, mean) => `<span class="word"><span class="py">${py}</span><span class="hz" lang="zh-Hans">${hz}</span><span class="mean"${L === "vi" || L === "en" ? "" : ' lang="en"'}>${mean}</span></span>`;
-    const vi = L === "vi", xue = L === "tw" ? "學" : "学";
+    const word = (py, hz, mean) => `<span class="word"><span class="py">${py}</span><span class="hz" lang="${zhTag(L)}">${hz}</span><span class="mean"${L === "vi" || L === "en" ? "" : ' lang="en"'}>${mean}</span></span>`;
+    const vi = L === "vi", xue = han(L, "学");
     const widget = {
-      "chinese-keyboard": () => `<section class="tool" data-tool="keyboard"><label class="vh" for="out">${esc(t.outLabel)}</label><textarea id="out" rows="3" lang="zh-Hans" placeholder="${esc(t.outPh)}"></textarea>
+      "chinese-keyboard": () => `<section class="tool" data-tool="keyboard"><label class="vh" for="out">${esc(t.outLabel)}</label><textarea id="out" rows="3" lang="${zhTag(L)}" placeholder="${esc(t.outPh)}"></textarea>
 <div class="ime"><label for="py">${esc(t.pyLabel)}</label><input id="py" type="text" placeholder="nihao" autocapitalize="none" autocorrect="off" autocomplete="off" spellcheck="false" enterkeyhint="enter" aria-describedby="hint"></div>
 <p id="hint" class="hint">${esc(t.imeHint)}</p><p id="status" class="status" role="status"></p><ul id="cands" class="cands"></ul>
 <div class="tbar">${btn("copy", t.copy)}${btn("speak", t.listen)}${btn("clear", t.clear)}<label class="check"><input type="checkbox" id="trad"${L === "tw" ? " checked" : ""}> ${esc(t.trad)}</label></div><div id="reading" class="reading" aria-live="off"></div></section>`,
-      "chinese-to-pinyin": () => `<section class="tool" data-tool="converter"><label for="src">${esc(t.srcLabel)}</label><textarea id="src" rows="3" lang="${L === "tw" ? "zh-Hant" : "zh-Hans"}">你好，我想${xue}中文。</textarea>${styles}
+      "chinese-to-pinyin": () => `<section class="tool" data-tool="converter"><label for="src">${esc(t.srcLabel)}</label><textarea id="src" rows="3" lang="${zhTag(L)}">你好，我想${xue}中文。</textarea>${styles}
 <p id="status" class="status" role="status"></p><label for="result">Pinyin</label><textarea id="result" rows="2" readonly>nǐhǎo, wǒ xiǎng xué zhōngwén.</textarea>
 <div class="tbar">${btn("copy", t.copyPinyin)}${btn("speak", t.listen)}${btn("clear", t.clear)}</div><div id="reading" class="reading">${word("nǐhǎo", "你好", vi ? "xin chào" : "hello")}<span class="punct">，</span>${word("wǒ", "我", vi ? "tôi" : "I; me")}${word("xiǎng", "想", vi ? "muốn; nghĩ; nhớ" : "want; think; miss")}${word("xué", xue, vi ? "học" : "to learn")}${word("zhōngwén", "中文", vi ? "tiếng Trung" : "Chinese language")}<span class="punct">。</span></div></section>`,
       "pinyin-tone-marks": () => `<section class="tool" data-tool="marks"><label for="src">${esc(t.numLabel)}</label><textarea id="src" rows="3" autocapitalize="none" autocorrect="off" spellcheck="false">ni3 hao3! wo3 xue2 zhong1wen2.</textarea>
 <div id="vowels" class="vowels">${VOWELS.map((v) => `<span>${[1, 2, 3, 4].map((n) => `<button type="button">${mark(v, n)}</button>`).join("")}</span>`).join("")}<span><button type="button">ü</button></span></div>
 <label for="result">${esc(t.markLabel)}</label><textarea id="result" rows="3" readonly>${numbersToMarks("ni3 hao3! wo3 xue2 zhong1wen2.")}</textarea><div class="tbar">${btn("copy", t.copyPinyin)}${btn("tonums", "nǐ → ni3")}${btn("clear", t.clear)}</div></section>`,
-      "pinyin-chart": () => `<section class="tool" data-tool="chart"><div id="panel" class="panel"><b>ma</b>${[1, 2, 3, 4].map((n) => `<button type="button" class="tone" data-say="ma${n}"><span class="py">${mark("ma", n)}</span><span class="hz" lang="zh-Hans">${["妈", "麻", "马", "骂"][n - 1]}</span></button>`).join("")}</div>
-${chartHtml(t)}<script type="application/json" id="chart-data">${JSON.stringify(Object.fromEntries(Object.entries(chars).map(([k, v]) => [k, v.join(",")])))}</script>
+      "pinyin-chart": () => `<section class="tool" data-tool="chart"><div id="panel" class="panel"><b>ma</b>${[1, 2, 3, 4].map((n) => `<button type="button" class="tone" data-say="ma${n}"><span class="py">${mark("ma", n)}</span><span class="hz" lang="${zhTag(L)}">${han(L, "妈麻马骂")[n - 1]}</span></button>`).join("")}</div>
+${chartHtml(t)}<script type="application/json" id="chart-data">${JSON.stringify(Object.fromEntries(Object.entries(chars).map(([k, v]) => [k, han(L, v.join(","))])))}</script>
 <div class="quiz"><h2 id="tone-quiz">${esc(t.quizTitle)}</h2><p>${esc(t.quizAsk)}</p><button type="button" id="quiz-play" class="tbtn big">▶ ${esc(t.quizPlay)}</button><div id="quiz-opts" class="panel"></div><p id="quiz-msg" role="status"></p></div></section>`,
     };
     const toolStrings = { v: version, gloss: vi ? "vi" : "en", copied: t.copied, loading: t.loading, offline: t.offline, noMatch: t.noMatch, more: t.more, quizAgain: `▶ ${t.quizReplay}`, quizNext: `▶ ${t.quizNext}`, quizRight: `✓ ${t.quizRight}`, quizWrong: `✗ ${t.quizWrong}` };
@@ -160,6 +162,6 @@ ${p.sources ? `<p class="src">${esc(t.sources)}: ${p.sources.map((s) => `<a href
   }
 
   // Tools and guides to feature on the home and app pages.
-  const cards = (L, keys, home = "") => `<div class="lgrid">${keys.map((k) => { const p = pages.find((x) => x.key === k), a = apps.find((x) => x.slug === p.app); return `<a class="lcard" href="${home}${p.path}" style="--c:${a.color};--soft:${a.soft}"><span class="art" lang="zh-Hans" aria-hidden="true">${esc(p.art[1])}</span><b>${pinyinFont(esc(text[L][k].title))}</b><small>${esc(text[L][k].card)}</small></a>`; }).join("")}</div>`;
+  const cards = (L, keys, home = "") => `<div class="lgrid">${keys.map((k) => { const p = pages.find((x) => x.key === k), a = apps.find((x) => x.slug === p.app); return `<a class="lcard" href="${home}${p.path}" style="--c:${a.color};--soft:${a.soft}"><span class="art" lang="${zhTag(L)}" aria-hidden="true">${esc(han(L, p.art[1]))}</span><b>${pinyinFont(esc(text[L][k].title))}</b><small>${esc(text[L][k].card)}</small></a>`; }).join("")}</div>`;
   return { cards, count: LANGS.length * (pages.length + 1), chartCount };
 }
