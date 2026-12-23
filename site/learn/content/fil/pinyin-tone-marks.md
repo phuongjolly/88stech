@@ -28,9 +28,9 @@ Kopyahin ang letra sa table, o gamitin ang code. Sa Microsoft Word para sa Windo
 
 [[marks]]
 
-## Mag-type ng tono nang wala ang page na ito
+## Nasa iyo na ba ang Chinese text?
 
-Kaya rin ito ng phone at Mac. Nasa [paano mag-type ng Pinyin na may tono](key:how-to-type-pinyin) ang steps para sa bawat device.
+Kung oo, hindi mo na kailangang mag-type: isusulat ng converter namin ang Pinyin para sa iyo. Nasa [Paano mag-type ng Pinyin na may tone marks](key:how-to-type-pinyin) ang iba pang paraan.
 
 [[tool:chinese-to-pinyin]]
 

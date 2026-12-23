@@ -1,15 +1,19 @@
 ---
 title: Pinyin chart with audio
-seo: Pinyin Chart with Audio: Every Syllable in All 4 Tones
-desc: Interactive Pinyin chart. Tap any Mandarin syllable to hear it in all four tones, see an example character, and test your ear with a tone quiz.
-card: Tap a syllable, hear all four tones, take the tone quiz.
-lead: Every syllable of Mandarin in one table. Tap one to hear it, then compare its four tones. The tone quiz under the chart trains your ear.
+seo: Pinyin Chart with Audio: bo po mo fo, All 4 Tones
+desc: The bo po mo fo Pinyin chart with audio. Tap an initial or final, hear every syllable in all four tones, and test your ear with a tone quiz. Easy on a phone.
+card: bo po mo fo with audio, all four tones and a tone quiz.
+lead: Learn the sounds of Mandarin the way Chinese children do: bo, po, mo, fo. Tap a letter to hear it, then compare the four tones of every syllable.
 ---
-## How to read the chart
+## How to use the chart
 
-A Mandarin syllable has up to two parts. The **initial** is the consonant at the start (across the top). The **final** is the rest (down the side). m + a = ma. Some syllables have no initial; they are in the first column, spelled with y or w.
+A Mandarin syllable has up to two parts. The **initial** is the consonant at the start: b, p, m, f. The **final** is the rest: a, ai, ang. m + a = ma.
 
-Empty cells are combinations that Mandarin does not use. That is why there are only about 400 syllables to learn, and why the tones matter so much: they keep words apart.
+A consonant alone is hard to hear, so it is read with a vowel: bo, po, mo, fo, de, te, ne, le. The small line on each button shows what you will hear. In real words, use only the consonant: b + a is ba, not "bo-a".
+
+**y** and **w** are how a syllable is spelled when it has no initial: i becomes yi, u becomes wu.
+
+Only about 400 syllables exist, and that is why the tones matter so much: they keep words apart. All of them are in the full table. Tick **ㄅㄆㄇㄈ** to see the Zhuyin symbols used in Taiwan.
 
 ## The four tones
 
@@ -30,7 +34,7 @@ There is also a light, **neutral tone** with no mark, like the second syllable o
 
 ## How to practise
 
-1. Learn one column a day and say each syllable after the recording.
+1. Press **Play all** and repeat after the recording: one row a day is enough.
 2. Do ten rounds of the tone quiz. Aim for nine out of ten.
 3. Then learn real words. Sounds stick when they mean something.
 

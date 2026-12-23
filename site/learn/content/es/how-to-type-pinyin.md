@@ -1,56 +1,43 @@
 ---
 title: Cómo escribir pinyin con tonos
-seo: Cómo escribir pinyin con tonos en iPhone, Word y Mac
-desc: Escribe ā á ǎ à y ǖ ǘ ǚ ǜ en iPhone, Android, Mac, Windows y Word. Combinaciones de teclas para cada tono, códigos de Word y un conversor online gratis.
-card: ā á ǎ à y ü en cualquier móvil u ordenador.
-lead: Para escribir caracteres no necesitas los tonos. Pero en apuntes, deberes y tarjetas quieres pinyin de verdad, como nǐ hǎo. Así se ponen las tildes en cada dispositivo.
+seo: Cómo escribir pinyin con tonos (ā á ǎ à) en móvil y PC
+desc: Escribe ā á ǎ à y ǖ ǘ ǚ ǜ en cualquier móvil u ordenador con nuestra herramienta gratis, pasa texto chino a pinyin o usa los códigos de Microsoft Word.
+card: ā á ǎ à y ü en cualquier móvil y ordenador.
+lead: Para escribir caracteres chinos no hacen falta los tonos. Pero en apuntes, deberes y tarjetas quieres un pinyin completo, como nǐ hǎo. Nuestras dos herramientas gratuitas lo escriben por ti en cualquier dispositivo.
 ---
-> **Lo más rápido:** escribe `ni3 hao3` en nuestra [herramienta de tonos](key:pinyin-tone-marks) y copia nǐ hǎo.
+## Lo más rápido: escribir el número del tono
 
-## iPhone y iPad
+1. Abre la [herramienta de tonos](key:pinyin-tone-marks) en el móvil o el ordenador.
+2. Escribe un número después de cada sílaba: `ni3 hao3`.
+3. Copia el resultado: nǐ hǎo.
 
-1. Añade el teclado **Chino simplificado › Pinyin – QWERTY** ([pasos](key:chinese-keyboard-iphone)).
-2. En ese teclado, mantén pulsada una vocal.
-3. Desliza hasta el tono que quieras: ā á ǎ à.
+Para la ü escribe `v`: `lv4` se convierte en lǜ. El tono neutro no lleva número.
 
-Para la ü y sus tonos, mantén pulsada la `v` (en algunas versiones, la `u`).
+[[tool:pinyin-tone-marks]]
 
-## Mac
+## ¿Ya tienes los caracteres?
 
-1. Abre **Ajustes del Sistema › Teclado › Entrada de texto › Editar**, haz clic en **+** y añade **ABC – Extendido** (en Inglés).
-2. Cámbiate a él y pulsa estas teclas seguidas de la vocal:
+Entonces no escribas el pinyin. Pega el texto en el [conversor de chino a pinyin](key:chinese-to-pinyin) y tendrás la línea entera, con tonos y con el significado de cada palabra debajo.
 
-| Tono | Teclas | Ejemplo |
-|---|---|---|
-| 1.º | `Opción` + `A` | `Opción` + `A` y luego a → ā |
-| 2.º | `Opción` + `E` | `Opción` + `E` y luego a → á |
-| 3.º | `Opción` + `V` | `Opción` + `V` y luego a → ǎ |
-| 4.º | `Opción` + `` ` `` | `Opción` + `` ` `` y luego a → à |
+[[tool:chinese-to-pinyin]]
 
-Para ǖ ǘ ǚ ǜ, pulsa las teclas del tono y después `V`.
+¿Aún no tienes el texto? Escríbelo en el móvil con **Zhong** y pégalo. El teclado muestra el pinyin con tonos de cada palabra que sugiere, así compruebas un tono sin salir del chat.
 
-## Windows
+[[cta:zhong]]
 
-Windows no trae una forma de escribir los cuatro tonos. El teclado español da á y à, pero no ā ni ǎ.
+## En Microsoft Word
 
-- **En Microsoft Word:** escribe el código de la letra y pulsa `Alt` + `X`. Por ejemplo, `01CE` da ǎ.
-- **En el resto:** usa la [herramienta de tonos](key:pinyin-tone-marks) y pega.
+Word para Windows convierte un código en letra: escribe el código y pulsa `Alt` + `X`. Por ejemplo, `01CE` da ǎ.
 
 [[marks]]
 
-## Android
-
-Mantén pulsada una vocal en Gboard para ver sus acentos. Suelen estar ā á à, pero a menudo falta la ǎ del tercer tono. En ese caso, cópiala de la [herramienta de tonos](key:pinyin-tone-marks).
-
 ## ¿Dónde va la tilde?
 
-- **a** y **e** la llevan siempre: hǎo, xiè.
-- En **ou**, va en la o: dōu.
-- En los demás casos, en la última vocal: guì, liú.
-- El tono neutro no lleva: māma.
+- **a** y **e** siempre la llevan: hǎo, xiè.
+- En **ou** va sobre la o: dōu.
+- En los demás casos va sobre la última vocal: guì, liú.
+- El tono neutro no lleva marca: māma.
 
-## Pasar un texto entero a pinyin
+## Ten la herramienta a un toque
 
-Si ya tienes los caracteres, no escribas el pinyin a mano. El [conversor de chino a pinyin](key:chinese-to-pinyin) lo hace por ti, con sus tonos.
-
-[[cta:zhong]]
+En el móvil, abre la herramienta de tonos y añádela a la pantalla de inicio desde el botón de compartir o el menú del navegador. Se abrirá como una app.

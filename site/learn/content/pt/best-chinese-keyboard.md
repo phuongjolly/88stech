@@ -1,58 +1,55 @@
 ---
-title: O melhor teclado chinês para quem está aprendendo
-seo: Melhor teclado chinês para iPhone e Android (2026)
-desc: Apple, Gboard, Samsung, Sogou ou Zhong? Os pontos fortes e fracos de cada teclado chinês, e qual combina com você se está aprendendo mandarim.
-card: Teclados do celular, Sogou e Zhong comparados.
-lead: O melhor teclado chinês depende de quanto você já lê. Quem lê bem quer velocidade. Quem está aprendendo precisa saber qual sugestão é a certa.
+title: O melhor teclado chinês para trabalhar e aprender
+seo: Melhor teclado chinês para iPhone e Android: comparação
+desc: O que um bom teclado chinês precisa ter se você digita o dia todo, e o que importa para quem está aprendendo. Zhong, Apple, Gboard, Samsung e Sogou comparados.
+card: O que observar, e o Zhong comparado com os outros.
+lead: Um bom teclado chinês acerta a frase de primeira, não atrapalha e mantém suas mensagens em segredo. Veja como avaliar e onde está o nosso.
 ---
-> **O Zhong, um dos teclados desta página, é nosso.** Também contamos o que ele não faz, para você julgar por conta própria.
+> **O Zhong, um dos teclados desta página, é nosso.** Contamos também o que ele não faz, para você julgar.
 
-## Em resumo
+## Resumindo
 
-- **Você lê bem chinês:** fique com o teclado do celular. É grátis e bom.
-- **Você está aprendendo:** adicione o Zhong para ver significados, pinyin e ajuda com gramática.
-- **Você precisa de caracteres tradicionais:** use Apple, Gboard ou Samsung. O Zhong só escreve em simplificado.
-
-## Comparação
-
-| | Apple | Gboard, Samsung | Zhong |
-|---|---|---|---|
-| Feito para | Uso diário | Uso diário | Quem aprende chinês |
-| Entrada por pinyin | Sim | Sim | Sim, frases inteiras |
-| Significado de cada palavra | Não | Não | Sim |
-| Pinyin com tons | Não | Não | Sim |
-| Escrita à mão | Sim | Sim | Sim |
-| Correção de gramática | Não | Não | Sim, erros comuns |
-| Caracteres tradicionais | Sim | Sim | Não |
-| Preço | Grátis | Grátis | Grátis, Pro opcional |
-
-## Teclado chinês da Apple
-
-Está em todo iPhone e iPad, é rápido e funciona em qualquer lugar. Tem muitos layouts, de 10 teclas a traços. Mas não mostra significado: `shi` deixa você diante de uma parede de caracteres. [Como ativar](key:chinese-keyboard-iphone).
-
-## Gboard e Teclado Samsung
-
-Confiáveis, já instalados e fáceis de alternar entre idiomas. São a escolha certa para o tradicional no Android. Como o da Apple, supõem que você sabe ler as sugestões. [Como ativar](key:chinese-keyboard-android).
-
-## Sogou e outros apps chineses
-
-O Sogou é muito popular na China pelas gírias, figurinhas e vocabulário enorme. O app e os ajustes são em chinês, então serve para quem já lê bem. Em qualquer teclado, leia o que ele faz com seus dados antes de liberar o acesso total.
-
-## Zhong
-
-O Zhong nasceu de uma ideia: você deve entender o que está digitando.
-
-- Cada sugestão vem com pinyin, e uma linha acima diz o que a palavra significa. Abra a lista completa para comparar os significados. No iPhone são 11 idiomas, incluindo português; no Android, inglês e vietnamita.
-- Desenhe um caractere que você não sabe ler e o Zhong encontra.
-- Ele aponta erros comuns, como 一个书 em vez de 一本书, com a regra e o nível HSK.
-- Tudo funciona no seu celular. O que você digita não é enviado a lugar nenhum.
-
-**O que falta:** caracteres tradicionais, figurinhas e sincronização na nuvem. Tradução ilimitada de frases, sugestões de gramática com IA, significado embaixo de cada sugestão e a maioria dos temas fazem parte do Zhong Pro, que é pago.
+- **Você escreve em chinês todo dia:** use o Zhong. Frases inteiras, iniciais, sugestões que aprendem com você, sem anúncios, e nada é enviado.
+- **Você está aprendendo:** use o Zhong. Ele também mostra pinyin e significado, e confere sua gramática.
+- **Você escreve em tradicional:** o Zhong ainda não é para você. Ele só escreve em simplificado.
 
 [[cta:zhong]]
 
-## Decida em um minuto
+## O que observar se você digita o dia todo
 
-Digite `shijian` no seu teclado atual. Se souber na hora se precisa de 时间, 事件 ou 实践, fique com ele. Se teve que consultar, um teclado para estudantes poupa esse passo todas as vezes.
+- **Frases inteiras.** Um teclado que lê a frase toda escolhe 时间 ou 事件 pelo contexto. Palavra por palavra, você escolhe toda vez.
+- **Iniciais.** No iPhone, o Zhong transforma `njtzmy` em 你今天怎么样.
+- **Tolerância a erros.** No iPhone, se você tocar na tecla ao lado, o Zhong oferece a palavra que você queria.
+- **Aprender no próprio aparelho.** No iPhone, as frases que você escolhe sobem na próxima vez. Dá para desligar ou apagar.
+- **Privacidade.** Suas mensagens de trabalho passam pelo teclado. O Zhong não tem servidores nem pede conta.
 
-Quer testar antes? O [teclado chinês online](key:chinese-keyboard) mostra os significados no navegador.
+## O que observar se você está aprendendo
+
+- **Significados no teclado.** Em português e mais 10 idiomas no iPhone; em inglês e vietnamita no Android.
+- **Pinyin com tons** em cada opção, para aprender o som junto com o caractere.
+- **Escrita à mão** para caracteres que você não sabe ler.
+- **Revisão gramatical** de erros típicos, como 一个书 no lugar de 一本书, com o nível HSK.
+
+## Lado a lado
+
+| | Zhong | Apple | Gboard, Samsung |
+|---|---|---|---|
+| Frases inteiras em pinyin | Sim | Sim | Sim |
+| Significado de cada palavra | Sim | Não | Não |
+| Pinyin com tons | Sim | Não | Não |
+| Revisão de gramática chinesa | Sim, erros comuns | Não | Não |
+| Escrita à mão | Sim | Sim | Sim |
+| Caracteres tradicionais | Não | Sim | Sim |
+| Preço | Grátis, com Pro opcional | Grátis | Grátis |
+
+O **Sogou** é muito popular na China pelas gírias e figurinhas. O app e os ajustes são em chinês, então combina com quem já lê bem.
+
+## O que o Zhong não tem
+
+Não tem caracteres tradicionais, figurinhas nem sincronização na nuvem. Tradução de frases, sugestões de gramática com IA, significado embaixo de cada sugestão e a maioria dos temas são do Zhong Pro, pago.
+
+## O teste de um minuto
+
+Digite `shijian` no teclado que você usa hoje. Dá para saber na hora se você precisa de 时间, 事件 ou 实践? Depois digite de novo uma frase longa da sua última conversa e conte as correções. Faça o mesmo no Zhong e fique com o que precisar de menos.
+
+Como configurar: [iPhone e iPad](key:chinese-keyboard-iphone), [Android](key:chinese-keyboard-android). Ou experimente antes o [teclado online](key:chinese-keyboard).

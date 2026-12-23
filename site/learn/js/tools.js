@@ -27,15 +27,20 @@ async function copy(text, btn) {
   const old = btn.textContent; btn.textContent = T.copied; setTimeout(() => (btn.textContent = old), 1400);
 }
 // Reads Chinese aloud with a Mandarin voice on the device (online voices would send the text away), or syllable clips.
-let player;
-const playClips = async (list) => {
-  player?.pause();
-  for (const s of list) {
-    const a = (player = new Audio(new URL(`audio/${s}.mp3`, base)));
-    const done = new Promise((r) => { a.onended = r; a.onerror = r; a.onpause = r; });
-    try { await a.play(); } catch { return; }
-    await done; if (player !== a) return;
+// One audio element for everything: iPhones only let an element that a tap has started play the next clip by itself.
+let player, halt;
+const playClips = async (list, onClip) => {
+  halt?.();
+  player ||= new Audio();
+  let stopped = false;
+  for (const [i, s] of list.entries()) {
+    const done = new Promise((r) => { player.onended = player.onerror = () => r(); halt = () => { stopped = true; player.pause(); r(); }; });
+    onClip?.(i);
+    player.src = new URL(`audio/${s}.mp3`, base);
+    try { await player.play(); } catch { break; }
+    await done; if (stopped) break;
   }
+  onClip?.(-1);
 };
 function speak(text, clips) {
   if (!text) return;
@@ -179,21 +184,62 @@ const kinds = {
 
   /* ---------- 4. Pinyin chart ---------- */
   chart() {
-    const panel = $("#panel"), chars = JSON.parse($("#chart-data").textContent);
-    const show = (b) => {
-      const syl = b.textContent.replace("ü", "v");
+    const chars = JSON.parse($("#chart-data").textContent), hzLang = /Hant/.test(document.documentElement.lang) ? "zh-Hant" : "zh-Hans";
+    const key = (syl) => syl.replace("ü", "v"), samples = (syl) => (chars[key(syl)] || "").split(",");
+    const toneButtons = (syl) => [1, 2, 3, 4].map((t) => {
+      const x = el("button", "tone"), hz = el("span", "hz", samples(syl)[t - 1] || "–");
+      x.type = "button"; x.dataset.say = key(syl) + t; hz.lang = hzLang;
+      x.append(el("span", "py", mark(key(syl), t)), hz); return x;
+    });
+    const say = (syl) => { playClips([`${key(syl)}1`]); use(); };
+
+    // Which syllables start or end with a letter: read off the full table.
+    const table = $(".chart table"), heads = [...table.tHead.rows[0].cells].map((c) => c.textContent);
+    const syllables = [...table.tBodies[0].rows].flatMap((r) => [...r.cells].slice(1).map((c, i) => ({ i: heads[i + 1], f: r.cells[0].textContent, s: c.textContent })).filter((x) => x.s));
+    const family = (part, k) => syllables.filter((x) => part === "initials" ? (/^[yw]$/.test(k) ? x.i === "–" && x.s[0] === k : x.i === k) : x.f === k).map((x) => x.s).concat(part === "finals" && k === "i" ? family(part, "-i") : []);
+
+    // A tap on a letter reads it and opens its syllables: under the row on a phone, at the side on a wide screen.
+    for (const grid of document.querySelectorAll(".recite")) {
+      const tiles = [...grid.querySelectorAll(".pt")], box = el("div", "pbox"), four = el("div", "ptones"), list = el("div", "chips2");
+      box.append(four, list);
+      const pick = (syl) => { four.replaceChildren(...toneButtons(syl)); for (const c of list.children) c.classList.toggle("on", c.textContent === syl); };
+      const open = (tile) => {
+        for (const x of tiles) { x.classList.toggle("on", x === tile); x.setAttribute("aria-expanded", x === tile); }
+        list.replaceChildren(...family(grid.dataset.part, tile.dataset.k).map((s) => { const c = el("button", "", s); c.type = "button"; return c; }));
+        pick(tile.dataset.s);
+        let end = tile; while (end.nextElementSibling?.matches(".pt:not(.g)")) end = end.nextElementSibling;
+        if (end.nextElementSibling !== box) end.after(box);
+      };
+      grid.addEventListener("click", (e) => {
+        const tile = e.target.closest(".pt"), chip = e.target.closest(".chips2 button");
+        if (tile) {
+          if (tile.classList.contains("on") && !matchMedia("(min-width:800px)").matches) { box.remove(); tile.classList.remove("on"); tile.setAttribute("aria-expanded", "false"); } else open(tile);
+          say(tile.dataset.s);
+        } else if (chip) { pick(chip.textContent); say(chip.textContent); }
+      });
+      if (matchMedia("(min-width:800px)").matches) open(tiles[0]);
+      const all = $(`[data-all="${grid.dataset.part}"]`);
+      all.onclick = () => {
+        if (all.classList.contains("busy")) return halt();
+        all.classList.add("busy"); all.textContent = T.stop; use();
+        playClips(tiles.map((x) => `${x.dataset.s}1`), (i) => {
+          tiles.forEach((x, j) => x.classList.toggle("now", j === i));
+          if (i < 0) { all.classList.remove("busy"); all.textContent = T.playAll; }
+        });
+      };
+    }
+    root.addEventListener("click", (e) => { if (e.target.closest("[data-say]")) { halt?.(); use(); } });
+    const zhuyin = $("#zhuyin"), showZhuyin = () => root.classList.toggle("zy", zhuyin.checked);
+    zhuyin.onchange = showZhuyin; showZhuyin();
+
+    $(".chart").addEventListener("click", (e) => {
+      const b = e.target.closest("button"); if (!b) return;
       $(".chart .on")?.classList.remove("on"); b.classList.add("on");
-      panel.replaceChildren(el("b", "", b.textContent), ...[1, 2, 3, 4].map((t) => {
-        const x = el("button", "tone"); x.type = "button"; x.dataset.say = syl + t;
-        const hz = el("span", "hz", (chars[syl] || "").split(",")[t - 1] || "–"); hz.lang = "zh-Hans";
-        x.append(el("span", "py", mark(syl, t)), hz); return x;
-      }));
-      use();
-    };
-    $(".chart").addEventListener("click", (e) => { const b = e.target.closest("button"); if (b) { show(b); playClips([`${b.textContent.replace("ü", "v")}1`]); } });
+      $("#panel").replaceChildren(...toneButtons(b.textContent)); say(b.textContent);
+    });
 
     // Tone quiz
-    const all = [...document.querySelectorAll(".chart button")].map((b) => b.textContent.replace("ü", "v")).filter((s) => (chars[s] || "").split(",").filter(Boolean).length === 4);
+    const all = [...new Set(syllables.map((x) => key(x.s)))].filter((s) => samples(s).filter(Boolean).length === 4);
     const play = $("#quiz-play"), opts = $("#quiz-opts"), msg = $("#quiz-msg");
     let q, right = 0, total = 0, answered = true;
     play.onclick = () => {

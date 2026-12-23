@@ -1,15 +1,19 @@
 ---
-title: Tableau pinyin avec audio
-seo: Tableau pinyin avec audio : toutes les syllabes, 4 tons
-desc: Tableau pinyin interactif. Touchez une syllabe du mandarin pour l'entendre aux quatre tons, voir un caractère d'exemple et exercer votre oreille avec le quiz.
-card: Touchez une syllabe, écoutez les tons, faites le quiz.
-lead: Toutes les syllabes du mandarin dans un seul tableau. Touchez-en une pour l'entendre, puis comparez ses quatre tons. Le quiz en dessous entraîne votre oreille.
+title: Tableau pinyin avec audio : bo po mo fo
+seo: Tableau pinyin avec audio : bo po mo fo et les 4 tons
+desc: Le tableau pinyin bo po mo fo avec audio. Touchez une initiale ou une finale, écoutez chaque syllabe aux quatre tons et exercez votre oreille. Pratique sur mobile.
+card: bo po mo fo avec audio, les quatre tons et un quiz.
+lead: Apprenez les sons du mandarin comme les enfants chinois : bo, po, mo, fo. Touchez une lettre pour l'entendre, puis comparez les quatre tons de chaque syllabe.
 ---
-## Comment lire le tableau
+## Comment utiliser le tableau
 
-Une syllabe a au plus deux parties. L'**initiale** est la consonne du début (en haut). La **finale** est le reste (à gauche). m + a = ma. Certaines syllabes n'ont pas d'initiale : elles sont dans la première colonne et s'écrivent avec y ou w.
+Une syllabe a au plus deux parties. L'**initiale** est la consonne du début : b, p, m, f. La **finale** est le reste : a, ai, ang. m + a = ma.
 
-Les cases vides sont des combinaisons qui n'existent pas en mandarin. Il n'y a donc qu'environ 400 syllabes à apprendre, et c'est pourquoi les tons comptent tant : ils distinguent les mots.
+Une consonne seule s'entend mal, alors on la lit avec une voyelle : bo, po, mo, fo, de, te, ne, le. La petite ligne de chaque bouton indique ce que vous allez entendre. Dans un vrai mot, ne gardez que la consonne : b + a se dit ba, pas « bo-a ».
+
+**y** et **w** servent à écrire une syllabe sans initiale : i devient yi, u devient wu.
+
+Il n'existe qu'environ 400 syllabes, et c'est pourquoi les tons comptent tant : ils distinguent les mots. Elles sont toutes dans le tableau complet. Cochez **ㄅㄆㄇㄈ** pour voir les symboles zhuyin utilisés à Taïwan.
 
 ## Les quatre tons
 
@@ -30,7 +34,7 @@ Il existe aussi un **ton neutre**, léger et sans accent, comme la deuxième syl
 
 ## Comment s'entraîner
 
-1. Apprenez une colonne par jour en répétant après l'enregistrement.
+1. Touchez **Tout écouter** et répétez après l'enregistrement. Une ligne par jour suffit.
 2. Faites dix manches du quiz. Visez neuf bonnes réponses.
 3. Passez ensuite à de vrais mots. Un son se retient mieux quand il a un sens.
 

@@ -34,8 +34,8 @@ Ja. Das Wörterbuch wird einmal geladen, alles läuft in deinem Browser. Was du 
 
 ## Lieber auf dem Handy?
 
-Diese Seite ist praktisch an Computern, auf denen du nichts installieren darfst. Auf dem Handy ist eine echte Tastatur schneller, weil sie in jeder App funktioniert. **Zhong** kann dasselbe wie diese Seite: Bedeutungen beim Tippen (am iPhone auf Deutsch), dazu Handschrift und Grammatikprüfung.
+Diese Seite ist praktisch an einem Computer, auf dem du nichts installieren kannst. Am Handy ist eine echte Tastatur schneller, weil sie in jeder App läuft. **Zhong** tippt ganze Sätze, sagt das nächste Wort voraus und bietet Handschrift und Grammatikprüfung.
 
 [[cta:zhong]]
 
-Für die Tastatur, die schon auf deinem Handy ist, folge den Schritten für [iPhone](key:chinese-keyboard-iphone) oder [Android](key:chinese-keyboard-android).
+Das Einrichten dauert etwa eine Minute: Hier sind die Schritte für [iPhone](key:chinese-keyboard-iphone) und [Android](key:chinese-keyboard-android). Am Mac oder unter Windows nimmst du unsere kostenlose Tastatur [KeyIn](https://www.getkeyin.app).

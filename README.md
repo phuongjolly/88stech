@@ -28,7 +28,7 @@ Four tools (`/tools/…`) and eight guides (`/learn/…`) in all 17 languages, l
 - `site/learn/pages.mjs` – the list of pages: address, which app each one promotes, related pages, sources, dates
 - `site/learn/content/<lang>/<page>.md` – the text. The top block holds `title` (heading), `seo` (search title), `desc` (search description), `card` and `lead`
 - `site/learn/content/<lang>/strings.json` – buttons and labels
-- `site/learn/md.mjs` – the Markdown it understands. Extras: `{ma1}` is a Pinyin button with sound, `[text](key:page)` links to another page, `[[cta:zhong]]` shows an app card
+- `site/learn/md.mjs` – the Markdown it understands. Extras: `{ma1}` is a Pinyin button with sound, `[text](key:page)` links to another page, `[[cta:zhong]]` shows an app card, `[[screens]]` shows how Zhong is switched on, `[[shot:3|caption]]` shows Zhong store screenshot 3 cropped to the keyboard, `[[tool:chinese-keyboard]]` links to a tool
 - `site/learn/js/` – the tools; `site/learn/data/` – the dictionary, with its sources and licences in `README.md`; `site/learn/audio/` – the Pinyin recordings
 
 To change a guide, edit its `.md` file and set a new `updated` date in `pages.mjs`. To add one, add it to `pages.mjs` and write the `.md` file in every language; the build stops if one is missing. After a change to `js/zh-core.js` or the dictionary, run `node scripts/test-zh.mjs`.

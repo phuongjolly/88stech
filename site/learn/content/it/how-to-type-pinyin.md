@@ -1,56 +1,43 @@
 ---
 title: Come scrivere il pinyin con i toni
-seo: Come scrivere il pinyin con i toni: Word, Mac, iPhone
-desc: Scrivi ā á ǎ à e ǖ ǘ ǚ ǜ su iPhone, Android, Mac, Windows e in Word. Combinazioni di tasti per ogni tono, codici per Word e uno strumento online gratuito.
+seo: Come scrivere il pinyin con i toni (ā á ǎ à) ovunque
+desc: Scrivi ā á ǎ à e ǖ ǘ ǚ ǜ su qualsiasi telefono o computer con il nostro strumento gratuito, converti il cinese in pinyin o usa i codici di Microsoft Word.
 card: ā á ǎ à e ü su ogni telefono e computer.
-lead: Per scrivere i caratteri i toni non servono. Ma per appunti, compiti e schede vuoi il vero pinyin, come nǐ hǎo. Ecco come ottenere gli accenti su ogni dispositivo.
+lead: Per scrivere i caratteri i toni non servono. Ma per appunti, compiti e schede vuoi il pinyin completo, come nǐ hǎo. I nostri due strumenti gratuiti lo scrivono per te su qualsiasi dispositivo.
 ---
-> **Il modo più rapido:** scrivi `ni3 hao3` nel nostro [strumento per gli accenti](key:pinyin-tone-marks) e copia nǐ hǎo.
+## Il modo più rapido: scrivere il numero del tono
 
-## iPhone e iPad
+1. Apri lo [strumento per i toni](key:pinyin-tone-marks) sul telefono o sul computer.
+2. Scrivi un numero dopo ogni sillaba: `ni3 hao3`.
+3. Copia il risultato: nǐ hǎo.
 
-1. Aggiungi la tastiera **Cinese semplificato › Pinyin – QWERTY** ([passaggi](key:chinese-keyboard-iphone)).
-2. Su quella tastiera, tieni premuta una vocale.
-3. Scorri fino al tono: ā á ǎ à.
+Per ü scrivi `v`: `lv4` diventa lǜ. Il tono neutro non vuole numeri.
 
-Per ü e i suoi toni tieni premuto `v` (in alcune versioni `u`).
+[[tool:pinyin-tone-marks]]
 
-## Mac
+## Hai già i caratteri?
 
-1. Apri **Impostazioni di Sistema › Tastiera › Inserimento testo › Modifica**, fai clic su **+** e aggiungi **ABC – Esteso** (sotto Inglese).
-2. Passa a quella tastiera e premi questi tasti, seguiti dalla vocale:
+Allora non scrivere il pinyin. Incolla il testo nel [convertitore da cinese a pinyin](key:chinese-to-pinyin) e ottieni tutta la riga con i toni, e sotto il significato di ogni parola.
 
-| Tono | Tasti | Esempio |
-|---|---|---|
-| 1° | `Option` + `A` | `Option` + `A`, poi a → ā |
-| 2° | `Option` + `E` | `Option` + `E`, poi a → á |
-| 3° | `Option` + `V` | `Option` + `V`, poi a → ǎ |
-| 4° | `Option` + `` ` `` | `Option` + `` ` ``, poi a → à |
+[[tool:chinese-to-pinyin]]
 
-Per ǖ ǘ ǚ ǜ premi i tasti del tono e poi `V`.
+Non hai ancora il testo? Scrivilo sul telefono con **Zhong** e incollalo. La tastiera mostra il pinyin con i toni per ogni parola proposta, così controlli un tono senza uscire dalla chat.
 
-## Windows
+[[cta:zhong]]
 
-Windows non ha un modo integrato per scrivere tutti e quattro i toni. La tastiera italiana ha à, è, ì, ò e ù, ma non ā né ǎ.
+## In Microsoft Word
 
-- **In Microsoft Word:** scrivi il codice della lettera e premi `Alt` + `X`. Per esempio, `01CE` diventa ǎ.
-- **Negli altri programmi:** usa lo [strumento per gli accenti](key:pinyin-tone-marks) e incolla.
+Word per Windows trasforma un codice in una lettera: scrivi il codice e premi `Alt` + `X`. Per esempio, `01CE` diventa ǎ.
 
 [[marks]]
-
-## Android
-
-Tieni premuta una vocale in Gboard per vedere gli accenti. ā á à di solito ci sono, ma la ǎ del terzo tono spesso manca. In quel caso copiala dallo [strumento per gli accenti](key:pinyin-tone-marks).
 
 ## Dove va l'accento?
 
 - **a** ed **e** lo prendono sempre: hǎo, xiè.
 - In **ou** va sulla o: dōu.
-- Altrimenti sull'ultima vocale: guì, liú.
+- Negli altri casi va sull'ultima vocale: guì, liú.
 - Il tono neutro non ha accento: māma.
 
-## Convertire un testo intero
+## Tieni lo strumento a portata di mano
 
-Se hai già i caratteri, non serve scrivere il pinyin. Il [convertitore da cinese a pinyin](key:chinese-to-pinyin) lo fa per te, toni compresi.
-
-[[cta:zhong]]
+Sul telefono apri lo strumento per i toni e aggiungilo alla schermata Home dal pulsante di condivisione o dal menu del browser. Si aprirà come un'app.

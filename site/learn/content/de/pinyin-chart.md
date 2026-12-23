@@ -1,15 +1,19 @@
 ---
-title: Pinyin-Tabelle mit Audio
-seo: Pinyin-Tabelle mit Audio: alle Silben in 4 Tönen anhören
-desc: Interaktive Pinyin-Tabelle. Tippe auf eine Silbe, höre sie in allen vier Tönen, sieh ein Beispielzeichen und trainiere dein Gehör mit dem Töne-Quiz.
-card: Silbe antippen, vier Töne hören, Quiz spielen.
-lead: Alle Silben des Hochchinesischen in einer Tabelle. Tippe eine an, um sie zu hören, und vergleiche die vier Töne. Das Quiz darunter schult dein Ohr.
+title: Pinyin-Tabelle mit Audio: bo po mo fo
+seo: Pinyin-Tabelle mit Audio: bo po mo fo und die 4 Töne
+desc: Die Pinyin-Tabelle bo po mo fo mit Audio. Tippe auf Anlaut oder Auslaut, höre jede Silbe in allen vier Tönen und trainiere dein Gehör. Gut am Handy nutzbar.
+card: bo po mo fo mit Audio, vier Töne und ein Quiz.
+lead: Lerne die Laute des Chinesischen wie Kinder in China: bo, po, mo, fo. Tippe auf einen Buchstaben, um ihn zu hören, und vergleiche die vier Töne jeder Silbe.
 ---
-## So liest du die Pinyin-Tabelle
+## So benutzt du die Tabelle
 
-Eine Silbe hat höchstens zwei Teile. Der **Anlaut** ist der Konsonant am Anfang (oben). Der **Auslaut** ist der Rest (links). m + a = ma. Manche Silben haben keinen Anlaut: Sie stehen in der ersten Spalte und werden mit y oder w geschrieben.
+Eine Silbe hat höchstens zwei Teile. Der **Anlaut** ist der Konsonant am Anfang: b, p, m, f. Der **Auslaut** ist der Rest: a, ai, ang. m + a = ma.
 
-Leere Felder sind Kombinationen, die es im Hochchinesischen nicht gibt. Es bleiben nur rund 400 Silben, und genau deshalb sind Töne so wichtig: Sie halten Wörter auseinander.
+Einen Konsonanten allein hört man schlecht, deshalb liest man ihn mit einem Vokal: bo, po, mo, fo, de, te, ne, le. Die kleine Zeile auf jeder Taste zeigt, was du hörst. In echten Wörtern zählt nur der Konsonant: b + a ist ba, nicht „bo-a“.
+
+**y** und **w** schreibt man, wenn eine Silbe keinen Anlaut hat: Aus i wird yi, aus u wird wu.
+
+Es gibt nur rund 400 Silben, und genau deshalb sind Töne so wichtig: Sie halten Wörter auseinander. Alle stehen in der vollständigen Tabelle. Mit dem Haken bei **ㄅㄆㄇㄈ** siehst du die Zhuyin-Symbole aus Taiwan.
 
 ## Die vier Töne
 
@@ -30,7 +34,7 @@ Dazu kommt ein leichter **neutraler Ton** ohne Zeichen, wie die zweite Silbe von
 
 ## So übst du
 
-1. Lerne eine Spalte pro Tag und sprich der Aufnahme nach.
+1. Tippe auf **Alle anhören** und sprich nach. Eine Zeile pro Tag genügt.
 2. Spiele zehn Runden Quiz. Ziel sind neun richtige.
 3. Gehe dann zu echten Wörtern über. Laute bleiben besser hängen, wenn sie etwas bedeuten.
 

@@ -34,8 +34,8 @@ Yes. The dictionary is downloaded once and everything runs in your browser. What
 
 ## Want this on your phone?
 
-This page is handy on a computer you can't install things on. On a phone, a real keyboard is faster because it works inside every app. **Zhong** does the same thing as this page, with meanings while you type, handwriting and a grammar check.
+This page is handy on a computer you can't install things on. On a phone, a real keyboard is faster because it works inside every app. **Zhong** types whole sentences, predicts the next word, and adds handwriting and a grammar check.
 
 [[cta:zhong]]
 
-To use the keyboard your phone already has, follow the steps for [iPhone](key:chinese-keyboard-iphone) or [Android](key:chinese-keyboard-android).
+Setup takes about a minute: see the steps for [iPhone](key:chinese-keyboard-iphone) or [Android](key:chinese-keyboard-android). On a Mac or Windows computer, use our free keyboard [KeyIn](https://www.getkeyin.app).

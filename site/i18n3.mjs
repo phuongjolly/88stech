@@ -4,8 +4,8 @@ export const LANGS3 = [["ms", "Bahasa Melayu"], ["fil", "Filipino"]];
 export const ui3 = {
   heroTitle: { ms: "Aplikasi kecil untuk setiap hari", fil: "Maliliit na app para sa araw-araw" },
   heroLead: {
-    ms: "Belajar bahasa Cina dengan gembira dan berehat dengan teka-teki yang santai. Semuanya percuma di App Store dan Google Play.",
-    fil: "Mag-aral ng Chinese nang masaya at mag-relax sa mga cozy na puzzle. Libre lahat sa App Store at Google Play.",
+    ms: "Taip bahasa Cina dengan pantas, belajar dengan gembira dan berehat dengan teka-teki yang santai. Semuanya percuma di App Store dan Google Play.",
+    fil: "Mabilis na mag-type ng Chinese, mag-aral nang masaya at mag-relax sa mga cozy na puzzle. Libre lahat sa App Store at Google Play.",
   },
   newRel: { ms: "Keluaran baharu", fil: "Bagong labas" },
   learn: { ms: "Belajar bahasa Cina", fil: "Mag-aral ng Chinese" },
@@ -33,13 +33,13 @@ export const appText3 = {
     badge: { ms: "Paling Banyak Dimuat Turun", fil: "Most Downloaded" },
     name: { ms: "Zhong: Papan Kekunci Pinyin Cina", fil: "Zhong: Chinese Pinyin Keyboard" },
     short: { ms: "Papan Kekunci Zhong", fil: "Zhong Keyboard" },
-    kind: { ms: "Papan kekunci · Pendidikan", fil: "Keyboard · Edukasyon" },
+    kind: { ms: "Papan kekunci · Kerja dan belajar", fil: "Keyboard · Trabaho at pag-aaral" },
     tagline: {
-      ms: "Papan kekunci Cina untuk pelajar. Taip dan belajar dalam mana-mana aplikasi, tanpa kamus.",
-      fil: "Chinese keyboard para sa mga nag-aaral. Mag-type at matuto sa kahit anong app, walang diksiyonaryo.",
+      ms: "Papan kekunci Cina yang pantas untuk kerja, sembang dan belajar. Taip ayat penuh dalam Pinyin dalam mana-mana aplikasi.",
+      fil: "Mabilis na Chinese keyboard para sa trabaho, chat at pag-aaral. Mag-type ng buong pangungusap sa Pinyin sa kahit anong app.",
     },
     features: [
-      { ms: ["Pinyin satu ayat", "Taip seluruh ayat dalam pinyin dan dapatkan aksara ringkas, dengan ramalan perkataan."], fil: ["Pinyin kada pangungusap", "I-type ang buong pangungusap sa pinyin at makuha ang simplified Chinese, may hula sa susunod na salita."] },
+      { ms: ["Ayat penuh, pantas", "Taip seluruh ayat dan dapatkan aksara ringkas, dengan ramalan perkataan. Di iPhone, huruf pertama sudah memadai dan Zhong belajar daripada pilihan anda."], fil: ["Buong pangungusap, mabilis", "I-type ang buong pangungusap at makuha ang Simplified Chinese, may hula sa susunod na salita. Sa iPhone, sapat na ang unang letra, at natututo ang Zhong sa mga pinipili mo."] },
       { ms: ["Maksud terus muncul", "Lihat maksud dalam bahasa Inggeris atau Vietnam sebaik memilih perkataan."], fil: ["Agad ang kahulugan", "Makita ang kahulugan sa English o Vietnamese pagpili mo ng salita."] },
       { ms: ["Tulisan tangan", "Lukis aksara yang anda tidak tahu sebut, Zhong akan mencarinya."], fil: ["Sulat-kamay", "Iguhit ang character na hindi mo mabasa at hahanapin ito ng Zhong."] },
       { ms: ["Semakan tatabahasa", "Mengesan kesilapan biasa berserta titik tatabahasa dan tahap HSK."], fil: ["Grammar check", "Nahuhuli ang karaniwang mali, kasama ang grammar point at HSK level."] },

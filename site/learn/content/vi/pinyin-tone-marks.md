@@ -28,9 +28,9 @@ Sao chép chữ trong bảng, hoặc dùng mã của nó. Trong Microsoft Word t
 
 [[marks]]
 
-## Gõ dấu mà không cần trang này
+## Bạn đã có sẵn chữ Hán?
 
-Điện thoại và máy Mac cũng làm được. Bài [cách gõ Pinyin có dấu](key:how-to-type-pinyin) có hướng dẫn cho từng thiết bị.
+Vậy thì khỏi phải gõ. Công cụ chuyển đổi của chúng tôi viết Pinyin giúp bạn. Các cách khác nằm trong bài [cách gõ Pinyin có dấu](key:how-to-type-pinyin).
 
 [[tool:chinese-to-pinyin]]
 

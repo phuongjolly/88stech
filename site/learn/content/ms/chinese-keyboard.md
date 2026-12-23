@@ -34,8 +34,8 @@ Ya. Kamus dimuat turun sekali dan semuanya berjalan dalam pelayar anda. Apa yang
 
 ## Mahu gunakannya pada telefon?
 
-Halaman ini sesuai untuk komputer yang tidak membenarkan pemasangan. Pada telefon, papan kekunci sebenar lebih pantas kerana ia berfungsi dalam semua aplikasi. **Zhong** melakukan perkara yang sama: menunjukkan maksud dalam bahasa Inggeris semasa anda menaip, menerima tulisan tangan dan menyemak tatabahasa.
+Halaman ini berguna pada komputer yang tidak membenarkan anda memasang apa-apa. Di telefon, papan kekunci sebenar lebih pantas kerana ia berfungsi dalam semua aplikasi. **Zhong** menaip ayat penuh, meramal perkataan seterusnya, serta ada tulisan tangan dan semakan tatabahasa.
 
 [[cta:zhong]]
 
-Untuk papan kekunci yang sudah ada pada telefon, ikut langkah untuk [iPhone](key:chinese-keyboard-iphone) atau [Android](key:chinese-keyboard-android).
+Pemasangan mengambil masa kira-kira seminit: lihat langkah untuk [iPhone](key:chinese-keyboard-iphone) atau [Android](key:chinese-keyboard-android). Di Mac atau Windows, guna papan kekunci percuma kami, [KeyIn](https://www.getkeyin.app).

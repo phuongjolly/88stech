@@ -1,58 +1,55 @@
 ---
-title: The best Chinese keyboard for learners
-seo: Best Chinese Keyboard App for iPhone & Android (Learners)
-desc: Apple, Gboard, Samsung, Sogou or Zhong? What each Chinese keyboard does well, what it lacks, and which one to choose if you are learning Chinese.
-card: Built-in keyboards, Sogou and Zhong compared, fairly.
-lead: The best Chinese keyboard depends on how well you read Chinese. Native readers want speed. Learners need to know which suggestion is the right one.
+title: The best Chinese keyboard for work and for learning
+seo: Best Chinese Keyboard App for iPhone & Android, Compared
+desc: What makes a good Chinese keyboard if you type all day, and what matters if you are learning. Zhong compared fairly with Apple, Gboard, Samsung and Sogou.
+card: What to look for, and Zhong compared fairly with the rest.
+lead: A good Chinese keyboard gets the sentence right the first time, stays out of your way, and keeps your messages private. Here is how to judge one, and where ours stands.
 ---
 > **We make Zhong, one of the keyboards on this page.** We list what it can't do as well, so you can judge for yourself.
 
 ## The short version
 
-- **You read Chinese well:** use the keyboard that came with your phone. It is free and good.
-- **You are learning:** use Zhong next to it, for meanings, Pinyin and grammar help.
-- **You need Traditional characters:** use Apple's keyboard, Gboard or Samsung's. Zhong writes Simplified only.
-
-## Side by side
-
-| | Apple | Gboard, Samsung | Zhong |
-|---|---|---|---|
-| Made for | Everyday typing | Everyday typing | People learning Chinese |
-| Pinyin input | Yes | Yes | Yes, whole sentences |
-| Meaning of each word | No | No | Yes |
-| Pinyin with tones | No | No | Yes |
-| Handwriting | Yes | Yes | Yes |
-| Grammar check | No | No | Yes, common mistakes |
-| Traditional characters | Yes | Yes | No |
-| Price | Free | Free | Free, with optional Pro |
-
-## Apple's Chinese keyboard
-
-Already on every iPhone and iPad, fast, and works everywhere. It offers many layouts, from 10 Key to Stroke. It has no meanings, so `shi` gives you a wall of characters. [How to turn it on](key:chinese-keyboard-iphone).
-
-## Gboard and Samsung Keyboard
-
-Reliable, already installed, and easy to switch between languages. They are the right choice for Traditional input on Android. Like Apple's, they assume that you can read the suggestions. [How to turn them on](key:chinese-keyboard-android).
-
-## Sogou and other Chinese apps
-
-Sogou is hugely popular in China for its slang, stickers and big vocabulary. The app and its settings are in Chinese, so it suits advanced readers. As with any keyboard, read what it does with your data before you allow full access.
-
-## Zhong
-
-Zhong is built around one idea: you should understand what you type.
-
-- Suggestions come with their Pinyin, and a line above them says what the word means. Open the full list to compare the meanings of all of them. On iPhone, meanings come in 11 languages; on Android, in English and Vietnamese.
-- Draw a character you can't pronounce and Zhong finds it.
-- It points out common learner mistakes, such as 一个书 instead of 一本书, with the grammar point and HSK level.
-- Everything runs on your phone. What you type is not sent anywhere.
-
-**What it lacks:** Traditional characters, stickers and cloud sync. Unlimited sentence translation, AI grammar suggestions, a meaning right under every suggestion and most themes belong to the paid Zhong Pro.
+- **You write Chinese every day:** use Zhong. Whole sentences, first letters, suggestions that learn from you, no ads, and nothing is sent anywhere.
+- **You are learning:** use Zhong. It also shows Pinyin and meanings, and checks your grammar.
+- **You write Traditional characters:** Zhong is not for you yet. It writes Simplified only.
 
 [[cta:zhong]]
 
-## How to choose in one minute
+## What to look for if you type all day
 
-Type `shijian` on the keyboard you have now. If you know at once whether you need 时间, 事件 or 实践, you are fine. If you had to look them up, a learner's keyboard will save you that every time.
+- **Whole sentences.** A keyboard that reads the full sentence picks 时间 or 事件 from the context. Word by word, you choose every time.
+- **First letters.** On iPhone, Zhong turns `njtzmy` into 你今天怎么样.
+- **Forgiving keys.** Thumbs slip. On iPhone, Zhong offers the word you meant when you hit the key next door.
+- **It learns, on the phone.** On iPhone, sentences you pick move up next time. You can turn this off or clear it.
+- **Privacy.** Work messages pass through your keyboard. Zhong has no servers and needs no account.
 
-Want to try the idea first? The [online Chinese keyboard](key:chinese-keyboard) shows meanings in your browser.
+## What to look for if you are learning
+
+- **Meanings on the keyboard.** In 11 languages on iPhone, in English and Vietnamese on Android.
+- **Pinyin with tones** for every option, so you learn the sound with the character.
+- **Handwriting** for characters you can't read.
+- **A grammar check** for typical mistakes, such as 一个书 for 一本书, with the HSK level.
+
+## Side by side
+
+| | Zhong | Apple | Gboard, Samsung |
+|---|---|---|---|
+| Whole sentences in Pinyin | Yes | Yes | Yes |
+| Meaning of each word | Yes | No | No |
+| Pinyin with tones | Yes | No | No |
+| Grammar check for Chinese | Yes, common mistakes | No | No |
+| Handwriting | Yes | Yes | Yes |
+| Traditional characters | No | Yes | Yes |
+| Price | Free, with optional Pro | Free | Free |
+
+**Sogou** is hugely popular in China for its slang and stickers. The app and its settings are in Chinese, so it suits advanced readers.
+
+## What Zhong does not have
+
+No Traditional characters, stickers or cloud sync. Sentence translation, AI grammar suggestions, a meaning under every suggestion and most themes belong to the paid Zhong Pro.
+
+## Test it in one minute
+
+Type `shijian` on the keyboard you have now. Can you tell at once whether you need 时间, 事件 or 实践? Then type a full sentence from your last chat and count the corrections. Do the same in Zhong and keep the one that needs fewer.
+
+Set it up: [iPhone and iPad](key:chinese-keyboard-iphone), [Android](key:chinese-keyboard-android). Or try the idea first with the [online keyboard](key:chinese-keyboard).

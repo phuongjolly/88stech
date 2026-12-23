@@ -1,57 +1,68 @@
 ---
 title: How to set up a Chinese keyboard on iPhone and iPad
-seo: How to Add a Chinese Keyboard on iPhone (Pinyin, iOS 27)
-desc: Add a Chinese Pinyin keyboard on iPhone or iPad in under a minute. Steps with pictures for iOS 27 and earlier, handwriting, switching keyboards and fixes.
-card: Add Pinyin or handwriting in under a minute, with fixes.
-lead: Your iPhone already has a Chinese keyboard. You only need to turn it on. It takes less than a minute and works in every app.
+seo: Chinese Keyboard for iPhone & iPad: Set Up Pinyin in a Minute
+desc: Set up the Zhong Chinese keyboard on iPhone or iPad, then type whole Pinyin sentences, first letters or handwriting in any app. Steps with pictures and fixes.
+card: Install Zhong, turn it on and type your first sentence.
+lead: This guide sets up Zhong, our Chinese keyboard for iPhone and iPad. It is quick enough for a full day of work messages, and it shows what words mean when you are not sure. Setup takes about a minute.
 ---
-> **Quick answer:** open **Settings › General › Keyboard › Keyboards › Add New Keyboard**, choose **Chinese, Simplified**, tick **Pinyin – QWERTY** and tap **Done**. While typing, hold the 🌐 or emoji key and choose the Chinese keyboard.
-
-## Add the Chinese keyboard, step by step
-
-1. Open **Settings**, tap **General**, then **Keyboard**.
-2. Tap **Keyboards** at the top, then **Add New Keyboard…**
-3. Choose **Chinese, Simplified** (mainland China, Singapore) or **Chinese, Traditional** (Taiwan, Hong Kong).
-4. Tick **Pinyin – QWERTY**. Tick **Handwriting** too if you want to draw characters. Tap **Done**.
-
-[[screens]]
-
-The steps are the same on iPad, and have not changed in years, so they also work on older versions of iOS.
-
-## Which layout should you pick?
-
-| Layout | Good for |
-|---|---|
-| Pinyin – QWERTY | Almost everyone. You type sounds on the keyboard you know. |
-| Pinyin – 10 Key | One-handed typing. Popular in China, takes practice. |
-| Handwriting | Characters you can see but can't pronounce. |
-| Stroke | People who know stroke order but not Pinyin. |
-| Zhuyin (Traditional) | People who learned to read in Taiwan. |
-
-## Switch to it and type
-
-1. Tap any text field, then touch and hold the 🌐 or emoji key. Choose the Chinese keyboard, shown as 简体拼音.
-2. Type the sound without tones: `nihao`.
-3. Tap 你好 in the bar above the keys. The space bar takes the first suggestion.
-
-Type `v` for ü, so 女 is `nv`. More tricks are in [How to type Chinese](key:how-to-type-chinese).
-
-## See what the words mean while you type
-
-Apple's keyboard is made for people who already read Chinese. It offers 时间, 事件 and 实践 for `shijian` and leaves you to know which is which. If you are learning, add **Zhong** next to it. It shows the Pinyin of each suggestion and what the word means, has handwriting, and checks your grammar.
-
-1. Install Zhong and open it.
-2. Tap **Open Settings**, then **Keyboards**, and turn on **Zhong**.
-3. Hold 🌐 in any app and choose Zhong.
-
-Full Access is optional: typing, meanings and handwriting work without it.
+> **Quick answer:** install **Zhong** from the App Store, open it, tap **Open Settings › Keyboards** and turn on **Zhong**. Then hold 🌐 in any app and choose Zhong.
 
 [[cta:zhong]]
 
+## Turn it on, step by step
+
+1. Install **Zhong** and open it. It is free and needs iOS 16 or later.
+2. Try it inside the app first: type `nihao` and tap 你好.
+3. Tap **Open Settings**, then **Keyboards**, and turn on **Zhong**.
+4. In any app, tap a text field, hold the 🌐 key and choose **Zhong**.
+
+[[screens]]
+
+**Don't see the Keyboards row?** Go to **Settings › General › Keyboard › Keyboards › Add New Keyboard…** and choose **Zhong**.
+
+## Type your first sentence
+
+1. Type the sounds in one go, without tones or spaces: `wojintianhenmang`.
+2. 我今天很忙 ("I'm busy today") appears above the keys. Press space to take it.
+3. Zhong then offers the words that usually come next, so you can often tap instead of type.
+
+[[shot:3|After 和朋友一起 ("together with friends"), Zhong suggests 去, 玩, 分享, 吃…]]
+
+The **中** key switches to English letters and back.
+
+## Type faster
+
+| You want | Do this |
+|---|---|
+| A common phrase | Type first letters: `nh` 你好, `dbq` 对不起 |
+| A whole sentence in a few taps | First letters again: `njtzmy` 你今天怎么样 |
+| The sound ü | Type `v`: `nv` 女, `lv` 绿 |
+| To fix a slip | Keep typing. If you hit the key next door, Zhong offers the word you meant |
+| Your own phrases first | Just use them. What you pick moves up next time |
+| To move the cursor | Hold the space bar and slide |
+| Western punctuation, another theme | Open the Zhong app and customize the keyboard |
+
+## Be sure of every word
+
+`shijian` can be 时间 (time), 事件 (event) or 实践 (practice). Tap **⌄** to see every option with its Pinyin and meaning, or hold a word to look it up. The line above the suggestions shows the meaning of the last word, in one of 11 languages.
+
+[[shot:2|The full list for shijian: 时间 "time", 事件 "incident, event".]]
+
+- **Write:** draw a character you can't pronounce.
+- **Lookup:** Pinyin and meaning of each word in your sentence.
+- **Grammar:** finds common slips, such as 一个书 for 一本书, and fixes many of them with one tap.
+
+[[shot:4|Draw 学 and Zhong finds it.]]
+
+## Do you need Full Access?
+
+No. Typing, meanings, lookup, handwriting and the grammar check all work without it. You need it only for sentence translation, which is part of the paid Zhong Pro and runs on iOS 26, and for key vibration.
+
+iOS shows the same warning for every keyboard you add. Zhong has no servers: what you type stays on your iPhone. It does not learn from email, phone number, code or password fields.
+
 ## If something is not working
 
-- **No 🌐 key:** it appears once you have two or more keyboards. With emoji turned on, hold the emoji key instead.
-- **You only get letters:** you are still on the English keyboard. Hold 🌐 and choose 简体拼音.
-- **Characters look too complex:** you added Traditional. Add the Simplified keyboard and delete the other one.
-- **Your added keyboard is missing in a password box:** iPhone always uses its own keyboard there.
-- **Remove a keyboard:** go back to **Keyboards**, swipe left on it and tap **Delete**.
+- **No 🌐 key:** with emoji turned on, hold the emoji key instead.
+- **Only letters come out:** tap **EN** next to the space bar so that it shows 中.
+- **Zhong is missing in a password box:** iPhone always uses its own keyboard there.
+- **You need Traditional characters:** Zhong writes Simplified. Our [online keyboard](key:chinese-keyboard) can convert your text.

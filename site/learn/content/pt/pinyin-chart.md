@@ -1,15 +1,19 @@
 ---
-title: Tabela de pinyin com áudio
-seo: Tabela de pinyin com áudio: todas as sílabas e 4 tons
-desc: Tabela de pinyin interativa. Toque em qualquer sílaba do mandarim para ouvir os quatro tons, ver um caractere de exemplo e treinar o ouvido com o quiz.
-card: Toque em uma sílaba, ouça os tons e faça o quiz.
-lead: Todas as sílabas do mandarim em uma só tabela. Toque em uma para ouvir e compare os quatro tons. O quiz logo abaixo treina o seu ouvido.
+title: Tabela de pinyin com áudio: bo po mo fo
+seo: Tabela de pinyin com áudio: bo po mo fo e os 4 tons
+desc: A tabela de pinyin bo po mo fo com áudio. Toque em uma inicial ou final, ouça cada sílaba nos quatro tons e treine o ouvido com o quiz. Boa de usar no celular.
+card: bo po mo fo com áudio, os quatro tons e um quiz.
+lead: Aprenda os sons do mandarim como as crianças chinesas: bo, po, mo, fo. Toque em uma letra para ouvir e compare os quatro tons de cada sílaba.
 ---
-## Como ler a tabela de pinyin
+## Como usar a tabela
 
-Uma sílaba tem no máximo duas partes. A **inicial** é a consoante do começo (no topo). A **final** é o resto (à esquerda). m + a = ma. Algumas sílabas não têm inicial: ficam na primeira coluna e são escritas com y ou w.
+Uma sílaba tem no máximo duas partes. A **inicial** é a consoante do começo: b, p, m, f. A **final** é o resto: a, ai, ang. m + a = ma.
 
-Os espaços vazios são combinações que não existem em mandarim. Restam só umas 400 sílabas para aprender, e é por isso que os tons importam tanto: eles separam uma palavra da outra.
+Uma consoante sozinha é difícil de ouvir, por isso ela é lida com uma vogal: bo, po, mo, fo, de, te, ne, le. A linha pequena de cada botão mostra o que você vai ouvir. Nas palavras de verdade, use só a consoante: b + a é ba, não "bo-a".
+
+**y** e **w** servem para escrever uma sílaba sem inicial: i vira yi, u vira wu.
+
+Existem só umas 400 sílabas, e é por isso que os tons importam tanto: eles separam uma palavra da outra. Todas estão na tabela completa. Marque **ㄅㄆㄇㄈ** para ver os símbolos zhuyin usados em Taiwan.
 
 ## Os quatro tons
 
@@ -30,7 +34,7 @@ Há também um **tom neutro**, leve e sem acento, como a segunda sílaba de 谢�
 
 ## Como praticar
 
-1. Aprenda uma coluna por dia, repetindo depois da gravação.
+1. Toque em **Ouvir tudo** e repita depois da gravação. Uma linha por dia já basta.
 2. Faça dez rodadas do quiz. A meta é acertar nove.
 3. Depois passe para palavras de verdade. O som fica na memória quando tem significado.
 

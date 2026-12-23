@@ -28,9 +28,9 @@ Salin huruf dari tabel, atau pakai kodenya. Di Microsoft Word untuk Windows, ket
 
 [[marks]]
 
-## Mengetik nada tanpa halaman ini
+## Sudah punya teks Mandarinnya?
 
-HP dan Mac juga bisa. Langkah untuk tiap perangkat ada di [cara mengetik Pinyin dengan nada](key:how-to-type-pinyin).
+Kalau begitu, tidak perlu mengetik. Konverter kami menuliskan Pinyin-nya untukmu. Cara lain ada di [Cara mengetik Pinyin dengan tanda nada](key:how-to-type-pinyin).
 
 [[tool:chinese-to-pinyin]]
 

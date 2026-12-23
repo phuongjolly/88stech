@@ -34,8 +34,8 @@ lead: 電腦上沒有中文輸入法？在這裡輸入拼音，選出漢字，�
 
 ## 想在手機上用？
 
-這個網頁適合臨時用一台不能裝軟體的電腦。手機上還是裝一個真正的鍵盤更快，因為每個 App 裡都能用。如果您或身邊的朋友正在學拼音和簡體字，可以試試 **Zhong**：邊打字邊看詞義，還有手寫和文法檢查。Zhong 目前只輸出簡體字。
+在不能安裝軟體的電腦上，這個頁面很方便，繁體字也能直接打。在手機上，真正的鍵盤更快，因為任何 App 裡都能用。**Zhong** 支援整句輸入、下一詞預測、手寫和文法檢查，輸出簡體字。
 
 [[cta:zhong]]
 
-需要打繁體字，請用手機內建的鍵盤：看 [iPhone 設定步驟](key:chinese-keyboard-iphone)或 [Android 設定步驟](key:chinese-keyboard-android)。
+設定大約一分鐘，看 [iPhone](key:chinese-keyboard-iphone) 或 [Android](key:chinese-keyboard-android) 的步驟。Mac 或 Windows 電腦可以用我們的免費輸入法 [KeyIn](https://www.getkeyin.app)。

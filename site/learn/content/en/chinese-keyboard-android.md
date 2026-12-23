@@ -1,49 +1,51 @@
 ---
 title: How to set up a Chinese keyboard on Android
-seo: How to Add a Chinese Keyboard on Android (Gboard, Samsung)
-desc: Add Chinese Pinyin or handwriting to Gboard or Samsung Keyboard, step by step. Plus a keyboard that shows word meanings, and fixes for common problems.
-card: Steps for Gboard, Samsung Keyboard and Zhong.
-lead: Most Android phones can type Chinese with the keyboard they already have. Find yours below: Gboard on Pixel and many other phones, Samsung Keyboard on Galaxy.
+seo: Chinese Keyboard for Android: Set Up Pinyin with Zhong
+desc: Set up the Zhong Chinese keyboard on any Android phone, then type whole Pinyin sentences or draw characters in every app. Clear steps, tips and fixes.
+card: Install Zhong, turn it on and type in every app.
+lead: This guide sets up Zhong, our Chinese keyboard for Android. You type whole sentences in Pinyin, it predicts the next word, and it shows the meaning when you are not sure.
 ---
-> **Quick answer (Gboard):** tap a text field, tap the **⚙** above the keys, then **Languages › Add keyboard**. Choose **Chinese (Simplified)**, pick **Pinyin** and tap **Done**. Hold the space bar to switch languages.
-
-## Gboard (Pixel and most phones)
-
-1. Open any app where you can write and tap the text field.
-2. Tap the **⚙ Settings** icon above the keys.
-3. Tap **Languages**, then **Add keyboard**.
-4. Choose **Chinese (Simplified)** or **Chinese (Traditional)**.
-5. Pick a layout, such as **Pinyin** or **Handwriting**, and tap **Done**.
-
-You can also go through the phone's Settings: **System › Keyboard › On-screen keyboard › Gboard › Languages**. Names differ a little between brands.
-
-**To switch:** touch and hold the space bar and choose the language.
-
-## Samsung Keyboard (Galaxy phones)
-
-1. Open **Settings › General management › Samsung Keyboard settings**.
-2. Tap **Languages and types**, then **Manage input languages**.
-3. Find Chinese in the list, tap the download icon, then turn its switch on.
-
-**To switch:** tap the globe key on the keyboard.
-
-## A keyboard for learners: Zhong
-
-Gboard and Samsung Keyboard show characters only. If you are still learning, you often can't tell which one is right. **Zhong** shows the Pinyin and the English or Vietnamese meaning of every word before you pick it. It also has handwriting and a grammar check.
-
-1. Install Zhong from Google Play and open it.
-2. Turn it on when the app asks, or in **Settings › System › Keyboard › On-screen keyboard**.
-3. In any text field, tap the keyboard icon at the bottom of the screen and choose Zhong.
+> **Quick answer:** install **Zhong** from Google Play, open it and turn it on when it asks. Then tap any text field, tap the keyboard icon at the bottom of the screen and choose Zhong.
 
 [[cta:zhong]]
 
-## Type your first word
+## Turn it on, step by step
 
-Type the sound without tones, for example `xiexie`, and tap 谢谢 above the keys. Type `v` for ü: 绿 is `lv`. [How to type Chinese](key:how-to-type-chinese) explains the rest.
+1. Install **Zhong** from Google Play and open it. It is free.
+2. Turn on **Zhong** when the app asks. You can also do it in **Settings › System › Keyboard › On-screen keyboard**. On Samsung phones it is **Settings › General management › Keyboard list and default**.
+3. Open any app and tap a text field.
+4. Tap the keyboard icon at the bottom of the screen and choose **Zhong**.
+
+Android warns you that a keyboard could collect what you type. It shows that message for every keyboard you add. Zhong works on your phone and does not send what you type anywhere.
+
+## Type your first sentence
+
+1. Type the sounds in one go, without tones or spaces: `wojintianhenmang`.
+2. 我今天很忙 ("I'm busy today") appears above the keys. Tap it.
+3. Zhong then offers the words that usually come next.
+
+[[shot:3|After 和朋友一起 ("together with friends"), Zhong suggests 去, 玩, 分享, 吃…]]
+
+Type `v` for the sound ü: 绿 is `lv`. The **中** key switches to English letters and back.
+
+## Be sure of every word
+
+Many Chinese words sound alike. Tap **⌄** to see every option with its Pinyin and its English or Vietnamese meaning, and pick the right one the first time.
+
+[[shot:2|The full list for shijian: 时间 "time", 事件 "incident, event".]]
+
+- **Write:** draw a character you can't pronounce.
+- **Lookup:** Pinyin and meaning of each word in your sentence.
+- **Grammar:** points out common slips before you send.
+
+[[shot:4|Draw 学 and Zhong finds it.]]
+
+The paid Zhong Pro adds sentence translation and an AI grammar check that runs on the phone.
 
 ## If something is not working
 
-- **Chinese is not in the list:** update Gboard in Google Play, then look again.
-- **Only letters appear:** you are still on the English layout. Hold the space bar to switch.
-- **You find old advice about "Google Pinyin Input":** that app has been discontinued. Gboard does its job now.
-- **Can't install anything?** Use the [online Chinese keyboard](key:chinese-keyboard) in your browser.
+- **Zhong is not in the list:** open the app once and turn it on there.
+- **The old keyboard keeps coming back:** choose Zhong as the default keyboard in the same settings.
+- **Only letters come out:** tap the key next to the space bar until it shows 中.
+- **You need Traditional characters:** Zhong writes Simplified. Our [online keyboard](key:chinese-keyboard) can convert your text.
+- **You can't install anything:** use the [online keyboard](key:chinese-keyboard) in your browser.

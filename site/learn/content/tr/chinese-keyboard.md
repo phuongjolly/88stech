@@ -34,8 +34,8 @@ Evet. Sözlük bir kez indirilir ve her şey tarayıcınızda çalışır. Yazd�
 
 ## Telefonunuzda mı istiyorsunuz?
 
-Bu sayfa, program kuramadığınız bir bilgisayarda işe yarar. Telefonda ise gerçek bir klavye daha hızlıdır, çünkü her uygulamada çalışır. **Zhong** bu sayfayla aynı işi yapar: yazarken anlamları İngilizce gösterir, el yazısını tanır ve dil bilgisini denetler.
+Bu sayfa, bir şey kuramadığınız bilgisayarlarda işe yarar. Telefonda gerçek bir klavye daha hızlıdır, çünkü bütün uygulamalarda çalışır. **Zhong** bütün cümleleri yazar, sonraki kelimeyi tahmin eder, el yazısı ve dil bilgisi denetimi de sunar.
 
 [[cta:zhong]]
 
-Telefonunuzdaki hazır klavye için [iPhone](key:chinese-keyboard-iphone) ya da [Android](key:chinese-keyboard-android) adımlarını izleyin.
+Kurulum yaklaşık bir dakika sürer: [iPhone](key:chinese-keyboard-iphone) ve [Android](key:chinese-keyboard-android) adımları burada. Mac ya da Windows'ta ücretsiz klavyemiz [KeyIn](https://www.getkeyin.app)'i kullanın.

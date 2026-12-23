@@ -1,49 +1,51 @@
 ---
-title: Android'e Çince klavye ekleme
-seo: Android'e Çince Klavye Ekleme: Gboard ve Samsung
-desc: Gboard'a ya da Samsung Klavye'ye pinyin veya el yazısıyla Çince ekleyin, adım adım. Ayrıca kelimelerin anlamını gösteren bir klavyeyle tanışın.
-card: Gboard, Samsung Klavye ve Zhong için adımlar.
-lead: Çoğu Android telefon, üzerindeki klavyeyle Çince yazabilir. Sizinkini bulun: Xiaomi, Pixel, Oppo ve birçok telefonda Gboard, Galaxy telefonlarda Samsung Klavye.
+title: Android'e Çince klavye nasıl eklenir?
+seo: Android ve Samsung'a Çince Klavye Ekleme (Pinyin)
+desc: Zhong Çince klavyesini Android telefonunuza kurun. Her uygulamada cümlenin tamamını pinyin ile yazın ya da karakteri çizin. Adımlar, ipuçları ve çözümler.
+card: Zhong'u kurun, açın, her uygulamada yazın.
+lead: Bu rehberde Android için Çince klavyemiz Zhong'u kuruyoruz. Cümlenin tamamını pinyin ile yazarsınız, klavye sonraki kelimeyi tahmin eder ve emin olmadığınızda anlamını gösterir.
 ---
-> **Kısa cevap (Gboard):** bir metin alanına, tuşların üstündeki **⚙** simgesine, sonra **Diller › Klavye ekle** seçeneğine dokunun. **Çince (Basitleştirilmiş)**, ardından **Pinyin** seçin ve **Bitti**'ye dokunun. Dil değiştirmek için boşluk tuşunu basılı tutun.
-
-## Gboard (çoğu telefon)
-
-1. Yazı yazabildiğiniz bir uygulama açın ve metin alanına dokunun.
-2. Tuşların üstündeki **⚙ Ayarlar** simgesine dokunun.
-3. **Diller**'e, ardından **Klavye ekle**'ye dokunun.
-4. **Çince (Basitleştirilmiş)** ya da **Çince (Geleneksel)** seçin.
-5. **Pinyin** ya da **El yazısı** gibi bir düzen seçip **Bitti**'ye dokunun.
-
-Telefon ayarlarından da gidebilirsiniz: **Sistem › Klavye › Ekran klavyesi › Gboard › Diller**. Adlar markaya göre biraz değişir.
-
-**Geçiş için:** boşluk tuşunu basılı tutup dili seçin.
-
-## Samsung Klavye (Galaxy)
-
-1. **Ayarlar › Genel yönetim › Samsung Klavye ayarları** yolunu açın.
-2. **Diller ve türler**'e, sonra **Giriş dillerini yönet**'e dokunun.
-3. Çinceyi bulun, indirme simgesine dokunun ve açın.
-
-**Geçiş için:** dünya simgeli tuşa dokunun.
-
-## Öğrenenler için bir klavye: Zhong
-
-Gboard ve Samsung Klavye yalnızca karakterleri gösterir. Öğrenirken hangisinin doğru olduğunu çoğu zaman bilemezsiniz. **Zhong**, siz seçmeden önce her kelimenin pinyin'ini ve İngilizce anlamını gösterir. El yazısı ve dil bilgisi denetimi de vardır.
-
-1. Zhong'u Google Play'den yükleyin ve açın.
-2. Uygulama istediğinde ya da **Ayarlar › Sistem › Klavye › Ekran klavyesi** yolundan etkinleştirin.
-3. Bir metin alanında ekranın altındaki klavye simgesine dokunup Zhong'u seçin.
+> **Kısaca:** Google Play'den **Zhong**'u kurun, açın ve sorduğunda klavyeyi etkinleştirin. Sonra bir metin alanına dokunun, ekranın altındaki klavye simgesine dokunup Zhong'u seçin.
 
 [[cta:zhong]]
 
-## İlk kelimeniz
+## Adım adım kurulum
 
-Sesi tonsuz yazın, örneğin `xiexie`, ve tuşların üstündeki 谢谢 önerisine dokunun. ü için `v` yazın: 绿, `lv` olur. Devamı [Çince nasıl yazılır](key:how-to-type-chinese) sayfasında.
+1. Google Play'den **Zhong**'u kurup açın. Ücretsizdir. Uygulamanın dili İngilizcedir.
+2. Uygulama sorduğunda **Zhong**'u etkinleştirin. **Ayarlar › Sistem › Klavye › Ekran klavyesi** yolundan da açabilirsiniz. Samsung'da **Ayarlar › Genel yönetim** içindeki klavye listesindedir.
+3. Herhangi bir uygulamayı açıp bir metin alanına dokunun.
+4. Ekranın altındaki klavye simgesine dokunun ve **Zhong**'u seçin.
+
+Android, klavyenin yazdıklarınızı toplayabileceği konusunda uyarır. Bu ileti eklediğiniz her klavyede çıkar. Zhong telefonunuzda çalışır ve yazdıklarınızı hiçbir yere göndermez.
+
+## İlk cümlenizi yazın
+
+1. Sesleri ton ve boşluk olmadan art arda yazın: `wojintianhenmang`.
+2. Tuşların üstünde 我今天很忙 ("Bugün çok meşgulüm") çıkar. Ona dokunun.
+3. Zhong hemen ardından genelde gelen kelimeleri önerir.
+
+[[shot:3|和朋友一起 ("arkadaşlarla birlikte") yazınca Zhong 去, 玩, 分享, 吃… önerir.]]
+
+ü sesi için `v` yazın: 绿 için `lv`. **中** tuşu Latin harflerine geçirir ve Çinceye geri döndürür.
+
+## Her kelimeden emin olun
+
+Birçok Çince kelime aynı sesle okunur. Bütün seçenekleri pinyin ve İngilizce ya da Vietnamca anlamıyla görmek için **⌄** simgesine dokunun ve doğru olanı ilk seferde seçin.
+
+[[shot:2|shijian için tam liste.]]
+
+- **Yazma (Write):** nasıl okunduğunu bilmediğiniz karakteri çizin.
+- **Sözlük (Lookup):** cümlenizdeki her kelimenin pinyini ve anlamı.
+- **Dil bilgisi (Grammar):** sık yapılan hataları göndermeden önce işaretler.
+
+[[shot:4|学 karakterini çizin, Zhong bulsun.]]
+
+Ücretli Zhong Pro'da cümle çevirisi ve telefonda çalışan yapay zekâlı dil bilgisi denetimi de vardır.
 
 ## Bir şey çalışmazsa
 
-- **Listede Çince yok:** Gboard'u Google Play'den güncelleyip yeniden arayın.
-- **Yalnızca harf çıkıyor:** hâlâ Türkçe klavyedesiniz. Boşluk tuşunu basılı tutun.
-- **Eski yazılarda "Google Pinyin" geçiyor:** o uygulama kapatıldı. Yerine Gboard kullanın.
-- **Hiçbir şey yükleyemiyor musunuz?** Tarayıcıda [online Çince klavyeyi](key:chinese-keyboard) kullanın.
+- **Zhong listede yok:** uygulamayı bir kez açın ve klavyeyi oradan etkinleştirin.
+- **Hep eski klavye geliyor:** aynı ayarlarda Zhong'u varsayılan klavye yapın.
+- **Yalnızca harf çıkıyor:** boşluk tuşunun yanındaki tuşa dokunun, 中 görünsün.
+- **Geleneksel karakter gerekiyor:** Zhong basitleştirilmiş karakterlerle yazar. [Online klavyemiz](key:chinese-keyboard) metni dönüştürebilir.
+- **Hiçbir şey kuramıyorsunuz:** tarayıcıda [online klavyeyi](key:chinese-keyboard) kullanın.

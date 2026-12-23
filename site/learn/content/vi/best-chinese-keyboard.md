@@ -1,58 +1,55 @@
 ---
-title: Bàn phím tiếng Trung nào tốt nhất cho người học?
-seo: Bàn phím tiếng Trung tốt nhất cho iPhone, Android
-desc: Bàn phím Apple, Gboard, Samsung, Sogou hay Zhong? Điểm mạnh, điểm yếu của từng bàn phím tiếng Trung và cách chọn nếu bạn đang học tiếng Trung.
-card: So sánh công bằng bàn phím có sẵn, Sogou và Zhong.
-lead: Bàn phím tiếng Trung tốt nhất tùy vào việc bạn đọc tiếng Trung tốt đến đâu. Người đọc thạo cần tốc độ. Người đang học cần biết gợi ý nào mới đúng.
+title: Bàn phím tiếng Trung tốt nhất cho công việc và học tập
+seo: Bàn phím tiếng Trung tốt nhất cho iPhone, Android: so sánh
+desc: Bàn phím tiếng Trung tốt cần gì nếu bạn gõ cả ngày, và cần gì nếu bạn đang học. So sánh công bằng Zhong với Apple, Gboard, Samsung và Sogou.
+card: Nên chọn theo tiêu chí nào, và so sánh Zhong với các bàn phím khác.
+lead: Một bàn phím tiếng Trung tốt phải ra đúng câu ngay lần đầu, không làm phiền bạn và giữ kín tin nhắn của bạn. Bài này chỉ cách đánh giá, và cho biết bàn phím của chúng tôi đang ở đâu.
 ---
-> **Zhong, một trong các bàn phím ở đây, là của chúng tôi.** Chúng tôi ghi cả những gì Zhong chưa làm được để bạn tự đánh giá.
+> **Chúng tôi làm ra Zhong, một trong các bàn phím ở bài này.** Chúng tôi nêu cả những gì Zhong chưa làm được để bạn tự đánh giá.
 
-## Nói ngắn gọn
+## Trả lời nhanh
 
-- **Bạn đọc thạo tiếng Trung:** dùng bàn phím có sẵn trong máy. Miễn phí và tốt.
-- **Bạn đang học:** dùng thêm Zhong để có nghĩa tiếng Việt, Pinyin và gợi ý ngữ pháp.
-- **Bạn cần chữ phồn thể:** dùng bàn phím Apple, Gboard hoặc Samsung. Zhong chỉ gõ ra chữ giản thể.
-
-## Bảng so sánh
-
-| | Apple | Gboard, Samsung | Zhong |
-|---|---|---|---|
-| Dành cho | Gõ hằng ngày | Gõ hằng ngày | Người học tiếng Trung |
-| Gõ Pinyin | Có | Có | Có, gõ cả câu |
-| Nghĩa của từng từ | Không | Không | Có, tiếng Việt |
-| Pinyin có dấu | Không | Không | Có |
-| Viết tay | Có | Có | Có |
-| Kiểm tra ngữ pháp | Không | Không | Có, các lỗi hay gặp |
-| Chữ phồn thể | Có | Có | Không |
-| Giá | Miễn phí | Miễn phí | Miễn phí, có gói Pro |
-
-## Bàn phím tiếng Trung của Apple
-
-Có sẵn trên mọi iPhone, iPad, nhanh và chạy ở mọi nơi. Có nhiều kiểu gõ, từ 10 phím đến gõ theo nét. Nhưng không có nghĩa, nên gõ `shi` là bạn thấy cả một rừng chữ. [Cách bật](key:chinese-keyboard-iphone).
-
-## Gboard và Bàn phím Samsung
-
-Ổn định, có sẵn, chuyển ngôn ngữ dễ. Đây là lựa chọn đúng nếu cần gõ chữ phồn thể trên Android. Giống bàn phím Apple, chúng mặc định là bạn đọc được các gợi ý. [Cách bật](key:chinese-keyboard-android).
-
-## Sogou và các ứng dụng Trung Quốc
-
-Sogou rất phổ biến ở Trung Quốc nhờ từ lóng, nhãn dán và vốn từ lớn. Ứng dụng và phần cài đặt đều bằng tiếng Trung, nên hợp với người đọc giỏi. Với bàn phím nào cũng vậy, hãy đọc xem họ làm gì với dữ liệu của bạn trước khi cho phép truy cập đầy đủ.
-
-## Zhong
-
-Zhong xoay quanh một ý: bạn nên hiểu những gì mình gõ.
-
-- Gợi ý nào cũng có Pinyin, dòng phía trên cho biết nghĩa của từ. Mở danh sách đầy đủ để so sánh nghĩa của tất cả. Có tiếng Việt trên cả iPhone lẫn Android.
-- Vẽ một chữ bạn không biết đọc, Zhong sẽ tìm ra.
-- Zhong chỉ ra lỗi người học hay mắc, như 一个书 thay vì 一本书, kèm điểm ngữ pháp và cấp HSK.
-- Mọi thứ chạy trên điện thoại. Nội dung bạn gõ không gửi đi đâu.
-
-**Chưa có:** chữ phồn thể, nhãn dán và đồng bộ đám mây. Dịch câu không giới hạn, gợi ý ngữ pháp bằng AI, nghĩa hiện ngay dưới từng gợi ý và phần lớn giao diện thuộc gói trả phí Zhong Pro.
+- **Bạn viết tiếng Trung hằng ngày:** dùng Zhong. Gõ cả câu, gõ tắt chữ đầu, gợi ý học theo bạn, không quảng cáo và không gửi gì đi.
+- **Bạn đang học:** dùng Zhong. Zhong hiện thêm Pinyin, nghĩa tiếng Việt và kiểm tra ngữ pháp.
+- **Bạn viết chữ phồn thể:** Zhong chưa hợp với bạn. Zhong chỉ viết chữ giản thể.
 
 [[cta:zhong]]
 
-## Chọn trong một phút
+## Cần gì nếu bạn gõ cả ngày
 
-Gõ `shijian` trên bàn phím bạn đang dùng. Nếu biết ngay mình cần 时间, 事件 hay 实践 thì bàn phím hiện tại là đủ. Nếu phải đi tra, một bàn phím cho người học sẽ giúp bạn đỡ mất công mỗi lần như vậy.
+- **Gõ cả câu.** Bàn phím đọc trọn câu sẽ tự chọn 时间 hay 事件 theo ngữ cảnh. Gõ từng từ thì lần nào bạn cũng phải chọn.
+- **Gõ chữ cái đầu.** Trên iPhone, Zhong đổi `njtzmy` thành 你今天怎么样.
+- **Bấm lệch vẫn đúng.** Trên iPhone, khi bạn bấm nhầm sang phím bên cạnh, Zhong vẫn gợi ý đúng từ.
+- **Học theo bạn, ngay trên máy.** Trên iPhone, câu bạn chọn được xếp cao hơn lần sau. Bạn có thể tắt hoặc xóa phần này.
+- **Riêng tư.** Tin nhắn công việc đều đi qua bàn phím. Zhong không có máy chủ và không cần tài khoản.
 
-Muốn thử trước? [Bàn phím tiếng Trung online](key:chinese-keyboard) hiện nghĩa tiếng Việt ngay trên trình duyệt.
+## Cần gì nếu bạn đang học
+
+- **Nghĩa ngay trên bàn phím.** Có tiếng Việt trên cả iPhone và Android.
+- **Pinyin có thanh điệu** cho mọi lựa chọn, để bạn nhớ âm cùng với chữ.
+- **Viết tay** cho những chữ chưa biết đọc.
+- **Kiểm tra ngữ pháp** với các lỗi hay gặp, ví dụ 一个书 phải là 一本书, kèm cấp HSK.
+
+## Bảng so sánh
+
+| | Zhong | Apple | Gboard, Samsung |
+|---|---|---|---|
+| Gõ cả câu bằng Pinyin | Có | Có | Có |
+| Nghĩa của từng từ | Có | Không | Không |
+| Pinyin có thanh điệu | Có | Không | Không |
+| Kiểm tra ngữ pháp tiếng Trung | Có, lỗi thường gặp | Không | Không |
+| Viết tay | Có | Có | Có |
+| Chữ phồn thể | Không | Có | Có |
+| Giá | Miễn phí, có bản Pro | Miễn phí | Miễn phí |
+
+**Sogou** rất phổ biến ở Trung Quốc nhờ từ lóng và nhãn dán. Ứng dụng và phần cài đặt đều bằng tiếng Trung nên hợp với người đọc tốt.
+
+## Những gì Zhong chưa có
+
+Chưa có chữ phồn thể, nhãn dán và đồng bộ đám mây. Dịch cả câu, gợi ý ngữ pháp bằng AI, nghĩa dưới từng gợi ý và phần lớn giao diện thuộc bản trả phí Zhong Pro.
+
+## Thử trong một phút
+
+Gõ `shijian` trên bàn phím bạn đang dùng. Bạn có biết ngay mình cần 时间, 事件 hay 实践 không? Rồi gõ lại một câu dài trong tin nhắn gần nhất và đếm số lần phải sửa. Làm lại với Zhong và giữ bàn phím nào phải sửa ít hơn.
+
+Cách cài: [iPhone và iPad](key:chinese-keyboard-iphone), [Android](key:chinese-keyboard-android). Hoặc thử trước với [bàn phím online](key:chinese-keyboard).

@@ -1,56 +1,43 @@
 ---
-title: Pinyin mit Tonzeichen schreiben
-seo: Pinyin mit Tönen schreiben: Word, Mac, iPhone, Android
-desc: So tippst du ā á ǎ à und ǖ ǘ ǚ ǜ auf iPhone, Android, Mac, Windows und in Word. Mit Tasten für jeden Ton, Word-Codes und kostenlosem Online-Tool.
+title: Pinyin mit Tonzeichen tippen
+seo: Pinyin mit Tonzeichen tippen (ā á ǎ à) auf jedem Gerät
+desc: Tippe ā á ǎ à und ǖ ǘ ǚ ǜ auf jedem Handy oder Computer mit unserem kostenlosen Tool, wandle Chinesisch in Pinyin um oder nutze die Codes in Word.
 card: ā á ǎ à und ü auf jedem Handy und Computer.
-lead: Um Schriftzeichen zu tippen, brauchst du keine Töne. Für Notizen, Hausaufgaben oder Karteikarten willst du aber richtiges Pinyin wie nǐ hǎo. So bekommst du die Zeichen auf jedem Gerät.
+lead: Für chinesische Zeichen brauchst du keine Töne. Für Notizen, Hausaufgaben und Karteikarten aber richtiges Pinyin wie nǐ hǎo. Unsere zwei kostenlosen Tools schreiben es für dich, auf jedem Gerät.
 ---
-> **Überall am schnellsten:** Tippe `ni3 hao3` in unser [Tonzeichen-Tool](key:pinyin-tone-marks) und kopiere nǐ hǎo.
+## Am schnellsten: die Tonnummer tippen
 
-## iPhone und iPad
+1. Öffne das [Tonzeichen-Tool](key:pinyin-tone-marks) auf Handy oder Computer.
+2. Tippe nach jeder Silbe eine Zahl: `ni3 hao3`.
+3. Kopiere das Ergebnis: nǐ hǎo.
 
-1. Füge die Tastatur **Chinesisch (vereinfacht) › Pinyin – QWERTY** hinzu ([Schritte](key:chinese-keyboard-iphone)).
-2. Halte auf dieser Tastatur einen Vokal gedrückt.
-3. Schiebe den Finger zum Ton: ā á ǎ à.
+Für ü tippst du `v`: Aus `lv4` wird lǜ. Der neutrale Ton braucht keine Zahl.
 
-Für ü und seine Töne halte `v` gedrückt (in manchen Versionen `u`).
+[[tool:pinyin-tone-marks]]
 
-## Mac
+## Du hast die Zeichen schon?
 
-1. Öffne **Systemeinstellungen › Tastatur › Texteingabe › Bearbeiten**, klicke auf **+** und füge **ABC – Erweitert** hinzu (unter Englisch).
-2. Wechsle zu dieser Tastatur und drücke diese Tasten, danach den Vokal:
+Dann tippe kein Pinyin. Füge den Text in den [Umwandler von Chinesisch in Pinyin](key:chinese-to-pinyin) ein. Du bekommst die ganze Zeile mit Tönen, und darunter steht die Bedeutung jedes Worts.
 
-| Ton | Tasten | Beispiel |
-|---|---|---|
-| 1. | `Option` + `A` | `Option` + `A`, dann a → ā |
-| 2. | `Option` + `E` | `Option` + `E`, dann a → á |
-| 3. | `Option` + `V` | `Option` + `V`, dann a → ǎ |
-| 4. | `Option` + `` ` `` | `Option` + `` ` ``, dann a → à |
+[[tool:chinese-to-pinyin]]
 
-Für ǖ ǘ ǚ ǜ drücke die Tasten des Tons und dann `V`.
+Noch kein Text? Schreibe ihn auf dem Handy mit **Zhong** und füge ihn ein. Die Tastatur zeigt zu jedem Vorschlag das Pinyin mit Tönen. So prüfst du einen Ton, ohne den Chat zu verlassen.
 
-## Windows
+[[cta:zhong]]
 
-Windows hat keine eingebaute Eingabe für alle vier Töne. Die deutsche Tastatur schafft mit den Akzenttasten á und à, aber nicht ā und ǎ.
+## In Microsoft Word
 
-- **In Microsoft Word:** Tippe den Code des Buchstabens und drücke `Alt` + `X` (in manchen deutschen Versionen `Alt` + `C`). Zum Beispiel wird `01CE` zu ǎ.
-- **Überall sonst:** Nutze das [Tonzeichen-Tool](key:pinyin-tone-marks) und füge ein.
+Word für Windows macht aus einem Code einen Buchstaben: Tippe den Code und drücke `Alt` + `X`, in manchen deutschen Versionen `Alt` + `C`. Aus `01CE` wird zum Beispiel ǎ.
 
 [[marks]]
 
-## Android
-
-Halte in Gboard einen Vokal gedrückt, um die Akzente zu sehen. ā á à sind meist dabei, das ǎ des dritten Tons fehlt oft. Kopiere es dann aus dem [Tonzeichen-Tool](key:pinyin-tone-marks).
-
-## Wohin gehört das Zeichen?
+## Wohin kommt das Zeichen?
 
 - **a** und **e** bekommen es immer: hǎo, xiè.
 - Bei **ou** steht es auf dem o: dōu.
-- Sonst auf dem letzten Vokal: guì, liú.
+- Sonst steht es auf dem letzten Vokal: guì, liú.
 - Der neutrale Ton hat kein Zeichen: māma.
 
-## Einen ganzen Text in Pinyin umwandeln
+## Das Tool immer griffbereit
 
-Wenn du die Schriftzeichen schon hast, musst du kein Pinyin tippen. [Chinesisch in Pinyin umwandeln](key:chinese-to-pinyin) erledigt das samt Tönen.
-
-[[cta:zhong]]
+Öffne das Tonzeichen-Tool auf dem Handy und lege es über die Teilen-Taste oder das Menü des Browsers auf den Startbildschirm. Es öffnet sich dann wie eine App.

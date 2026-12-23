@@ -1,49 +1,51 @@
 ---
-title: Ajouter un clavier chinois sur Android
-seo: Clavier chinois sur Android : Gboard et Samsung, étapes
-desc: Ajoutez le chinois en pinyin ou en écriture manuscrite dans Gboard ou le clavier Samsung, étape par étape. Et un clavier qui affiche le sens des mots.
-card: Les étapes pour Gboard, Samsung et Zhong.
-lead: La plupart des téléphones Android savent écrire en chinois avec leur clavier d'origine. Trouvez le vôtre : Gboard sur Pixel, Xiaomi et bien d'autres, clavier Samsung sur Galaxy.
+title: Installer un clavier chinois sur Android
+seo: Clavier chinois sur Android et Samsung : l'installer (pinyin)
+desc: Installez le clavier chinois Zhong sur votre téléphone Android, puis tapez des phrases entières en pinyin ou dessinez les caractères dans toutes vos apps.
+card: Installez Zhong, activez-le et tapez dans toutes vos apps.
+lead: Ce guide installe Zhong, notre clavier chinois pour Android. Vous tapez des phrases entières en pinyin, il prédit le mot suivant et montre le sens quand vous hésitez.
 ---
-> **En bref (Gboard) :** touchez un champ de texte, puis **⚙** au-dessus des touches, **Langues › Ajouter un clavier**. Choisissez **Chinois (simplifié)**, puis **Pinyin**, et touchez **OK**. Maintenez la barre d'espace pour changer de langue.
-
-## Gboard (Pixel et la plupart des téléphones)
-
-1. Ouvrez une app où l'on peut écrire et touchez le champ de texte.
-2. Touchez l'icône **⚙ Paramètres** au-dessus des touches.
-3. Touchez **Langues**, puis **Ajouter un clavier**.
-4. Choisissez **Chinois (simplifié)** ou **Chinois (traditionnel)**.
-5. Choisissez une disposition, comme **Pinyin** ou **Écriture manuscrite**, puis touchez **OK**.
-
-On peut aussi passer par les paramètres du téléphone : **Système › Clavier › Clavier à l'écran › Gboard › Langues**. Les noms varient un peu selon la marque.
-
-**Pour changer :** maintenez la barre d'espace et choisissez la langue.
-
-## Clavier Samsung (Galaxy)
-
-1. Ouvrez **Paramètres › Gestion globale › Paramètres du clavier Samsung**.
-2. Touchez **Langues et types**, puis **Gérer les langues de saisie**.
-3. Trouvez le chinois, touchez l'icône de téléchargement, puis activez-le.
-
-**Pour changer :** touchez la touche en forme de globe.
-
-## Un clavier pour apprendre : Zhong
-
-Gboard et le clavier Samsung n'affichent que des caractères. Quand on apprend, on ne sait pas toujours lequel est le bon. **Zhong** montre le pinyin et le sens de chaque mot avant le choix. Sur Android, le sens est en anglais ou en vietnamien ; le français est disponible sur iPhone. Zhong offre aussi l'écriture manuscrite et la vérification de la grammaire.
-
-1. Installez Zhong depuis Google Play et ouvrez-le.
-2. Activez-le quand l'app le demande, ou dans **Paramètres › Système › Clavier › Clavier à l'écran**.
-3. Dans un champ de texte, touchez l'icône de clavier en bas de l'écran et choisissez Zhong.
+> **En bref :** installez **Zhong** depuis Google Play, ouvrez-le et activez-le quand il le demande. Touchez ensuite un champ de texte, puis l'icône de clavier en bas de l'écran, et choisissez Zhong.
 
 [[cta:zhong]]
 
-## Votre premier mot
+## L'activer pas à pas
 
-Tapez le son sans les tons, par exemple `xiexie`, et touchez 谢谢 au-dessus des touches. Tapez `v` pour ü : 绿 s'écrit `lv`. La suite dans [comment écrire en chinois](key:how-to-type-chinese).
+1. Installez **Zhong** depuis Google Play et ouvrez-le. Il est gratuit.
+2. Activez **Zhong** quand l'app le demande. Vous pouvez aussi passer par **Paramètres › Système › Clavier › Clavier à l'écran**. Sur Samsung, c'est dans la liste des claviers de **Paramètres › Gestion globale**.
+3. Ouvrez n'importe quelle app et touchez un champ de texte.
+4. Touchez l'icône de clavier en bas de l'écran et choisissez **Zhong**.
+
+Android prévient qu'un clavier pourrait collecter ce que vous tapez. Ce message s'affiche pour chaque clavier ajouté. Zhong fonctionne sur votre téléphone et n'envoie nulle part ce que vous tapez.
+
+## Taper votre première phrase
+
+1. Tapez les sons d'une traite, sans tons ni espaces : `wojintianhenmang`.
+2. 我今天很忙 (« Je suis très pris aujourd'hui ») s'affiche au-dessus des touches. Touchez-le.
+3. Zhong propose aussitôt les mots qui suivent d'habitude.
+
+[[shot:3|Après 和朋友一起 (« avec des amis »), Zhong propose 去, 玩, 分享, 吃…]]
+
+Pour le son ü, tapez `v` : 绿 s'écrit `lv`. La touche **中** passe aux lettres latines et revient au chinois.
+
+## Être sûr de chaque mot
+
+Beaucoup de mots chinois se prononcent pareil. Touchez **⌄** pour voir tous les choix avec leur pinyin et leur sens en anglais ou en vietnamien, et tombez juste du premier coup.
+
+[[shot:2|La liste complète pour shijian. Capture de la version anglaise.]]
+
+- **Écrire (Write) :** dessinez un caractère que vous ne savez pas prononcer.
+- **Chercher (Lookup) :** le pinyin et le sens de chaque mot de votre phrase.
+- **Grammaire (Grammar) :** signale les fautes courantes avant l'envoi.
+
+[[shot:4|Dessinez 学, Zhong le trouve.]]
+
+La version payante, Zhong Pro, ajoute la traduction de phrases et une vérification grammaticale par IA qui tourne sur le téléphone.
 
 ## Si quelque chose ne marche pas
 
-- **Le chinois n'est pas dans la liste :** mettez Gboard à jour dans Google Play, puis cherchez à nouveau.
-- **Seules des lettres s'affichent :** vous êtes encore sur le clavier français. Maintenez la barre d'espace pour changer.
-- **Un vieux conseil parle de « Google Pinyin » :** cette app a été arrêtée. Gboard la remplace.
-- **Impossible d'installer quoi que ce soit ?** Utilisez le [clavier chinois en ligne](key:chinese-keyboard) dans votre navigateur.
+- **Zhong n'est pas dans la liste :** ouvrez l'app une fois et activez-le depuis l'app.
+- **L'ancien clavier revient toujours :** choisissez Zhong comme clavier par défaut dans les mêmes paramètres.
+- **Seules des lettres sortent :** touchez la touche près de la barre d'espace jusqu'à voir 中.
+- **Il vous faut des caractères traditionnels :** Zhong écrit en simplifié. Notre [clavier en ligne](key:chinese-keyboard) peut convertir le texte.
+- **Vous ne pouvez rien installer :** utilisez le [clavier en ligne](key:chinese-keyboard) dans votre navigateur.

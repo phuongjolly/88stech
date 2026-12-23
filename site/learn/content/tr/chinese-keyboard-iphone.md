@@ -1,57 +1,68 @@
 ---
-title: iPhone ve iPad'e Çince klavye ekleme
-seo: iPhone'a Çince Klavye Ekleme (Pinyin ve El Yazısı)
-desc: iPhone ya da iPad'inize bir dakikadan kısa sürede pinyin veya el yazısı Çince klavye ekleyin. iOS 27 ve eski sürümler için resimli adımlar ve çözümler.
-card: Bir dakikada pinyin ya da el yazısı ekleyin.
-lead: iPhone'unuzda Çince klavye zaten var, yalnızca açmanız gerekiyor. Bir dakikadan kısa sürer ve her uygulamada çalışır.
+title: iPhone ve iPad'e Çince klavye nasıl eklenir?
+seo: iPhone'a Çince Klavye Ekleme (Pinyin), Resimli Anlatım
+desc: Zhong Çince klavyesini iPhone veya iPad'inize bir dakikada kurun. Her uygulamada cümlenin tamamını pinyin ile, ilk harflerle ya da elle yazın.
+card: Zhong'u kurun, açın, ilk cümlenizi yazın.
+lead: Bu rehberde iPhone ve iPad için Çince klavyemiz Zhong'u kuruyoruz. Bütün gün iş mesajı yazacak kadar hızlıdır, emin olmadığınızda da kelimenin anlamını gösterir. Kurulum yaklaşık bir dakika sürer.
 ---
-> **Kısa cevap:** **Ayarlar › Genel › Klavye › Klavyeler › Yeni Klavye Ekle** yolunu açın, **Basitleştirilmiş Çince** seçin, **Pinyin – QWERTY** kutusunu işaretleyin ve **Bitti** düğmesine dokunun. Yazarken 🌐 ya da emoji tuşunu basılı tutup Çince klavyeyi seçin.
-
-## Adım adım Çince klavye ekleme
-
-1. **Ayarlar**'ı açın, **Genel**'e, ardından **Klavye**'ye dokunun.
-2. Üstteki **Klavyeler**'e, sonra **Yeni Klavye Ekle…** seçeneğine dokunun.
-3. **Basitleştirilmiş Çince** (Çin anakarası, Singapur) ya da **Geleneksel Çince** (Tayvan, Hong Kong) seçin.
-4. **Pinyin – QWERTY** kutusunu işaretleyin. Karakterleri çizmek isterseniz **El Yazısı**'nı da işaretleyin. **Bitti**'ye dokunun.
-
-[[screens]]
-
-iPad'de adımlar aynıdır. Yıllardır değişmedikleri için eski iOS sürümlerinde de geçerlidir.
-
-## Hangi düzeni seçmeli?
-
-| Düzen | Kimler için |
-|---|---|
-| Pinyin – QWERTY | Neredeyse herkes. Sesleri bildiğiniz harf klavyesinde yazarsınız. |
-| Pinyin – 10 Tuş | Tek elle yazanlar. Çin'de yaygındır, alışmak gerekir. |
-| El Yazısı | Gördüğünüz ama okuyamadığınız karakterler. |
-| Vuruş | Çizgi sırasını bilen ama pinyin bilmeyenler. |
-| Zhuyin (geleneksel) | Tayvan'da okumayı öğrenenler. |
-
-## Klavye değiştirme ve yazma
-
-1. Bir metin alanına dokunun, 🌐 ya da emoji tuşunu basılı tutun. 简体拼音 adıyla görünen Çince klavyeyi seçin.
-2. Sesi tonsuz yazın: `nihao`.
-3. Tuşların üstündeki 你好 önerisine dokunun. Boşluk tuşu ilk öneriyi alır.
-
-ü için `v` yazın: 女, `nv` olur. Diğer püf noktaları [Çince nasıl yazılır](key:how-to-type-chinese) sayfasında.
-
-## Yazarken kelimelerin anlamını görün
-
-Apple'ın klavyesi zaten Çince okuyabilenler içindir. `shijian` için 时间, 事件 ve 实践 önerir, doğrusunu sizin bilmeniz gerekir. Hâlâ öğreniyorsanız **Zhong** ekleyin. Her önerinin pinyin'ini ve kelimenin anlamını gösterir (İngilizce ve on dil daha; Türkçe henüz yok), el yazısını tanır ve dil bilgisini denetler.
-
-1. Zhong'u yükleyin ve açın.
-2. **Ayarlar'ı Aç**'a, ardından **Klavyeler**'e dokunun ve **Zhong**'u açın.
-3. Herhangi bir uygulamada 🌐 tuşunu basılı tutup Zhong'u seçin.
-
-Tam erişim isteğe bağlıdır: yazma, kelime anlamları ve el yazısı onsuz da çalışır.
+> **Kısaca:** App Store'dan **Zhong**'u kurun, uygulamayı açın, **Open Settings › Klavyeler**'e dokunun ve **Zhong**'u açın. Sonra herhangi bir uygulamada 🌐 tuşunu basılı tutup Zhong'u seçin.
 
 [[cta:zhong]]
 
+## Adım adım kurulum
+
+1. **Zhong**'u kurup açın. Ücretsizdir ve iOS 16 veya üstünü ister. Uygulamanın dili İngilizcedir.
+2. Önce uygulamanın içinde deneyin: `nihao` yazın ve 你好 seçeneğine dokunun.
+3. **Open Settings**'e, ardından **Klavyeler**'e dokunun ve **Zhong**'u açın.
+4. Herhangi bir uygulamada bir metin alanına dokunun, 🌐 tuşunu basılı tutun ve **Zhong**'u seçin.
+
+[[screens]]
+
+**Klavyeler seçeneğini görmüyor musunuz?** **Ayarlar › Genel › Klavye › Klavyeler › Yeni Klavye Ekle…** yolunu izleyip **Zhong**'u seçin.
+
+## İlk cümlenizi yazın
+
+1. Sesleri ton ve boşluk olmadan art arda yazın: `wojintianhenmang`.
+2. Tuşların üstünde 我今天很忙 ("Bugün çok meşgulüm") çıkar. Kabul etmek için boşluk tuşuna basın.
+3. Zhong hemen ardından genelde gelen kelimeleri önerir. Çoğu zaman dokunmanız yeter.
+
+[[shot:3|和朋友一起 ("arkadaşlarla birlikte") yazınca Zhong 去, 玩, 分享, 吃… önerir.]]
+
+**中** tuşu Latin harflerine geçirir ve Çinceye geri döndürür.
+
+## Daha hızlı yazın
+
+| İstediğiniz | Yapmanız gereken |
+|---|---|
+| Sık kullanılan bir ifade | İlk harfleri yazın: `nh` 你好, `dbq` 对不起 |
+| Birkaç tuşla bütün cümle | Yine ilk harfler: `njtzmy` 你今天怎么样 |
+| ü sesi | `v` yazın: `nv` 女, `lv` 绿 |
+| Yanlış basılan tuş | Yazmaya devam edin. Yandaki tuşa bastıysanız Zhong istediğiniz kelimeyi önerir |
+| Kendi cümleleriniz önde | Kullanmanız yeter. Seçtikleriniz bir dahaki sefere yukarı çıkar |
+| İmleci taşımak | Boşluk tuşunu basılı tutup kaydırın |
+| Batı noktalaması, başka tema | Zhong uygulamasında **Customize your keyboard** |
+
+## Her kelimeden emin olun
+
+`shijian` 时间 (zaman), 事件 (olay) ya da 实践 (uygulama) olabilir. Bütün seçenekleri pinyin ve anlamıyla görmek için **⌄** simgesine dokunun ya da bir kelimeyi basılı tutup sözlükte bakın. Anlamlar İngilizce ve 10 dilde daha gösterilir, Türkçe henüz yok.
+
+[[shot:2|shijian için tam liste.]]
+
+- **Yazma (Write):** nasıl okunduğunu bilmediğiniz karakteri çizin.
+- **Sözlük (Lookup):** cümlenizdeki her kelimenin pinyini ve anlamı.
+- **Dil bilgisi (Grammar):** 一本书 yerine 一个书 gibi sık hataları bulur, çoğunu tek dokunuşla düzeltir.
+
+[[shot:4|学 karakterini çizin, Zhong bulsun.]]
+
+## Tam erişim gerekli mi?
+
+Hayır. Yazma, anlamlar, sözlük, el yazısı ve dil bilgisi denetimi onsuz çalışır. Yalnızca iOS 26'da ücretli Zhong Pro'nun cümle çevirisi ve tuş titreşimi için gerekir.
+
+iOS aynı uyarıyı eklediğiniz her klavye için gösterir. Zhong'un sunucusu yoktur: yazdıklarınız iPhone'unuzda kalır. E-posta, telefon, kod ve şifre alanlarından da bir şey öğrenmez.
+
 ## Bir şey çalışmazsa
 
-- **🌐 tuşu yok:** en az iki klavye olunca çıkar. Emoji açıksa emoji tuşunu basılı tutun.
-- **Yalnızca harf çıkıyor:** hâlâ Türkçe klavyedesiniz. 🌐 tuşunu basılı tutup 简体拼音 seçin.
-- **Karakterler fazla karmaşık:** geleneksel klavyeyi eklemişsiniz. Basitleştirilmiş olanı ekleyip diğerini silin.
-- **Ek klavye parola alanında çıkmıyor:** iPhone orada hep kendi klavyesini kullanır.
-- **Klavye silme:** **Klavyeler**'e dönün, sola kaydırın ve **Sil**'e dokunun.
+- **🌐 tuşu yok:** emoji açıksa emoji tuşunu basılı tutun.
+- **Yalnızca harf çıkıyor:** boşluk tuşunun yanındaki **EN**'e dokunun, 中 görünsün.
+- **Şifre alanında Zhong kayboluyor:** iPhone orada hep kendi klavyesini kullanır.
+- **Geleneksel karakter gerekiyor:** Zhong basitleştirilmiş karakterlerle yazar. [Online klavyemiz](key:chinese-keyboard) metni dönüştürebilir.

@@ -184,7 +184,7 @@ function render(L, page, app) {
   const appLd = (a) => ({
     "@type": "MobileApplication", name: nm(a), alternateName: a.name.en, description: a.tagline[L] ?? a.tagline.en,
     operatingSystem: [a.ios && (a.tvOnly ? "tvOS" : "iOS"), a.android && "Android"].filter(Boolean).join(", "),
-    applicationCategory: /game/i.test(a.kind.en) ? "GameApplication" : "EducationalApplication",
+    applicationCategory: /game/i.test(a.kind.en) ? "GameApplication" : /keyboard/i.test(a.kind.en) ? "UtilitiesApplication" : "EducationalApplication",
     offers: { "@type": "Offer", price: "0", priceCurrency: "USD" },
     image: abs(a, imgs[a.slug].iconOg), screenshot: imgs[a.slug].shotsOg.map((f) => abs(a, f)),
     url: urlOf(L, `${a.slug}.html`), sameAs: [a.ios, a.android].filter(Boolean), inLanguage: hl(L),
@@ -234,8 +234,8 @@ ${badgeHtml(a)}
 </div><div class="fan">${fan}</div></div></section>
 <section class="band"><div class="wrap">
 <h2>${u("newRel")}</h2><div class="grid">${fresh.map(card).join("")}</div>
-${learnBand}
 <h2>${u("more")}</h2><div class="grid">${rest.map(card).join("")}${otherProducts.map(extCard).join("")}</div>
+${learnBand}
 </div></section>${playButton(true)}</main>${foot}`;
   }
 
@@ -256,9 +256,10 @@ ${im.wide.length ? `<div class="gallery wide" tabindex="0" aria-label="Apple TV"
 <div class="feats">${a.features.map((f, i) => { const v = f[L] ?? f.en; return `<div class="feat"><span class="num">${i + 1}</span><h3>${esc(v[0])}</h3><p>${esc(v[1])}</p></div>`; }).join("")}</div>
 <div class="cta"><div><h2>${esc((ui.getApp[L] ?? ui.getApp.en).replace("{x}", a.short[L] ?? a.short.en))}</h2><p>${u("freeDl")}</p></div>${storeBtns(L, a, { big: true })}</div>
 </div></section>
-${learnBand ? `<section class="band"><div class="wrap">${learnBand}</div></section>\n` : ""}<section class="band others"><div class="wrap"><h2>${u("more")}</h2>
+<section class="band others"><div class="wrap"><h2>${u("more")}</h2>
 <div class="otherrow">${apps.filter((o) => o !== a).map((o) => `<a class="other" href="${o.slug}.html" style="--c:${o.color};--soft:${o.soft}">${imgs[o.slug].iconSm ? `<img src="${img(o, imgs[o.slug].iconSm)}" alt="" width="52" height="52" loading="lazy" decoding="async">` : ""}<span><b>${tx(o.short)}</b><small>${tx(o.kind)}</small></span></a>`).join("")}</div>
-</div></section></main>${foot}`;
+</div></section>
+${learnBand ? `<section class="band"><div class="wrap">${learnBand}</div></section>` : ""}</main>${foot}`;
 }
 
 const learn = buildLearn({ LANGS, ui, apps, imgs, OUT, shell, storeBtns, urlOf, hl, dirOf, esc, SITE, DEFAULT, company });
