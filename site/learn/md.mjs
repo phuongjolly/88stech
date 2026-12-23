@@ -1,11 +1,11 @@
-// A small Markdown subset for the guides: headings, paragraphs, lists, tables, > notes, **bold**, `code`,
+// A small Markdown subset for the guides: headings, paragraphs, lists, tables, > notes, **bold**, *emphasis* (one word), `code`,
 // links and [[blocks]]. {ma1} becomes a button that plays the syllable.
 // Links: [text](key:page-key), [text](app:zhong) or a full URL. An unknown key fails the build.
 import { mark, SYLLABLES } from "./js/zh-core.js";
 
 const esc = (s) => s.replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 export const slugify = (s) => s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/đ/g, "d").replace(/[^\p{L}\p{N}]+/gu, "-").replace(/^-|-$/g, "");
-export const plain = (s) => s.replace(/\{([a-z]+)([1-5])\}/g, (_, a, t) => mark(a, +t)).replace(/\*\*|`/g, "").replace(/\[([^\]]+)\]\([^)]+\)/g, "$1");
+export const plain = (s) => s.replace(/\{([a-z]+)([1-5])\}/g, (_, a, t) => mark(a, +t)).replace(/\*|`/g, "").replace(/\[([^\]]+)\]\([^)]+\)/g, "$1");
 
 // Baloo 2, the heading font, draws ā badly and lacks ǎ, so Pinyin in titles is set in Nunito.
 const TONED = /[^\s<>&]*[āēīōūǎěǐǒǔǖǘǚǜ][^\s<>&]*(?: [āáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜ](?![\p{L}]))*/gu;
@@ -28,7 +28,8 @@ export function md(src, { link, block, cjkPage }) {
         const url = /^https?:/.test(to) ? to : link(to);
         return hold(`<a href="${url}"${/^https?:/.test(url) ? ' rel="noopener"' : ""}>${inline(text)}</a>`);
       })
-      .replace(/\*\*([^*]+)\*\*/g, (_, b) => `${hold("<strong>")}${b}${hold("</strong>")}`);
+      .replace(/\*\*([^*]+)\*\*/g, (_, b) => `${hold("<strong>")}${b}${hold("</strong>")}`)
+      .replace(/\*([^*\s]+)\*/g, (_, b) => `${hold("<em>")}${b}${hold("</em>")}`);
     return han(t).replace(/\u0001(\d+)\u0002/g, (_, i) => keep[i]);
   };
   const out = [], toc = [], lines = src.trim().split("\n");
