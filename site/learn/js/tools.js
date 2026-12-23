@@ -67,7 +67,8 @@ const pinText = (dict, text, style) => dict.segment(text).map(({ text: t, entry:
 const kinds = {
   keyboard() {
     const out = $("#out"), py = $("#py"), list = $("#cands"), read = $("#reading"), status = $("#status");
-    let cands = [], active = 0, trad = false, all = false, timer;
+    let cands = [], active = 0, trad = $("#trad").checked, all = false, timer;
+    out.lang = trad ? "zh-Hant" : "zh-Hans";
     const show = (w) => (trad && dict ? dict.convert(w, "trad") : w);
     let dict;
     const warm = () => dictionary().then((d) => { dict = d; if (status.dataset.wait) { status.textContent = ""; delete status.dataset.wait; update(); } }, () => { status.textContent = T.offline; });
