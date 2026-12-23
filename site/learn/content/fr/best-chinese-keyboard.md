@@ -1,58 +1,55 @@
 ---
-title: Le meilleur clavier chinois quand on apprend
-seo: Meilleur clavier chinois pour iPhone et Android (2026)
-desc: Apple, Gboard, Samsung, Sogou ou Zhong ? Les points forts et les limites de chaque clavier chinois, et lequel choisir si vous apprenez le mandarin.
-card: Claviers intégrés, Sogou et Zhong comparés.
-lead: Le meilleur clavier chinois dépend de votre niveau de lecture. Un bon lecteur veut de la vitesse. Un apprenant doit savoir quelle suggestion est la bonne.
+title: Le meilleur clavier chinois pour travailler et apprendre
+seo: Meilleur clavier chinois pour iPhone et Android : comparatif
+desc: Ce qu'il faut à un bon clavier chinois quand on écrit toute la journée, et ce qui compte quand on apprend. Zhong face à Apple, Gboard, Samsung et Sogou.
+card: Les critères à regarder, et Zhong comparé honnêtement.
+lead: Un bon clavier chinois écrit la bonne phrase du premier coup, ne vous gêne pas et garde vos messages privés. Voici comment en juger, et où se situe le nôtre.
 ---
-> **Zhong, l'un des claviers de cette page, est le nôtre.** Nous disons aussi ce qu'il ne sait pas faire, pour que vous puissiez juger.
+> **Zhong, l'un des claviers de cette page, est le nôtre.** Nous disons aussi ce qu'il ne sait pas faire, à vous de juger.
 
-## En deux mots
+## La réponse courte
 
-- **Vous lisez bien le chinois :** gardez le clavier de votre téléphone. Il est gratuit et bon.
-- **Vous apprenez :** ajoutez Zhong pour le sens, le pinyin et l'aide en grammaire.
-- **Il vous faut des caractères traditionnels :** prenez Apple, Gboard ou Samsung. Zhong n'écrit qu'en simplifié.
-
-## Comparatif
-
-| | Apple | Gboard, Samsung | Zhong |
-|---|---|---|---|
-| Conçu pour | L'usage quotidien | L'usage quotidien | Apprendre le chinois |
-| Saisie pinyin | Oui | Oui | Oui, phrases entières |
-| Sens de chaque mot | Non | Non | Oui |
-| Pinyin avec tons | Non | Non | Oui |
-| Écriture manuscrite | Oui | Oui | Oui |
-| Vérification grammaticale | Non | Non | Oui, erreurs courantes |
-| Caractères traditionnels | Oui | Oui | Non |
-| Prix | Gratuit | Gratuit | Gratuit, Pro en option |
-
-## Le clavier chinois d'Apple
-
-Présent sur tous les iPhone et iPad, rapide, il marche partout. Il propose de nombreuses dispositions, de 10 touches aux traits. Mais il ne donne aucun sens : `shi` vous laisse face à un mur de caractères. [Comment l'activer](key:chinese-keyboard-iphone).
-
-## Gboard et le clavier Samsung
-
-Fiables, déjà installés, avec un changement de langue facile. C'est le bon choix pour le traditionnel sur Android. Comme celui d'Apple, ils supposent que vous savez lire les suggestions. [Comment les activer](key:chinese-keyboard-android).
-
-## Sogou et les autres apps chinoises
-
-Sogou est très populaire en Chine pour son argot, ses autocollants et son vaste vocabulaire. L'app et ses réglages sont en chinois : elle convient aux lecteurs avancés. Quel que soit le clavier, lisez ce qu'il fait de vos données avant d'autoriser l'accès complet.
-
-## Zhong
-
-Zhong part d'une idée : on devrait comprendre ce que l'on écrit.
-
-- Chaque suggestion a son pinyin, et une ligne au-dessus donne le sens du mot. Ouvrez la liste complète pour comparer les sens. Sur iPhone, 11 langues dont le français ; sur Android, anglais et vietnamien.
-- Dessinez un caractère que vous ne savez pas lire, Zhong le trouve.
-- Il signale les erreurs courantes, comme 一个书 au lieu de 一本书, avec la règle et le niveau HSK.
-- Tout se passe sur votre téléphone. Ce que vous tapez n'est envoyé nulle part.
-
-**Ce qui lui manque :** les caractères traditionnels, les autocollants et la synchronisation. La traduction illimitée de phrases, les suggestions de grammaire par IA, le sens sous chaque suggestion et la plupart des thèmes font partie de Zhong Pro, payant.
+- **Vous écrivez en chinois tous les jours :** prenez Zhong. Phrases entières, initiales, suggestions qui apprennent de vous, pas de publicité, et rien n'est envoyé.
+- **Vous apprenez :** prenez Zhong. Il montre aussi le pinyin et le sens, et vérifie votre grammaire.
+- **Vous écrivez en traditionnel :** Zhong n'est pas encore pour vous. Il n'écrit qu'en simplifié.
 
 [[cta:zhong]]
 
-## Choisir en une minute
+## Ce qui compte si vous écrivez toute la journée
 
-Tapez `shijian` sur votre clavier actuel. Si vous savez aussitôt s'il vous faut 时间, 事件 ou 实践, gardez-le. Si vous avez dû chercher, un clavier d'apprenant vous épargnera cette étape à chaque fois.
+- **Les phrases entières.** Un clavier qui lit toute la phrase choisit 时间 ou 事件 d'après le contexte. Mot par mot, c'est à vous de choisir à chaque fois.
+- **Les initiales.** Sur iPhone, Zhong transforme `njtzmy` en 你今天怎么样.
+- **La tolérance.** Sur iPhone, si vous touchez la touche voisine, Zhong propose le mot que vous vouliez.
+- **L'apprentissage, sur le téléphone.** Sur iPhone, les phrases choisies remontent la fois suivante. Vous pouvez le désactiver ou tout effacer.
+- **La confidentialité.** Vos messages de travail passent par le clavier. Zhong n'a ni serveur ni compte.
 
-Envie d'essayer d'abord ? Le [clavier chinois en ligne](key:chinese-keyboard) affiche le sens des mots dans votre navigateur.
+## Ce qui compte si vous apprenez
+
+- **Le sens sur le clavier.** En français et 10 autres langues sur iPhone, en anglais et vietnamien sur Android.
+- **Le pinyin avec les tons** pour chaque choix : vous retenez le son avec le caractère.
+- **L'écriture manuscrite** pour les caractères que vous ne savez pas lire.
+- **La grammaire** : les fautes typiques, comme 一个书 au lieu de 一本书, avec le niveau HSK.
+
+## Comparatif
+
+| | Zhong | Apple | Gboard, Samsung |
+|---|---|---|---|
+| Phrases entières en pinyin | Oui | Oui | Oui |
+| Sens de chaque mot | Oui | Non | Non |
+| Pinyin avec les tons | Oui | Non | Non |
+| Grammaire chinoise | Oui, fautes courantes | Non | Non |
+| Écriture manuscrite | Oui | Oui | Oui |
+| Caractères traditionnels | Non | Oui | Oui |
+| Prix | Gratuit, Pro en option | Gratuit | Gratuit |
+
+**Sogou** est très populaire en Chine pour son argot et ses stickers. L'app et ses réglages sont en chinois : elle convient aux lecteurs avancés.
+
+## Ce que Zhong n'a pas
+
+Pas de caractères traditionnels, de stickers ni de synchronisation dans le cloud. La traduction de phrases, les suggestions de grammaire par IA, le sens sous chaque suggestion et la plupart des thèmes font partie de Zhong Pro, payant.
+
+## Le test en une minute
+
+Tapez `shijian` sur votre clavier actuel. Savez-vous tout de suite s'il vous faut 时间, 事件 ou 实践 ? Retapez ensuite une longue phrase de votre dernière conversation et comptez les corrections. Faites pareil avec Zhong, et gardez celui qui en demande le moins.
+
+L'installer : [iPhone et iPad](key:chinese-keyboard-iphone), [Android](key:chinese-keyboard-android). Ou essayez d'abord le [clavier en ligne](key:chinese-keyboard).

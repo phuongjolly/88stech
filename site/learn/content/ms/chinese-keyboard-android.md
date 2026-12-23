@@ -1,49 +1,51 @@
 ---
 title: Cara tambah papan kekunci Cina di Android
-seo: Cara Tambah Papan Kekunci Cina di Telefon Android
-desc: Tambah bahasa Cina dengan Pinyin atau tulisan tangan dalam Gboard atau Papan Kekunci Samsung, langkah demi langkah. Serta papan kekunci yang tunjuk maksud.
-card: Langkah untuk Gboard, Samsung dan Zhong.
-lead: Kebanyakan telefon Android boleh menaip bahasa Cina dengan papan kekunci sedia ada. Cari yang anda guna: Gboard pada Xiaomi, OPPO, vivo, Pixel dan banyak lagi, atau Papan Kekunci Samsung pada Galaxy.
+seo: Cara Tambah Papan Kekunci Cina di Android & Samsung
+desc: Pasang papan kekunci Cina Zhong di telefon Android anda, kemudian taip ayat penuh dalam Pinyin atau lukis aksara dalam mana-mana aplikasi. Mudah dan percuma.
+card: Pasang Zhong, hidupkan, taip dalam semua aplikasi.
+lead: Panduan ini memasang Zhong, papan kekunci Cina kami untuk Android. Anda menaip ayat penuh dalam Pinyin, ia meramal perkataan seterusnya dan menunjukkan maksud apabila anda tidak pasti.
 ---
-> **Jawapan ringkas (Gboard):** ketik medan teks, ketik **⚙** di atas kekunci, kemudian **Bahasa › Tambah papan kekunci**. Pilih **Cina (Ringkas)**, pilih **Pinyin**, dan ketik **Selesai**. Tekan lama bar ruang untuk bertukar bahasa.
-
-## Gboard (kebanyakan telefon)
-
-1. Buka mana-mana aplikasi yang boleh ditaip dan ketik medan teks.
-2. Ketik ikon **⚙ Tetapan** di atas kekunci.
-3. Ketik **Bahasa**, kemudian **Tambah papan kekunci**.
-4. Pilih **Cina (Ringkas)** atau **Cina (Tradisional)**.
-5. Pilih susun atur seperti **Pinyin** atau **Tulisan tangan**, kemudian ketik **Selesai**.
-
-Anda juga boleh melalui tetapan telefon: **Sistem › Papan kekunci › Papan kekunci pada skrin › Gboard › Bahasa**. Namanya berbeza sedikit mengikut jenama.
-
-**Untuk bertukar:** tekan lama bar ruang dan pilih bahasa.
-
-## Papan Kekunci Samsung (Galaxy)
-
-1. Buka **Tetapan › Pengurusan umum › Tetapan Papan Kekunci Samsung**.
-2. Ketik **Bahasa dan jenis**, kemudian **Urus bahasa input**.
-3. Cari bahasa Cina, ketik ikon muat turun, kemudian hidupkannya.
-
-**Untuk bertukar:** ketik kekunci glob.
-
-## Papan kekunci untuk pelajar: Zhong
-
-Gboard dan Papan Kekunci Samsung hanya menunjukkan aksara. Semasa belajar, anda sering tidak pasti mana yang betul. **Zhong** menunjukkan Pinyin dan maksud setiap perkataan dalam bahasa Inggeris sebelum anda memilih. Ada juga tulisan tangan dan semakan tatabahasa.
-
-1. Pasang Zhong daripada Google Play dan buka aplikasinya.
-2. Hidupkan apabila diminta, atau di **Tetapan › Sistem › Papan kekunci › Papan kekunci pada skrin**.
-3. Dalam medan teks, ketik ikon papan kekunci di bahagian bawah skrin dan pilih Zhong.
+> **Jawapan ringkas:** pasang **Zhong** dari Google Play, buka, dan hidupkan apabila diminta. Kemudian ketik medan teks, ketik ikon papan kekunci di bawah skrin dan pilih Zhong.
 
 [[cta:zhong]]
 
-## Taip perkataan pertama anda
+## Hidupkan langkah demi langkah
 
-Taip bunyi tanpa nada, contohnya `xiexie`, dan ketik 谢谢 di atas kekunci. Taip `v` untuk ü: 绿 ialah `lv`. Selebihnya ada di [cara menaip bahasa Cina](key:how-to-type-chinese).
+1. Pasang **Zhong** dari Google Play dan buka. Ia percuma. Aplikasinya dalam bahasa Inggeris.
+2. Hidupkan **Zhong** apabila aplikasi meminta. Anda juga boleh membuatnya di **Tetapan › Sistem › Papan kekunci › Papan kekunci pada skrin**. Pada Samsung, ia ada dalam senarai papan kekunci di **Tetapan › Pengurusan umum**.
+3. Buka mana-mana aplikasi dan ketik medan teks.
+4. Ketik ikon papan kekunci di bawah skrin dan pilih **Zhong**.
 
-## Jika ada masalah
+Android memberi amaran bahawa papan kekunci mungkin mengumpul teks yang anda taip. Mesej ini muncul untuk setiap papan kekunci yang anda tambah. Zhong berfungsi di telefon anda dan tidak menghantar apa yang anda taip ke mana-mana.
 
-- **Bahasa Cina tiada dalam senarai:** kemas kini Gboard di Google Play dan cari semula.
-- **Hanya huruf Latin yang keluar:** anda masih pada papan kekunci biasa. Tekan lama bar ruang.
-- **Petua lama menyebut "Google Pinyin":** aplikasi itu telah dihentikan. Guna Gboard.
-- **Tidak boleh memasang apa-apa?** Guna [papan kekunci Cina dalam talian](key:chinese-keyboard) dalam pelayar.
+## Taip ayat pertama anda
+
+1. Taip bunyinya terus-menerus, tanpa nada dan tanpa jarak: `wojintianhenmang`.
+2. 我今天很忙 ("Saya sibuk hari ini") muncul di atas kekunci. Ketik ayat itu.
+3. Zhong terus mencadangkan perkataan yang biasanya menyusul.
+
+[[shot:3|Selepas 和朋友一起 ("bersama kawan-kawan"), Zhong mencadangkan 去, 玩, 分享, 吃…]]
+
+Untuk bunyi ü, taip `v`: 绿 ialah `lv`. Kekunci **中** bertukar kepada huruf Latin dan kembali semula.
+
+## Pasti dengan setiap perkataan
+
+Banyak perkataan Cina bunyinya sama. Ketik **⌄** untuk melihat semua pilihan dengan Pinyin dan maksud dalam bahasa Inggeris atau Vietnam, dan pilih yang betul pada kali pertama.
+
+[[shot:2|Senarai penuh untuk shijian.]]
+
+- **Tulis (Write):** lukis aksara yang anda tidak tahu sebutannya.
+- **Semak (Lookup):** Pinyin dan maksud setiap perkataan dalam ayat anda.
+- **Tatabahasa (Grammar):** menandakan kesilapan biasa sebelum anda menghantar.
+
+[[shot:4|Lukis 学 dan Zhong menemuinya.]]
+
+Zhong Pro yang berbayar menambah terjemahan ayat dan semakan tatabahasa AI yang berjalan di telefon.
+
+## Jika ada yang tidak menjadi
+
+- **Zhong tiada dalam senarai:** buka aplikasinya sekali dan hidupkan dari situ.
+- **Papan kekunci lama asyik kembali:** pilih Zhong sebagai papan kekunci lalai dalam tetapan yang sama.
+- **Hanya huruf yang keluar:** ketik kekunci di sebelah bar ruang sehingga 中 muncul.
+- **Anda perlukan aksara tradisional:** Zhong menulis aksara ringkas. [Papan kekunci dalam talian](key:chinese-keyboard) kami boleh menukar teksnya.
+- **Anda tidak boleh memasang apa-apa:** gunakan [papan kekunci dalam talian](key:chinese-keyboard) dalam pelayar.

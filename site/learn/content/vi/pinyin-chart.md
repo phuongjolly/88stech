@@ -1,15 +1,19 @@
 ---
-title: Bảng Pinyin có âm thanh
-seo: Bảng Pinyin tiếng Trung đầy đủ, có âm thanh 4 thanh điệu
-desc: Bảng Pinyin tương tác. Bấm vào âm tiết bất kỳ để nghe đủ bốn thanh điệu, xem chữ Hán ví dụ và luyện tai với trò đố thanh điệu. Miễn phí.
-card: Bấm một âm, nghe đủ bốn thanh, rồi thử đố thanh điệu.
-lead: Toàn bộ âm tiết tiếng Trung phổ thông trong một bảng. Bấm vào để nghe rồi so sánh bốn thanh. Trò đố thanh điệu bên dưới giúp bạn luyện tai.
+title: Bảng Pinyin bo po mo fo có âm thanh
+seo: Bảng Pinyin bo po mo fo có âm thanh, đủ 4 thanh điệu
+desc: Bảng chữ cái Pinyin tiếng Trung bo po mo fo có âm thanh. Bấm thanh mẫu, vận mẫu để nghe, ghép âm với đủ bốn thanh điệu và luyện tai. Dễ dùng trên điện thoại.
+card: Bảng bo po mo fo có âm thanh, đủ bốn thanh, có trò đố.
+lead: Học âm tiếng Trung như trẻ em Trung Quốc: bo, po, mo, fo. Bấm một chữ để nghe, rồi so sánh bốn thanh của từng âm ghép được.
 ---
-## Cách đọc bảng Pinyin
+## Cách dùng bảng
 
-Một âm tiết tiếng Trung có tối đa hai phần. **Thanh mẫu** là phụ âm đầu (hàng ngang trên cùng). **Vận mẫu** là phần vần (cột dọc). m + a = ma. Một số âm không có thanh mẫu, nằm ở cột đầu tiên và viết bắt đầu bằng y hoặc w.
+Một âm tiết tiếng Trung có tối đa hai phần. **Thanh mẫu** là phụ âm đầu: b, p, m, f. **Vận mẫu** là phần vần: a, ai, ang. m + a = ma.
 
-Ô trống là những cách ghép không tồn tại trong tiếng Trung. Vì vậy bạn chỉ cần học khoảng 400 âm tiết, và cũng vì vậy mà thanh điệu rất quan trọng: thanh điệu giúp phân biệt các từ.
+Phụ âm đứng một mình rất khó nghe, nên khi học người ta đọc kèm một nguyên âm: bo, po, mo, fo, de, te, ne, le. Dòng nhỏ trên mỗi nút cho biết bạn sẽ nghe âm nào. Khi ghép vào từ thật thì chỉ lấy phụ âm: b + a là ba, không phải "bo-a".
+
+**y** và **w** là cách viết khi âm tiết không có thanh mẫu: i viết thành yi, u viết thành wu.
+
+Tiếng Trung chỉ có khoảng 400 âm tiết, vì vậy thanh điệu rất quan trọng: thanh điệu giúp phân biệt các từ. Tất cả nằm trong bảng ghép âm đầy đủ. Đánh dấu **ㄅㄆㄇㄈ** để xem ký hiệu chú âm dùng ở Đài Loan.
 
 ## Bốn thanh điệu
 
@@ -30,7 +34,7 @@ Ngoài ra còn có **thanh nhẹ**, đọc ngắn và không ghi dấu, như âm
 
 ## Cách luyện
 
-1. Mỗi ngày học một cột, nghe xong thì đọc theo từng âm.
+1. Bấm **Nghe tất cả** và đọc theo. Mỗi ngày một hàng là đủ.
 2. Chơi mười lượt đố thanh điệu. Cố gắng đúng chín trên mười.
 3. Sau đó học từ thật. Âm gắn với nghĩa thì mới nhớ lâu.
 

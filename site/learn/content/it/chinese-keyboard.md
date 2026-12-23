@@ -34,8 +34,8 @@ Sì. Il dizionario si scarica una volta e tutto funziona nel tuo browser. Ciò c
 
 ## La vuoi sul telefono?
 
-Questa pagina è comoda su un computer dove non puoi installare nulla. Sul telefono una vera tastiera è più veloce, perché funziona in ogni app. **Zhong** fa lo stesso lavoro di questa pagina: mostra i significati in inglese mentre scrivi, riconosce la scrittura a mano e controlla la grammatica.
+Questa pagina è comoda su un computer dove non puoi installare nulla. Sul telefono una vera tastiera è più veloce, perché funziona in tutte le app. **Zhong** scrive frasi intere, prevede la parola dopo e offre scrittura a mano e controllo grammaticale.
 
 [[cta:zhong]]
 
-Per la tastiera già presente sul telefono, segui i passaggi per [iPhone](key:chinese-keyboard-iphone) o [Android](key:chinese-keyboard-android).
+Ci vuole circa un minuto: ecco i passi per [iPhone](key:chinese-keyboard-iphone) e [Android](key:chinese-keyboard-android). Su Mac o Windows usa la nostra tastiera gratuita [KeyIn](https://www.getkeyin.app).

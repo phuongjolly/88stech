@@ -34,8 +34,8 @@ Sí. El diccionario se descarga una vez y todo funciona en tu navegador. Lo que 
 
 ## ¿Lo quieres en el móvil?
 
-Esta página es práctica en un ordenador donde no puedes instalar nada. En el móvil, un teclado de verdad es más rápido porque funciona dentro de todas las apps. **Zhong** hace lo mismo que esta página: muestra los significados mientras escribes (en español en el iPhone), reconoce escritura a mano y revisa la gramática.
+Esta página es práctica en un ordenador donde no puedes instalar nada. En el móvil, un teclado de verdad es más rápido porque funciona en todas las apps. **Zhong** escribe frases enteras, predice la palabra siguiente y añade escritura a mano y revisión gramatical.
 
 [[cta:zhong]]
 
-Para usar el teclado que ya trae tu móvil, sigue los pasos para [iPhone](key:chinese-keyboard-iphone) o [Android](key:chinese-keyboard-android).
+Se configura en un minuto: mira los pasos para [iPhone](key:chinese-keyboard-iphone) o [Android](key:chinese-keyboard-android). En Mac o Windows, usa nuestro teclado gratuito [KeyIn](https://www.getkeyin.app).

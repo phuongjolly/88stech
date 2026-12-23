@@ -1,58 +1,55 @@
 ---
-title: Keyboard Mandarin terbaik untuk pelajar
-seo: Aplikasi Keyboard Mandarin Terbaik iPhone & Android
-desc: Apple, Gboard, Samsung, Sogou, atau Zhong? Kelebihan dan kekurangan setiap keyboard Mandarin, dan mana yang cocok kalau kamu sedang belajar bahasa Mandarin.
-card: Keyboard bawaan, Sogou, dan Zhong dibandingkan.
-lead: Keyboard Mandarin terbaik tergantung seberapa lancar kamu membaca Hanzi. Yang sudah lancar butuh kecepatan. Yang masih belajar perlu tahu saran mana yang benar.
+title: Keyboard Mandarin terbaik untuk kerja dan belajar
+seo: Keyboard Mandarin Terbaik untuk iPhone & Android
+desc: Apa yang penting pada keyboard Mandarin kalau kamu mengetik seharian, dan kalau sedang belajar. Zhong dibandingkan adil dengan Apple, Gboard, Samsung, Sogou.
+card: Apa yang perlu dilihat, dan perbandingan Zhong yang adil.
+lead: Keyboard Mandarin yang baik menulis kalimat dengan benar sejak awal, tidak mengganggu, dan menjaga pesanmu tetap pribadi. Ini cara menilainya, dan posisi keyboard kami.
 ---
-> **Zhong, salah satu keyboard di halaman ini, buatan kami.** Kami juga menulis apa yang belum bisa dilakukannya, supaya kamu bisa menilai sendiri.
+> **Kami yang membuat Zhong, salah satu keyboard di halaman ini.** Kami juga menulis apa yang belum bisa dilakukannya, supaya kamu bisa menilai sendiri.
 
 ## Singkatnya
 
-- **Kamu lancar membaca Hanzi:** pakai keyboard bawaan HP. Gratis dan bagus.
-- **Kamu sedang belajar:** tambahkan Zhong untuk arti kata, Pinyin, dan bantuan tata bahasa.
-- **Kamu butuh aksara tradisional:** pakai keyboard Apple, Gboard, atau Samsung. Zhong hanya menulis aksara sederhana.
-
-## Perbandingan
-
-| | Apple | Gboard, Samsung | Zhong |
-|---|---|---|---|
-| Dibuat untuk | Mengetik sehari-hari | Mengetik sehari-hari | Pelajar Mandarin |
-| Input Pinyin | Ada | Ada | Ada, satu kalimat utuh |
-| Arti setiap kata | Tidak | Tidak | Ada |
-| Pinyin dengan nada | Tidak | Tidak | Ada |
-| Tulisan tangan | Ada | Ada | Ada |
-| Cek tata bahasa | Tidak | Tidak | Ada, kesalahan umum |
-| Aksara tradisional | Ada | Ada | Tidak |
-| Harga | Gratis | Gratis | Gratis, ada Pro |
-
-## Keyboard Mandarin Apple
-
-Ada di semua iPhone dan iPad, cepat, dan bisa dipakai di mana saja. Tata letaknya banyak, dari 10 tombol sampai goresan. Tetapi tidak ada artinya, jadi `shi` memberimu sederet panjang Hanzi. [Cara mengaktifkannya](key:chinese-keyboard-iphone).
-
-## Gboard dan Keyboard Samsung
-
-Andal, sudah terpasang, dan mudah berganti bahasa. Pilihan tepat untuk aksara tradisional di Android. Seperti milik Apple, keduanya menganggap kamu bisa membaca sarannya. [Cara mengaktifkannya](key:chinese-keyboard-android).
-
-## Sogou dan aplikasi Tiongkok lainnya
-
-Sogou sangat populer di Tiongkok karena bahasa gaul, stiker, dan kosakatanya yang besar. Aplikasi dan pengaturannya berbahasa Mandarin, jadi cocok untuk yang sudah mahir. Untuk keyboard apa pun, baca dulu bagaimana datamu dipakai sebelum memberi akses penuh.
-
-## Zhong
-
-Zhong dibuat dari satu gagasan: kamu harus paham apa yang kamu ketik.
-
-- Setiap saran disertai Pinyin, dan baris di atasnya memberi tahu arti katanya. Buka daftar lengkap untuk membandingkan semua artinya. Di iPhone ada 11 bahasa termasuk Indonesia, di Android ada Inggris dan Vietnam.
-- Gambar huruf yang tidak bisa kamu baca, dan Zhong akan menemukannya.
-- Zhong menunjukkan kesalahan umum pelajar, misalnya 一个书 yang seharusnya 一本书, lengkap dengan aturan dan tingkat HSK.
-- Semuanya berjalan di HP kamu. Yang kamu ketik tidak dikirim ke mana pun.
-
-**Yang belum ada:** aksara tradisional, stiker, dan sinkronisasi cloud. Terjemahan kalimat tanpa batas, saran tata bahasa dengan AI, arti di bawah setiap saran, dan sebagian besar tema termasuk Zhong Pro yang berbayar.
+- **Kamu menulis Mandarin setiap hari:** pakai Zhong. Kalimat utuh, huruf awal, saran yang belajar darimu, tanpa iklan, dan tidak ada yang dikirim.
+- **Kamu sedang belajar:** pakai Zhong. Ada Pinyin, arti dalam bahasa Indonesia, dan cek tata bahasa.
+- **Kamu menulis huruf Tradisional:** Zhong belum cocok untukmu. Hanya huruf Sederhana.
 
 [[cta:zhong]]
 
-## Memilih dalam satu menit
+## Yang penting kalau mengetik seharian
 
-Ketik `shijian` di keyboard yang kamu pakai sekarang. Kalau langsung tahu kamu butuh 时间, 事件, atau 实践, keyboard itu sudah cukup. Kalau harus membuka kamus, keyboard untuk pelajar menghemat langkah itu setiap kali.
+- **Kalimat utuh.** Keyboard yang membaca seluruh kalimat memilih 时间 atau 事件 dari konteks. Kata demi kata, kamu harus memilih setiap kali.
+- **Huruf awal.** Di iPhone, Zhong mengubah `njtzmy` menjadi 你今天怎么样.
+- **Memaklumi salah ketik.** Di iPhone, kalau tersenggol tombol sebelah, Zhong menawarkan kata yang kamu maksud.
+- **Belajar di dalam HP.** Di iPhone, kalimat yang kamu pilih naik ke atas lain kali. Fitur ini bisa dimatikan atau dihapus.
+- **Privasi.** Pesan kerja melewati keyboard. Zhong tidak punya server dan tidak perlu akun.
 
-Mau coba dulu? [Keyboard Mandarin online](key:chinese-keyboard) menampilkan arti kata di browser.
+## Yang penting kalau sedang belajar
+
+- **Arti di keyboard.** Di iPhone ada bahasa Indonesia dan 10 bahasa lain; di Android, Inggris dan Vietnam.
+- **Pinyin dengan nada** untuk setiap pilihan, jadi bunyi dan hurufnya dipelajari bersama.
+- **Tulisan tangan** untuk huruf yang tidak bisa dibaca.
+- **Cek tata bahasa** untuk kesalahan khas, seperti 一个书 yang seharusnya 一本书, lengkap dengan level HSK.
+
+## Perbandingan
+
+| | Zhong | Apple | Gboard, Samsung |
+|---|---|---|---|
+| Kalimat utuh dengan Pinyin | Ya | Ya | Ya |
+| Arti setiap kata | Ya | Tidak | Tidak |
+| Pinyin dengan nada | Ya | Tidak | Tidak |
+| Cek tata bahasa Mandarin | Ya, kesalahan umum | Tidak | Tidak |
+| Tulisan tangan | Ya | Ya | Ya |
+| Huruf Tradisional | Tidak | Ya | Ya |
+| Harga | Gratis, ada Pro | Gratis | Gratis |
+
+**Sogou** sangat populer di Tiongkok karena bahasa gaul dan stikernya. Aplikasi dan pengaturannya berbahasa Mandarin, jadi cocok untuk yang sudah mahir.
+
+## Yang belum ada di Zhong
+
+Belum ada huruf Tradisional, stiker, dan sinkronisasi cloud. Terjemahan kalimat, saran tata bahasa AI, arti di bawah setiap saran, dan sebagian besar tema ada di Zhong Pro yang berbayar.
+
+## Uji dalam satu menit
+
+Ketik `shijian` di keyboard yang kamu pakai sekarang. Apakah kamu langsung tahu perlu 时间, 事件, atau 实践? Lalu ketik ulang kalimat panjang dari chat terakhirmu dan hitung koreksinya. Lakukan hal yang sama di Zhong, dan pakai yang koreksinya lebih sedikit.
+
+Cara memasang: [iPhone dan iPad](key:chinese-keyboard-iphone), [Android](key:chinese-keyboard-android). Atau coba dulu dengan [keyboard online](key:chinese-keyboard).

@@ -1,57 +1,68 @@
 ---
-title: Cara menambahkan keyboard Mandarin di iPhone dan iPad
-seo: Cara Menambahkan Keyboard Mandarin di iPhone (Pinyin)
-desc: Tambahkan keyboard Mandarin Pinyin atau tulisan tangan di iPhone dan iPad dalam kurang dari satu menit. Langkah bergambar untuk iOS 27 dan versi lama.
-card: Tambahkan Pinyin atau tulisan tangan dalam semenit.
-lead: iPhone sudah punya keyboard Mandarin. Kamu tinggal mengaktifkannya. Tidak sampai satu menit dan bisa dipakai di semua aplikasi.
+title: Cara memasang keyboard Mandarin di iPhone dan iPad
+seo: Cara Memasang Keyboard Mandarin di iPhone & iPad (Pinyin)
+desc: Pasang keyboard Mandarin Zhong di iPhone atau iPad dalam satu menit, lalu ketik kalimat utuh dengan Pinyin, huruf awal, atau tulisan tangan. Dengan gambar.
+card: Pasang Zhong, aktifkan, lalu ketik kalimat pertamamu.
+lead: Panduan ini memasang Zhong, keyboard Mandarin buatan kami untuk iPhone dan iPad. Cukup cepat untuk pesan kerja seharian, dan menampilkan arti kata saat kamu ragu. Selesai dalam sekitar satu menit.
 ---
-> **Jawaban singkat:** buka **Pengaturan › Umum › Papan Ketik › Papan Ketik › Tambah Papan Ketik Baru**, pilih **Tionghoa Sederhana**, centang **Pinyin – QWERTY**, lalu ketuk **Selesai**. Saat mengetik, tahan tombol 🌐 atau emoji dan pilih keyboard Mandarin.
-
-## Menambahkan keyboard Mandarin langkah demi langkah
-
-1. Buka **Pengaturan**, ketuk **Umum**, lalu **Papan Ketik**.
-2. Ketuk **Papan Ketik** di bagian atas, lalu **Tambah Papan Ketik Baru…**
-3. Pilih **Tionghoa Sederhana** (Tiongkok daratan, Singapura) atau **Tionghoa Tradisional** (Taiwan, Hong Kong).
-4. Centang **Pinyin – QWERTY**. Centang juga **Tulisan Tangan** kalau ingin menggambar huruf. Ketuk **Selesai**.
-
-[[screens]]
-
-Kalau iPhone kamu memakai bahasa Inggris, menunya adalah Settings › General › Keyboard › Keyboards › Add New Keyboard › Chinese, Simplified. Di iPad langkahnya sama, dan berlaku juga untuk iOS versi lama.
-
-## Pilih tata letak yang mana?
-
-| Tata letak | Cocok untuk |
-|---|---|
-| Pinyin – QWERTY | Hampir semua orang. Ketik bunyinya di keyboard yang sudah kamu kenal. |
-| Pinyin – 10 Tombol | Mengetik satu tangan. Populer di Tiongkok, perlu latihan. |
-| Tulisan Tangan | Huruf yang kamu lihat tetapi tidak tahu bacaannya. |
-| Goresan | Yang hafal urutan goresan tetapi tidak tahu Pinyin. |
-| Zhuyin (tradisional) | Yang belajar membaca di Taiwan. |
-
-## Beralih keyboard dan mulai mengetik
-
-1. Ketuk kolom teks, lalu tahan tombol 🌐 atau emoji. Pilih keyboard Mandarin yang bernama 简体拼音.
-2. Ketik bunyinya tanpa nada: `nihao`.
-3. Ketuk 你好 di atas tombol. Spasi mengambil saran pertama.
-
-Huruf ü diketik `v`, jadi 女 adalah `nv`. Trik lainnya ada di [cara mengetik Mandarin](key:how-to-type-chinese).
-
-## Lihat arti bahasa Indonesia sambil mengetik
-
-Keyboard Apple dibuat untuk orang yang sudah bisa membaca Mandarin. Untuk `shijian` muncul 时间, 事件, dan 实践, dan kamu harus tahu sendiri mana yang benar. Kalau masih belajar, tambahkan **Zhong**. Keyboard ini menampilkan Pinyin tiap saran dan arti katanya dalam bahasa Indonesia, menerima tulisan tangan, dan memeriksa tata bahasa.
-
-1. Pasang Zhong lalu buka.
-2. Ketuk **Buka Pengaturan**, lalu **Papan Ketik**, dan aktifkan **Zhong**.
-3. Di aplikasi mana pun, tahan 🌐 dan pilih Zhong.
-
-Akses Penuh tidak wajib: mengetik, arti kata, dan tulisan tangan tetap berfungsi.
+> **Jawaban singkat:** pasang **Zhong** dari App Store, buka, ketuk **Buka Pengaturan › Papan Ketik**, lalu aktifkan **Zhong**. Setelah itu, di aplikasi mana pun, tahan 🌐 dan pilih Zhong.
 
 [[cta:zhong]]
 
+## Aktifkan langkah demi langkah
+
+1. Pasang **Zhong** lalu buka. Gratis, perlu iOS 16 atau lebih baru.
+2. Coba dulu di dalam aplikasinya: ketik `nihao` lalu ketuk 你好.
+3. Ketuk **Buka Pengaturan**, lalu **Papan Ketik**, dan aktifkan **Zhong**.
+4. Di aplikasi mana pun, ketuk kolom teks, tahan tombol 🌐, lalu pilih **Zhong**.
+
+[[screens]]
+
+**Tidak melihat Papan Ketik?** Buka **Pengaturan › Umum › Papan Ketik › Papan Ketik › Tambah Papan Ketik Baru…** lalu pilih **Zhong**.
+
+## Ketik kalimat pertamamu
+
+1. Ketik bunyinya sekaligus, tanpa nada dan spasi: `wojintianhenmang`.
+2. 我今天很忙 ("Hari ini saya sibuk sekali") muncul di atas tombol. Tekan spasi untuk memilihnya.
+3. Zhong langsung menawarkan kata yang biasanya mengikuti, jadi sering kali kamu tinggal mengetuk.
+
+[[shot:3|Setelah 和朋友一起 ("bersama teman"), Zhong menyarankan 去, 玩, 分享, 吃…]]
+
+Tombol **中** berganti ke huruf Latin dan kembali lagi.
+
+## Mengetik lebih cepat
+
+| Yang kamu mau | Caranya |
+|---|---|
+| Ungkapan umum | Ketik huruf awalnya: `nh` 你好, `dbq` 对不起 |
+| Satu kalimat dengan sedikit ketukan | Huruf awal juga: `njtzmy` 你今天怎么样 |
+| Bunyi ü | Ketik `v`: `nv` 女, `lv` 绿 |
+| Memperbaiki salah ketik | Lanjut saja. Kalau tersenggol tombol sebelah, Zhong menawarkan kata yang kamu maksud |
+| Kalimatmu di urutan atas | Pakai saja. Yang kamu pilih naik ke atas lain kali |
+| Memindahkan kursor | Tahan spasi lalu geser |
+| Tanda baca Latin, tema lain | Buka aplikasi Zhong, menu **Sesuaikan keyboard Anda** |
+
+## Yakin dengan setiap kata
+
+`shijian` bisa berarti 时间 (waktu), 事件 (peristiwa), atau 实践 (praktik). Ketuk **⌄** untuk melihat semua pilihan dengan Pinyin dan artinya, atau tahan satu kata untuk mencarinya. Baris di atas saran menampilkan arti kata terakhir dalam bahasa Indonesia.
+
+[[shot:2|Daftar lengkap untuk shijian. Gambar dari tampilan bahasa Inggris.]]
+
+- **Tulis:** gambar huruf yang tidak bisa kamu baca.
+- **Cari:** Pinyin dan arti setiap kata dalam kalimatmu.
+- **Tata bahasa:** menemukan kesalahan umum, seperti 一个书 yang seharusnya 一本书, dan memperbaiki banyak di antaranya dengan satu ketukan.
+
+[[shot:4|Gambar 学 dan Zhong langsung menemukannya.]]
+
+## Perlu Akses Penuh?
+
+Tidak. Mengetik, melihat arti, mencari kata, tulisan tangan, dan cek tata bahasa semuanya jalan tanpa itu. Akses Penuh hanya perlu untuk terjemahan kalimat, fitur Zhong Pro berbayar di iOS 26, dan untuk getaran tombol.
+
+iOS menampilkan peringatan yang sama untuk setiap keyboard tambahan. Zhong tidak punya server: yang kamu ketik tetap di iPhone. Zhong juga tidak belajar dari kolom email, nomor telepon, kode, atau kata sandi.
+
 ## Kalau ada masalah
 
-- **Tidak ada tombol 🌐:** tombol ini muncul kalau ada dua keyboard atau lebih. Kalau emoji aktif, tahan tombol emoji.
-- **Yang keluar hanya huruf Latin:** kamu masih di keyboard biasa. Tahan 🌐 dan pilih 简体拼音.
-- **Hurufnya terlalu rumit:** kamu menambahkan yang tradisional. Tambahkan yang sederhana dan hapus yang lama.
-- **Keyboard tambahan tidak muncul di kolom kata sandi:** di situ iPhone selalu memakai keyboard bawaan.
-- **Menghapus keyboard:** kembali ke **Papan Ketik**, geser ke kiri, lalu ketuk **Hapus**.
+- **Tidak ada tombol 🌐:** kalau emoji aktif, tahan tombol emoji.
+- **Yang keluar hanya huruf Latin:** ketuk **EN** di sebelah spasi sampai menjadi 中.
+- **Zhong hilang di kolom kata sandi:** di sana iPhone selalu memakai keyboardnya sendiri.
+- **Perlu huruf Tradisional:** Zhong menulis huruf Sederhana. [Keyboard online](key:chinese-keyboard) kami bisa mengubahnya.

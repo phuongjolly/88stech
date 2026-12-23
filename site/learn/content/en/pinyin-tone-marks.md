@@ -28,9 +28,9 @@ Copy a letter from this table, or use its code. In Microsoft Word for Windows, t
 
 [[marks]]
 
-## Type tone marks without this page
+## You have the Chinese text already?
 
-Phones and Macs can do it too. [How to type Pinyin with tones](key:how-to-type-pinyin) has the steps for each device.
+Then skip the typing. Our converter writes the Pinyin for you. More ways are in [How to type Pinyin with tone marks](key:how-to-type-pinyin).
 
 [[tool:chinese-to-pinyin]]
 

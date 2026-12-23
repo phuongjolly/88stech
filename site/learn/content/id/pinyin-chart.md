@@ -1,15 +1,19 @@
 ---
-title: Tabel Pinyin dengan audio
-seo: Tabel Pinyin Lengkap dengan Audio 4 Nada (Gratis)
-desc: Tabel Pinyin interaktif. Ketuk suku kata Mandarin mana pun untuk mendengar keempat nadanya, lihat contoh hurufnya, dan latih telinga dengan tebak nada.
-card: Ketuk suku kata, dengar empat nada, lalu tebak nada.
-lead: Semua suku kata bahasa Mandarin dalam satu tabel. Ketuk untuk mendengar, lalu bandingkan keempat nadanya. Permainan tebak nada di bawahnya melatih telingamu.
+title: Tabel Pinyin bo po mo fo dengan audio
+seo: Tabel Pinyin bo po mo fo dengan Audio 4 Nada (Gratis)
+desc: Tabel Pinyin bo po mo fo dengan audio. Ketuk inisial atau final, dengar setiap suku kata dalam empat nada, dan latih telinga dengan tebak nada. Nyaman di HP.
+card: bo po mo fo dengan audio, empat nada, dan tebak nada.
+lead: Pelajari bunyi Mandarin seperti anak-anak Tiongkok: bo, po, mo, fo. Ketuk satu huruf untuk mendengarnya, lalu bandingkan empat nada setiap suku kata.
 ---
-## Cara membaca tabel Pinyin
+## Cara memakai tabel
 
-Satu suku kata punya paling banyak dua bagian. **Inisial** adalah konsonan di awal (baris atas). **Final** adalah sisanya (kolom kiri). m + a = ma. Suku kata tanpa inisial ada di kolom pertama dan ditulis dengan awalan y atau w.
+Satu suku kata punya paling banyak dua bagian. **Inisial** adalah konsonan di awal: b, p, m, f. **Final** adalah sisanya: a, ai, ang. m + a = ma.
 
-Kotak kosong adalah gabungan yang tidak ada dalam bahasa Mandarin. Karena itu hanya ada sekitar 400 suku kata, dan karena itu pula nada sangat penting: nada membedakan kata satu dengan yang lain.
+Konsonan sendirian sulit didengar, jadi dibaca bersama vokal: bo, po, mo, fo, de, te, ne, le. Tulisan kecil di setiap tombol menunjukkan bunyi yang akan kamu dengar. Dalam kata sungguhan, pakai konsonannya saja: b + a adalah ba, bukan "bo-a".
+
+**y** dan **w** dipakai untuk menulis suku kata tanpa inisial: i menjadi yi, u menjadi wu.
+
+Hanya ada sekitar 400 suku kata, dan karena itu nada sangat penting: nada membedakan kata satu dengan yang lain. Semuanya ada di tabel lengkap. Centang **ㄅㄆㄇㄈ** untuk melihat simbol Zhuyin yang dipakai di Taiwan.
 
 ## Empat nada
 
@@ -30,7 +34,7 @@ Ada juga **nada netral** yang pendek dan tanpa tanda, seperti suku kata kedua pa
 
 ## Cara berlatih
 
-1. Pelajari satu kolom sehari dan tirukan setiap suku kata.
+1. Tekan **Putar semua** dan tirukan. Satu baris sehari sudah cukup.
 2. Main tebak nada sepuluh kali. Targetkan sembilan benar.
 3. Lalu pelajari kata sungguhan. Bunyi lebih melekat kalau ada artinya.
 

@@ -28,9 +28,9 @@ Kopiere einen Buchstaben aus der Tabelle oder nutze seinen Code. In Microsoft Wo
 
 [[marks]]
 
-## Töne ohne diese Seite tippen
+## Du hast den chinesischen Text schon?
 
-Handys und Macs können das auch. Unter [Pinyin mit Tönen schreiben](key:how-to-type-pinyin) stehen die Schritte für jedes Gerät.
+Dann musst du nichts tippen. Unser Umwandler schreibt das Pinyin für dich. Weitere Wege stehen in [Pinyin mit Tonzeichen tippen](key:how-to-type-pinyin).
 
 [[tool:chinese-to-pinyin]]
 

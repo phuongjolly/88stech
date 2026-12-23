@@ -34,8 +34,8 @@ Ya. Kamus diunduh sekali dan semuanya berjalan di browser kamu. Yang kamu ketik 
 
 ## Mau di HP?
 
-Halaman ini cocok untuk komputer yang tidak bisa dipasangi aplikasi. Di HP, keyboard sungguhan lebih cepat karena bisa dipakai di semua aplikasi. **Zhong** bekerja seperti halaman ini: menampilkan arti saat mengetik (di iPhone dalam bahasa Indonesia), dengan tulisan tangan dan cek tata bahasa.
+Halaman ini praktis di komputer yang tidak bisa dipasangi aplikasi. Di HP, keyboard sungguhan lebih cepat karena jalan di semua aplikasi. **Zhong** mengetik kalimat utuh, menebak kata berikutnya, dan punya tulisan tangan serta cek tata bahasa.
 
 [[cta:zhong]]
 
-Untuk memakai keyboard bawaan HP, ikuti langkah untuk [iPhone](key:chinese-keyboard-iphone) atau [Android](key:chinese-keyboard-android).
+Pemasangannya sekitar satu menit: lihat langkah untuk [iPhone](key:chinese-keyboard-iphone) atau [Android](key:chinese-keyboard-android). Di Mac atau Windows, pakai keyboard gratis kami, [KeyIn](https://www.getkeyin.app).

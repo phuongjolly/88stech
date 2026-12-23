@@ -1,15 +1,19 @@
 ---
-title: Pinyin chart na may audio
-seo: Pinyin Chart na May Audio: Lahat ng Pantig, 4 Tono
-desc: Interactive na Pinyin chart. I-tap ang kahit anong pantig sa Mandarin para marinig ang apat na tono, makita ang halimbawang character, at mag-tone quiz.
-card: I-tap ang pantig, pakinggan ang tono, mag-quiz.
-lead: Lahat ng pantig ng Mandarin sa iisang chart. I-tap ang isa para marinig, saka ihambing ang apat na tono. Sinasanay ng quiz sa ilalim ang tainga mo.
+title: Pinyin chart na may audio: bo po mo fo
+seo: Pinyin Chart na May Audio: bo po mo fo at ang 4 Tono
+desc: Ang bo po mo fo na Pinyin chart na may audio. I-tap ang initial o final, pakinggan ang bawat pantig sa apat na tono, at sanayin ang tainga sa quiz. Madali sa phone.
+card: bo po mo fo na may audio, apat na tono at quiz.
+lead: Aralin ang mga tunog ng Mandarin gaya ng mga bata sa China: bo, po, mo, fo. I-tap ang isang letra para marinig ito, saka ihambing ang apat na tono ng bawat pantig.
 ---
-## Paano basahin ang Pinyin chart
+## Paano gamitin ang chart
 
-Hanggang dalawang bahagi ang isang pantig. Ang **initial** ay ang katinig sa simula (nasa itaas). Ang **final** ay ang natitira (nasa kaliwa). m + a = ma. May mga pantig na walang initial: nasa unang column ang mga ito at isinusulat na may y o w.
+Hanggang dalawang bahagi lang ang isang pantig. Ang **initial** ang katinig sa simula: b, p, m, f. Ang **final** ang natitira: a, ai, ang. m + a = ma.
 
-Ang mga blankong kahon ay mga kombinasyong wala sa Mandarin. Kaya mga 400 pantig lang ang aaralin, at kaya rin mahalaga ang tono: ito ang nagpapaiba sa mga salita.
+Mahirap marinig ang katinig kapag mag-isa, kaya binabasa ito nang may patinig: bo, po, mo, fo, de, te, ne, le. Ipinapakita ng maliit na linya sa bawat button kung ano ang maririnig mo. Sa totoong mga salita, katinig lang ang kunin: ba ang b + a, hindi "bo-a".
+
+Ginagamit ang **y** at **w** sa pagsulat ng pantig na walang initial: nagiging yi ang i, at wu ang u.
+
+Mga 400 lang ang pantig, kaya napakahalaga ng tono: ito ang nagpapaiba sa mga salita. Nasa buong chart ang lahat. I-check ang **ㄅㄆㄇㄈ** para makita ang zhuyin symbols na ginagamit sa Taiwan.
 
 ## Ang apat na tono
 
@@ -30,7 +34,7 @@ May **neutral tone** din na magaan at walang mark, tulad ng ikalawang pantig ng 
 
 ## Paano magpraktis
 
-1. Mag-aral ng isang column bawat araw at gayahin ang recording.
+1. I-tap ang **Patugtugin lahat** at sumabay pagkatapos ng recording. Sapat na ang isang hanay bawat araw.
 2. Sampung round ng quiz. Siyam na tama ang target.
 3. Lumipat sa totoong salita. Mas natatandaan ang tunog kapag may meaning.
 

@@ -34,8 +34,8 @@ lead: いつものキーボードでピンインを打ち、漢字を選ぶだ�
 
 ## スマホでも使いたい方へ
 
-このページは、ソフトを入れられないパソコンで便利です。スマホなら、どのアプリでも使える本物のキーボードのほうが速く入力できます。**Zhong** はこのページと同じように、入力しながら意味を表示するキーボードです。iPhoneでは意味が日本語で表示され、手書き入力と文法チェックもあります。
+このページは、アプリを入れられないパソコンで便利です。スマホでは、どのアプリでも使える本物のキーボードのほうが速く打てます。**Zhong** は文ごとの変換と次の単語の予測に加えて、手書き入力と文法チェックもできます。
 
 [[cta:zhong]]
 
-スマホに最初から入っているキーボードを使う場合は、[iPhone](key:chinese-keyboard-iphone) または [Android](key:chinese-keyboard-android) の手順をご覧ください。
+設定は約1分。[iPhone](key:chinese-keyboard-iphone)と[Android](key:chinese-keyboard-android)の手順をご覧ください。MacやWindowsでは、当社の無料キーボード [KeyIn](https://www.getkeyin.app) が使えます。

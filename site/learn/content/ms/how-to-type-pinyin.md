@@ -1,56 +1,43 @@
 ---
 title: Cara menaip Pinyin dengan tanda nada
-seo: Cara Menaip Pinyin dengan Nada di Word dan Telefon
-desc: Taip ā á ǎ à dan ǖ ǘ ǚ ǜ di iPhone, Android, Mac, Windows dan Word. Gabungan kekunci untuk setiap nada, kod untuk Word dan alat dalam talian percuma.
+seo: Cara Menaip Pinyin dengan Nada (ā á ǎ à) di Mana-mana
+desc: Taip ā á ǎ à dan ǖ ǘ ǚ ǜ pada mana-mana telefon atau komputer dengan alat percuma kami, tukar teks Cina kepada Pinyin, atau guna kod dalam Microsoft Word.
 card: ā á ǎ à dan ü pada semua telefon dan komputer.
-lead: Untuk menaip aksara, nada tidak diperlukan. Tetapi untuk nota, kerja sekolah dan kad imbas, anda mahu Pinyin sebenar seperti nǐ hǎo. Begini caranya pada setiap peranti.
+lead: Untuk menaip aksara, nada tidak diperlukan. Tetapi untuk nota, kerja sekolah dan kad imbas, anda mahu Pinyin yang lengkap seperti nǐ hǎo. Dua alat percuma kami menulisnya untuk anda pada mana-mana peranti.
 ---
-> **Cara paling pantas:** taip `ni3 hao3` dalam [alat tanda nada](key:pinyin-tone-marks) kami dan salin nǐ hǎo.
+## Cara paling pantas: taip nombor nada
 
-## iPhone dan iPad
+1. Buka [alat tanda nada](key:pinyin-tone-marks) di telefon atau komputer.
+2. Taip satu nombor selepas setiap suku kata: `ni3 hao3`.
+3. Salin hasilnya: nǐ hǎo.
 
-1. Tambah papan kekunci **Cina Ringkas › Pinyin – QWERTY** ([langkah](key:chinese-keyboard-iphone)).
-2. Pada papan kekunci itu, tekan lama satu vokal.
-3. Luncurkan jari ke nada yang dikehendaki: ā á ǎ à.
+Untuk ü, taip `v`: `lv4` menjadi lǜ. Nada neutral tidak perlukan nombor.
 
-Untuk ü dan nadanya, tekan lama `v` (dalam sesetengah versi, `u`).
+[[tool:pinyin-tone-marks]]
 
-## Mac
+## Sudah ada aksaranya?
 
-1. Buka **System Settings › Keyboard › Text Input › Edit**, klik **+**, dan tambah **ABC – Extended** (di bawah English).
-2. Bertukar kepada papan kekunci itu, tekan kekunci berikut, kemudian vokalnya:
+Kalau begitu, jangan taip Pinyin. Tampal teksnya ke dalam [penukar Cina ke Pinyin](key:chinese-to-pinyin) dan dapatkan seluruh baris dengan nadanya, serta maksud setiap perkataan di bawahnya.
 
-| Nada | Kekunci | Contoh |
-|---|---|---|
-| Nada 1 | `Option` + `A` | `Option` + `A`, kemudian a → ā |
-| Nada 2 | `Option` + `E` | `Option` + `E`, kemudian a → á |
-| Nada 3 | `Option` + `V` | `Option` + `V`, kemudian a → ǎ |
-| Nada 4 | `Option` + `` ` `` | `Option` + `` ` ``, kemudian a → à |
+[[tool:chinese-to-pinyin]]
 
-Untuk ǖ ǘ ǚ ǜ, tekan kekunci nada kemudian `V`.
+Belum ada teks? Taip di telefon dengan **Zhong**, kemudian tampal. Papan kekunci itu menunjukkan Pinyin dengan nada bagi setiap perkataan yang dicadangkan, jadi anda boleh menyemak nada tanpa meninggalkan sembang.
 
-## Windows
+[[cta:zhong]]
 
-Windows tiada cara terbina dalam untuk menaip keempat-empat nada.
+## Dalam Microsoft Word
 
-- **Dalam Microsoft Word:** taip kod huruf itu dan tekan `Alt` + `X`. Contohnya, `01CE` menjadi ǎ.
-- **Di tempat lain:** guna [alat tanda nada](key:pinyin-tone-marks) dan tampal.
+Word untuk Windows menukar kod kepada huruf: taip kodnya, kemudian tekan `Alt` + `X`. Contohnya, `01CE` menjadi ǎ.
 
 [[marks]]
 
-## Android
+## Di mana letaknya tanda nada?
 
-Tekan lama satu vokal dalam Gboard untuk melihat tandanya. ā á à biasanya ada, tetapi ǎ untuk nada 3 sering tiada. Jika begitu, salin daripada [alat tanda nada](key:pinyin-tone-marks).
-
-## Di mana tandanya diletakkan?
-
-- **a** dan **e** sentiasa diberi tanda: hǎo, xiè.
-- Dalam **ou**, pada o: dōu.
-- Selain itu, pada vokal terakhir: guì, liú.
+- **a** dan **e** sentiasa mendapatnya: hǎo, xiè.
+- Dalam **ou**, ia di atas o: dōu.
+- Selain itu, ia di atas vokal terakhir: guì, liú.
 - Nada neutral tiada tanda: māma.
 
-## Menukar seluruh teks kepada Pinyin
+## Simpan alat ini sentiasa dekat
 
-Jika aksaranya sudah ada, anda tidak perlu menaip Pinyin. [Penukar tulisan Cina ke Pinyin](key:chinese-to-pinyin) melakukannya untuk anda, lengkap dengan nada.
-
-[[cta:zhong]]
+Di telefon, buka alat tanda nada dan tambahkan pada skrin utama melalui butang kongsi atau menu pelayar. Ia akan dibuka seperti aplikasi.

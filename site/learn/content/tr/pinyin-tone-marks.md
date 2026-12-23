@@ -28,9 +28,9 @@ Tablodan bir harf kopyalayın ya da kodunu kullanın. Windows'ta Microsoft Word'
 
 [[marks]]
 
-## Bu sayfa olmadan ton yazmak
+## Çince metin zaten elinizde mi?
 
-Telefonlar ve Mac'ler de yapabilir. Her cihazın adımları [tonlu pinyin nasıl yazılır](key:how-to-type-pinyin) sayfasında.
+O zaman yazmanıza gerek yok: çeviricimiz pinyini sizin için yazar. Diğer yollar için [Tonlu pinyin nasıl yazılır?](key:how-to-type-pinyin) yazısına bakın.
 
 [[tool:chinese-to-pinyin]]
 

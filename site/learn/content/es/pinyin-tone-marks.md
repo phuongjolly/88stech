@@ -28,9 +28,9 @@ Copia una letra de la tabla o usa su código. En Microsoft Word para Windows, es
 
 [[marks]]
 
-## Escribir los tonos sin esta página
+## ¿Ya tienes el texto en chino?
 
-El móvil y el Mac también pueden. En [cómo escribir pinyin con tonos](key:how-to-type-pinyin) tienes los pasos para cada dispositivo.
+Entonces no hace falta teclear. Nuestro conversor escribe el pinyin por ti. Hay más formas en [Cómo escribir pinyin con tonos](key:how-to-type-pinyin).
 
 [[tool:chinese-to-pinyin]]
 

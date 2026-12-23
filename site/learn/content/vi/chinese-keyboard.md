@@ -36,8 +36,8 @@ Không. Từ điển được tải về một lần, mọi thứ chạy ngay tr
 
 ## Muốn có bàn phím này trên điện thoại?
 
-Trang này tiện khi bạn dùng máy tính không cài được phần mềm. Trên điện thoại, bàn phím thật nhanh hơn vì dùng được trong mọi ứng dụng. **Zhong** làm đúng việc của trang này: hiện nghĩa tiếng Việt khi gõ, có viết tay và kiểm tra ngữ pháp.
+Trang này tiện khi bạn ngồi ở máy tính không cài được gì. Trên điện thoại, một bàn phím thật sẽ nhanh hơn vì dùng được trong mọi ứng dụng. **Zhong** gõ cả câu, đoán từ tiếp theo, có viết tay và kiểm tra ngữ pháp.
 
 [[cta:zhong]]
 
-Còn nếu muốn dùng bàn phím có sẵn trong máy, xem hướng dẫn cho [iPhone](key:chinese-keyboard-iphone) hoặc [Android](key:chinese-keyboard-android).
+Cài trong khoảng một phút, xem các bước cho [iPhone](key:chinese-keyboard-iphone) hoặc [Android](key:chinese-keyboard-android). Trên máy Mac hay Windows, hãy dùng bộ gõ miễn phí [KeyIn](https://www.getkeyin.app) của chúng tôi.

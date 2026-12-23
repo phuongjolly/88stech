@@ -1,57 +1,60 @@
 ---
-title: Çince nasıl yazılır? Her cihaz için rehber
-seo: Çince Nasıl Yazılır? Bilgisayar, iPhone ve Android
-desc: Pinyin ile Çince karakter yazmanın mantığını öğrenin ve iPhone, Android, Windows ve Mac'te açın. Hız için püf noktaları, ü harfi ve kurulumsuz yol.
-card: Pinyin ile yazma ve her cihazda açma yolu.
-lead: Çincede binlerce karakter var, ama kimsenin binlerce tuşlu klavyesi yok. Sesi normal harflerle yazar, karakteri seçersiniz. Söyleyebiliyorsanız yazabilirsiniz.
+title: Her cihazda Çince nasıl yazılır?
+seo: Çince Nasıl Yazılır? iPhone, Android, Mac ve Windows
+desc: Çince yazma nasıl çalışır ve hangi klavye size uygun? Telefonda Zhong, Mac ve Windows'ta KeyIn ya da online klavyemiz. Daha hızlı yazmak için ipuçlarıyla.
+card: Telefonda ve bilgisayarda pinyin ile yazma.
+lead: Çincede binlerce karakter var ama kimsede binlerce tuşlu klavye yok. Siz sesi bildiğiniz harflerle yazarsınız, klavye karakterleri yazar. Söyleyebildiğiniz şeyi yazabilirsiniz.
 ---
 ## Nasıl çalışır?
 
-Çince bir kelimenin sesi Latin harfleriyle yazılabilir. Bu yazıma [pinyin](key:what-is-pinyin) denir. `zhongwen` yazarsınız, yazılım 中文 önerir, boşlukla onaylarsınız. Tonları yazmanız gerekmez.
+Çince bir kelimenin sesi Latin harfleriyle yazılabilir. Buna [pinyin](key:what-is-pinyin) denir. `zhongwen` yazarsınız, klavye 中文 önerir, boşluk tuşuyla kabul edersiniz. Ton yazmanız gerekmez.
 
-Çin anakarasında da çoğu insan böyle, sıradan bir QWERTY klavyede yazar. Özel bir şey satın almanız gerekmez.
+Çin anakarasında da çoğu insan sıradan bir QWERTY klavyede böyle yazar. Özel bir şey satın almanız gerekmez. Önce burada deneyin:
 
 [[tool:chinese-keyboard]]
 
-## iPhone ve iPad
+## iPhone, iPad ve Android'de: Zhong
 
-**Ayarlar › Genel › Klavye › Klavyeler › Yeni Klavye Ekle › Basitleştirilmiş Çince › Pinyin – QWERTY.** Geçiş için 🌐 tuşunu basılı tutun. Resimler ve çözümler: [iPhone'da Çince klavye](key:chinese-keyboard-iphone).
+**Zhong**, telefon ve tabletler için Çince klavyemizdir. Pinyin ile yazılan bütün cümleleri karaktere çevirir, sonraki kelimeyi tahmin eder ve bakmak istediğinizde pinyini ve anlamı gösterir.
 
-## Android
-
-Gboard'da **⚙ › Diller › Klavye ekle › Çince (Basitleştirilmiş) › Pinyin**. Geçiş için boşluk tuşunu basılı tutun. Samsung'da biraz farklıdır: [Android'de Çince klavye](key:chinese-keyboard-android).
-
-## Windows 11 ve 10
-
-1. **Ayarlar › Saat ve dil › Dil ve bölge** yolunu açın (Windows 10'da **Dil**).
-2. **Dil ekle**'ye tıklayın ve **Çince (Basitleştirilmiş, Çin)** seçin. Görüntü dili kutusunu boş bırakabilirsiniz.
-3. Microsoft Pinyin'e geçmek için `Win` + `Boşluk` tuşlarına basın.
-4. Yazarken Çince ile harfler arasında `Shift` ile geçiş yapın.
-
-## Mac
-
-1. **Sistem Ayarları › Klavye** yolunu açın.
-2. **Metin Girişi** yanındaki **Düzenle**'ye, sonra **+** düğmesine tıklayın.
-3. **Basitleştirilmiş Çince › Pinyin – Basitleştirilmiş** seçip **Ekle**'ye tıklayın.
-4. `Control` + `Boşluk` ya da 🌐 tuşuyla geçiş yapın.
-
-Bilgisayarda İngilizce, Vietnamca ve Çinceyi karıştırarak yazıyorsanız, dili kelime kelime tanıyan [KeyIn](https://www.getkeyin.app) uygulamasını da biz yapıyoruz.
-
-## Hızlanmak için yedi alışkanlık
-
-1. **Tek karakter değil, kelime yazın.** `pengyou` hemen 朋友 verir, yalnızca `peng` uzun bir liste.
-2. **Bütün cümleyi yazın.** Uzadıkça tahmin iyileşir.
-3. Sık kelimelerde **baş harfleri kullanın:** 你好 için `nh`, 谢谢 için `xx`.
-4. **ü için `v` yazın:** `nv` 女, `lvxing` 旅行.
-5. **Kesme işaretiyle ayırın:** `xi'an` 西安, `nv'er` 女儿.
-6. **Okunuşunu bilmiyor musunuz?** El yazısı klavyesiyle çizin.
-7. Göndermeden önce **anlamı kontrol edin.** Aynı sesli iki kelimeyi karıştırmak en yaygın hatadır, ana dili Çince olanlarda bile.
-
-## Çince mi öğreniyorsunuz? Klavyeniz de öğretsin
-
-Ne seçtiğinizi görürseniz her mesaj bir alıştırmadır. **Zhong**, her uygulamada kelimelerin pinyin'ini ve İngilizce anlamını klavyenin üzerinde gösterir.
+1. Zhong'u kurup açın.
+2. Uygulama sorduğunda klavyeyi etkinleştirin.
+3. Herhangi bir uygulamada Zhong'a geçip yazın.
 
 [[cta:zhong]]
+
+Resimli adımlar: [iPhone ve iPad](key:chinese-keyboard-iphone), [Android](key:chinese-keyboard-android).
+
+## Mac'te: KeyIn
+
+[KeyIn](https://www.getkeyin.app), bilgisayar için ücretsiz klavyemizdir. Çince, İngilizce ve Vietnamca yazar, her kelimenin dilini klavye değiştirmeden tanır. Türkçe yazarken her zamanki klavyenize dönün. Apple çipli bir Mac ve macOS 26 veya üstü gerekir.
+
+1. KeyIn'i indirin, kurulumu çalıştırın, oturumu kapatıp yeniden açın.
+2. **Sistem Ayarları › Klavye › Metin Girişi › Düzenle** yolunu açın ve **+** simgesini tıklayın.
+3. **Vietnamca** altında bulun, **KeyIn**'i ekleyin ve menü çubuğundan seçin.
+
+## Windows'ta: KeyIn
+
+Windows için KeyIn, 64 bit Windows 10 ve 11'de çalışan bir erken sürümdür.
+
+1. KeyIn'i indirip kurulumu çalıştırın.
+2. **Ayarlar › Saat ve dil › Dil ve bölge** yolunu açın. Yoksa **Vietnamca**'yı ekleyin, sonra dil seçeneklerinden **KeyIn** klavyesini ekleyin.
+3. KeyIn'e geçmek için `Win` + `Boşluk` tuşlarına basın.
+
+İkisinde de pinyin yazın, ilk öneri için boşluk tuşuna, diğerleri için `1` ile `9` arasına basın. KeyIn kelimenin dilini yanlış anlarsa `Tab`'a basın. Vietnamca yazmıyorsanız KeyIn ayarlarından kapatın.
+
+## Size ait olmayan bir bilgisayarda
+
+[Online Çince klavyeyi](key:chinese-keyboard) kullanın. Kurulum olmadan tarayıcıda çalışır, geleneksel karakterlerle de yazar.
+
+## Hızlandıran altı alışkanlık
+
+1. **Tek karakter değil, kelime yazın.** `pengyou` hemen 朋友 verir. Yalnızca `peng` uzun bir liste verir.
+2. **Cümlenin tamamını yazın.** Ne kadar çok yazarsanız tahmin o kadar iyi olur.
+3. Sık kelimelerde **ilk harfleri kullanın:** 你好 için `nh`, 谢谢 için `xx`.
+4. **ü için `v` yazın:** `nv` 女, `lvxing` 旅行.
+5. **Okunuşunu bilmiyor musunuz?** Zhong'un el yazısı alanında çizin.
+6. Göndermeden önce **anlama bakın.** Aynı sesli kelimeleri karıştırmak, ana dili Çince olanlarda bile en sık yapılan hatadır.
 
 ## Sık sorulan sorular
 
@@ -59,7 +62,7 @@ Ne seçtiğinizi görürseniz her mesaj bir alıştırmadır. **Zhong**, her uyg
 Hayır. Düz harfleri yazıp karakteri seçersiniz. Tonlar konuşurken önemlidir, yazarken değil.
 
 ### Gerçek bir Çince klavye var mı?
-Çin'de satılan klavyeler İngilizce klavyeye benzer. Tayvan'da bazı tuşlarda zhuyin simgeleri de bulunur. İkisinde de tuşları karaktere çeviren yazılımdır.
+Çin'de satılan klavyeler İngilizce klavyelere benzer. Tayvan'da bazı tuşlarda zhuyin işaretleri de bulunur. İkisinde de tuşları karaktere çeviren bir yazılımdır.
 
-### Pinyin mi, el yazısı mı, vuruş mu?
-Pinyin ile başlayın. En çabuk o öğrenilir ve telaffuzunuzu da geliştirir. El yazısını okuyamadığınız karakterlere saklayın.
+### Pinyin mi, el yazısı mı?
+Pinyin ile başlayın. En hızlı o öğrenilir ve telaffuzunuzu çalıştırır. El yazısını okuyamadığınız karakterler için saklayın.

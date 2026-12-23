@@ -1,58 +1,55 @@
 ---
-title: Çince öğrenenler için en iyi klavye
+title: İş ve ders için en iyi Çince klavye
 seo: En İyi Çince Klavye: iPhone ve Android Karşılaştırması
-desc: Apple, Gboard, Samsung, Sogou mu, Zhong mu? Her Çince klavyenin güçlü ve zayıf yanları ve Çince öğreniyorsanız hangisinin size uyduğu.
-card: Hazır klavyeler, Sogou ve Zhong karşılaştırması.
-lead: En iyi Çince klavye, ne kadar iyi okuduğunuza bağlıdır. İyi okuyan hız ister. Öğrenen ise hangi önerinin doğru olduğunu bilmek ister.
+desc: Bütün gün Çince yazanlar için iyi bir klavyede ne olmalı, öğrenirken ne önemli? Zhong, Apple, Gboard, Samsung ve Sogou'nun dürüst karşılaştırması.
+card: Nelere bakmalı ve Zhong diğerlerinin yanında nerede?
+lead: İyi bir Çince klavye cümleyi ilk seferde doğru yazar, sizi yavaşlatmaz ve mesajlarınızı gizli tutar. Nasıl anlayacağınızı ve bizimkinin nerede durduğunu anlatıyoruz.
 ---
-> **Bu sayfadaki klavyelerden Zhong bizim ürünümüz.** Kendiniz karar verebilin diye yapamadıklarını da yazdık.
+> **Bu sayfadaki klavyelerden Zhong bizim.** Yapamadıklarını da yazdık, kararı siz verin.
 
-## Kısaca
+## Kısa cevap
 
-- **Çinceyi iyi okuyorsanız:** telefonunuzun klavyesinde kalın. Ücretsiz ve iyi.
-- **Öğreniyorsanız:** kelime anlamları, pinyin ve dil bilgisi desteği için Zhong'u ekleyin.
-- **Geleneksel karakter gerekiyorsa:** Apple, Gboard ya da Samsung kullanın. Zhong yalnızca basitleştirilmiş yazar.
-
-## Karşılaştırma
-
-| | Apple | Gboard, Samsung | Zhong |
-|---|---|---|---|
-| Ne için yapıldı | Günlük yazışma | Günlük yazışma | Çince öğrenenler |
-| Pinyin girişi | Var | Var | Var, tam cümle |
-| Her kelimenin anlamı | Yok | Yok | Var |
-| Tonlu pinyin | Yok | Yok | Var |
-| El yazısı | Var | Var | Var |
-| Dil bilgisi denetimi | Yok | Yok | Var, yaygın hatalar |
-| Geleneksel karakter | Var | Var | Yok |
-| Fiyat | Ücretsiz | Ücretsiz | Ücretsiz, isteğe bağlı Pro |
-
-## Apple'ın Çince klavyesi
-
-Her iPhone ve iPad'de var, hızlı ve her yerde çalışıyor. 10 tuştan vuruş girişine kadar pek çok düzeni var. Ama anlam göstermez: `shi` yazınca karşınıza bir karakter duvarı çıkar. [Nasıl açılır](key:chinese-keyboard-iphone).
-
-## Gboard ve Samsung Klavye
-
-Güvenilir, hazır yüklü ve dil değiştirmek kolay. Android'de geleneksel karakter için doğru seçim. Apple'ınki gibi, önerileri okuyabildiğinizi varsayarlar. [Nasıl açılır](key:chinese-keyboard-android).
-
-## Sogou ve diğer Çin uygulamaları
-
-Sogou, argosu, çıkartmaları ve geniş kelime hazinesiyle Çin'de çok sevilir. Uygulama ve ayarları Çincedir, bu yüzden ileri düzeydekilere uygundur. Hangi klavye olursa olsun, tam erişim vermeden önce verilerinizle ne yaptığını okuyun.
-
-## Zhong
-
-Zhong tek bir fikirden doğdu: ne yazdığınızı anlamalısınız.
-
-- Her öneri pinyin'iyle gelir, üstteki satır kelimenin anlamını söyler. Bütün anlamları karşılaştırmak için listeyi açın. iPhone'da İngilizce dâhil 11 dil, Android'de İngilizce ve Vietnamca var. Türkçe henüz yok.
-- Okuyamadığınız karakteri çizin, Zhong bulsun.
-- 一本书 yerine 一个书 gibi yaygın hataları, kuralı ve HSK seviyesiyle birlikte gösterir.
-- Her şey telefonunuzda çalışır. Yazdıklarınız hiçbir yere gönderilmez.
-
-**Eksikleri:** geleneksel karakter, çıkartma ve bulut eşitlemesi yok. Sınırsız cümle çevirisi, yapay zekâ ile dil bilgisi önerileri, her önerinin altında anlam ve temaların çoğu ücretli Zhong Pro'ya dâhildir.
+- **Her gün Çince yazıyorsanız:** Zhong'u kullanın. Bütün cümleler, ilk harfler, sizden öğrenen öneriler, reklam yok ve hiçbir şey dışarı gönderilmiyor.
+- **Öğreniyorsanız:** Zhong'u kullanın. Pinyini ve anlamı da gösterir, dil bilginizi denetler.
+- **Geleneksel karakterle yazıyorsanız:** Zhong henüz size göre değil. Yalnızca basitleştirilmiş karakterlerle yazar.
 
 [[cta:zhong]]
 
-## Bir dakikada karar verin
+## Bütün gün yazıyorsanız ne önemli?
 
-Şimdiki klavyenizde `shijian` yazın. 时间, 事件 ve 实践 arasından hangisini istediğinizi hemen biliyorsanız onda kalın. Sözlüğe bakmanız gerektiyse, öğrenenler için bir klavye sizi her seferinde bu adımdan kurtarır.
+- **Bütün cümle.** Cümlenin tamamını okuyan klavye 时间 mi 事件 mi olduğunu bağlamdan seçer. Kelime kelime yazınca her seferinde siz seçersiniz.
+- **İlk harfler.** iPhone'da Zhong `njtzmy` yazısını 你今天怎么样 yapar.
+- **Hata payı.** iPhone'da yandaki tuşa basarsanız Zhong istediğiniz kelimeyi önerir.
+- **Telefonda öğrenme.** iPhone'da seçtiğiniz ifadeler bir dahaki sefere yukarı çıkar. Bunu kapatabilir ya da silebilirsiniz.
+- **Gizlilik.** İş mesajlarınız klavyeden geçer. Zhong'un sunucusu yoktur, hesap da istemez.
 
-Önce denemek ister misiniz? [Online Çince klavye](key:chinese-keyboard) kelime anlamlarını tarayıcınızda gösterir.
+## Öğreniyorsanız ne önemli?
+
+- **Klavyede anlamlar.** iPhone'da İngilizce ve 10 dilde daha, Android'de İngilizce ve Vietnamca. Türkçe henüz yok.
+- **Tonlu pinyin** her seçenekte görünür, böylece sesi karakterle birlikte öğrenirsiniz.
+- **El yazısı,** okuyamadığınız karakterler için.
+- **Dil bilgisi denetimi:** 一本书 yerine 一个书 gibi tipik hataları HSK düzeyiyle gösterir.
+
+## Yan yana
+
+| | Zhong | Apple | Gboard, Samsung |
+|---|---|---|---|
+| Pinyin ile bütün cümle | Var | Var | Var |
+| Her kelimenin anlamı | Var | Yok | Yok |
+| Tonlu pinyin | Var | Yok | Yok |
+| Çince dil bilgisi denetimi | Var, sık hatalar | Yok | Yok |
+| El yazısı | Var | Var | Var |
+| Geleneksel karakterler | Yok | Var | Var |
+| Fiyat | Ücretsiz, isteğe bağlı Pro | Ücretsiz | Ücretsiz |
+
+**Sogou** argo ve çıkartmaları sayesinde Çin'de çok sevilir. Uygulama ve ayarlar Çincedir, bu yüzden iyi okuyabilenlere uygundur.
+
+## Zhong'da olmayanlar
+
+Geleneksel karakterler, çıkartmalar ve bulut eşitlemesi yok. Cümle çevirisi, yapay zekâlı dil bilgisi önerileri, her önerinin altındaki anlam ve temaların çoğu ücretli Zhong Pro'dadır.
+
+## Bir dakikalık test
+
+Şimdiki klavyenizde `shijian` yazın. 时间, 事件 ve 实践 arasından hangisi gerektiğini hemen anlayabiliyor musunuz? Sonra son sohbetinizden uzun bir cümleyi yeniden yazıp düzeltmeleri sayın. Aynısını Zhong'da yapın ve daha az düzeltme isteyeni kullanın.
+
+Kurulum: [iPhone ve iPad](key:chinese-keyboard-iphone), [Android](key:chinese-keyboard-android). Ya da önce [online klavyeyi](key:chinese-keyboard) deneyin.

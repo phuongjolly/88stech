@@ -1,56 +1,43 @@
 ---
-title: Como digitar pinyin com os acentos dos tons
-seo: Como digitar pinyin com tons no Word, Mac e celular
-desc: Digite ā á ǎ à e ǖ ǘ ǚ ǜ no iPhone, Android, Mac, Windows e Word. Combinações de teclas para cada tom, códigos do Word e uma ferramenta online grátis.
-card: ā á ǎ à e ü em qualquer celular ou computador.
-lead: Para escrever caracteres, você não precisa dos tons. Mas para anotações, trabalhos e cartões, vai querer pinyin de verdade, como nǐ hǎo. Veja como fazer em cada aparelho.
+title: Como digitar pinyin com tons
+seo: Como digitar pinyin com tons (ā á ǎ à) no celular e no PC
+desc: Digite ā á ǎ à e ǖ ǘ ǚ ǜ em qualquer celular ou computador com nossa ferramenta grátis, converta texto chinês em pinyin ou use os códigos do Microsoft Word.
+card: ā á ǎ à e ü em qualquer celular e computador.
+lead: Para digitar caracteres chineses, os tons não são necessários. Mas em anotações, lições e cartões você quer o pinyin completo, como nǐ hǎo. Nossas duas ferramentas grátis escrevem por você em qualquer aparelho.
 ---
-> **O jeito mais rápido:** digite `ni3 hao3` na nossa [ferramenta de acentos](key:pinyin-tone-marks) e copie nǐ hǎo.
+## O jeito mais rápido: digitar o número do tom
 
-## iPhone e iPad
+1. Abra a [ferramenta de tons](key:pinyin-tone-marks) no celular ou no computador.
+2. Digite um número depois de cada sílaba: `ni3 hao3`.
+3. Copie o resultado: nǐ hǎo.
 
-1. Adicione o teclado **Chinês simplificado › Pinyin – QWERTY** ([passos](key:chinese-keyboard-iphone)).
-2. Nesse teclado, segure uma vogal.
-3. Deslize até o tom: ā á ǎ à.
+Para ü, digite `v`: `lv4` vira lǜ. O tom neutro não leva número.
 
-Para ü e seus tons, segure `v` (em algumas versões, `u`).
+[[tool:pinyin-tone-marks]]
 
-## Mac
+## Já tem os caracteres?
 
-1. Abra **Ajustes do Sistema › Teclado › Entrada de Texto › Editar**, clique em **+** e adicione **ABC – Estendido** (em Inglês).
-2. Mude para esse teclado e aperte estas teclas, seguidas da vogal:
+Então não digite o pinyin. Cole o texto no [conversor de chinês para pinyin](key:chinese-to-pinyin) e receba a linha inteira, com tons e com o significado de cada palavra embaixo.
 
-| Tom | Teclas | Exemplo |
-|---|---|---|
-| 1º | `Option` + `A` | `Option` + `A`, depois a → ā |
-| 2º | `Option` + `E` | `Option` + `E`, depois a → á |
-| 3º | `Option` + `V` | `Option` + `V`, depois a → ǎ |
-| 4º | `Option` + `` ` `` | `Option` + `` ` ``, depois a → à |
+[[tool:chinese-to-pinyin]]
 
-Para ǖ ǘ ǚ ǜ, aperte as teclas do tom e depois `V`.
+Ainda não tem o texto? Escreva no celular com o **Zhong** e cole. O teclado mostra o pinyin com tons de cada palavra sugerida, então dá para conferir um tom sem sair da conversa.
 
-## Windows
+[[cta:zhong]]
 
-O Windows não tem um jeito próprio de digitar os quatro tons. O teclado brasileiro faz á e à, mas não ā nem ǎ. Cuidado para não usar ã ou â no lugar deles.
+## No Microsoft Word
 
-- **No Microsoft Word:** digite o código da letra e aperte `Alt` + `X`. Por exemplo, `01CE` vira ǎ.
-- **Em outros programas:** use a [ferramenta de acentos](key:pinyin-tone-marks) e cole.
+O Word para Windows transforma um código em letra: digite o código e aperte `Alt` + `X`. Por exemplo, `01CE` vira ǎ.
 
 [[marks]]
-
-## Android
-
-Segure uma vogal no Gboard para ver os acentos. ā á à costumam aparecer, mas o ǎ do terceiro tom muitas vezes falta. Nesse caso, copie da [ferramenta de acentos](key:pinyin-tone-marks).
 
 ## Onde vai o acento?
 
 - **a** e **e** sempre levam: hǎo, xiè.
-- Em **ou**, fica no o: dōu.
-- Nos outros casos, na última vogal: guì, liú.
+- Em **ou**, vai no o: dōu.
+- Nos outros casos, vai na última vogal: guì, liú.
 - O tom neutro não tem acento: māma.
 
-## Converter um texto inteiro
+## Deixe a ferramenta a um toque
 
-Se você já tem os caracteres, não precisa digitar o pinyin. O [conversor de chinês para pinyin](key:chinese-to-pinyin) faz isso por você, com os tons.
-
-[[cta:zhong]]
+No celular, abra a ferramenta de tons e adicione à tela de início pelo botão de compartilhar ou pelo menu do navegador. Ela passa a abrir como um app.

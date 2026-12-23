@@ -28,9 +28,9 @@ lead: 在每个音节后面输入声调数字，声调符号会自动标好：ni
 
 [[marks]]
 
-## 不用网页也能打声调
+## 已经有汉字了？
 
-手机和 Mac 自带的键盘也可以。[怎么打带声调的拼音](key:how-to-type-pinyin)里有各种设备的步骤。
+那就不用打了，转换工具会帮您写出拼音。更多方法见[怎么打带声调的拼音](key:how-to-type-pinyin)。
 
 [[tool:chinese-to-pinyin]]
 

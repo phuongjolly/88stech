@@ -1,58 +1,55 @@
 ---
-title: Pinakamagandang Chinese keyboard para sa nag-aaral
+title: Pinakamagandang Chinese keyboard para sa trabaho at pag-aaral
 seo: Best Chinese Keyboard App para sa iPhone at Android
-desc: Apple, Gboard, Samsung, Sogou o Zhong? Ang galing at kulang ng bawat Chinese keyboard, at kung alin ang bagay sa iyo kung nag-aaral ka ng Mandarin.
-card: Built-in keyboards, Sogou at Zhong, pinaghambing.
-lead: Depende sa galing mong magbasa ang pinakamagandang Chinese keyboard. Bilis ang gusto ng magaling magbasa. Ang nag-aaral, kailangang malaman kung aling suggestion ang tama.
+desc: Ano ang kailangan sa magandang Chinese keyboard kung buong araw kang nagta-type, at ano ang mahalaga habang nag-aaral. Zhong, Apple, Gboard, Samsung at Sogou.
+card: Ano ang titingnan, at ang Zhong katabi ng iba.
+lead: Tama agad sa unang subok ang magandang Chinese keyboard, hindi ito sagabal, at pribado ang messages mo. Ganito ito husgahan, at ganito ang lagay ng sa amin.
 ---
 > **Sa amin ang Zhong, isa sa mga keyboard sa page na ito.** Isinulat din namin ang hindi nito kaya, para ikaw ang humusga.
 
-## Sa madaling salita
+## Ang maikling sagot
 
-- **Magaling kang magbasa ng Chinese:** manatili sa keyboard ng phone mo. Libre at maganda ito.
-- **Nag-aaral ka pa:** idagdag ang Zhong para sa meaning, Pinyin at tulong sa grammar.
-- **Kailangan mo ng Traditional characters:** gamitin ang Apple, Gboard o Samsung. Simplified lang ang isinusulat ng Zhong.
-
-## Paghahambing
-
-| | Apple | Gboard, Samsung | Zhong |
-|---|---|---|---|
-| Ginawa para sa | Araw-araw na pag-type | Araw-araw na pag-type | Nag-aaral ng Chinese |
-| Pinyin input | Oo | Oo | Oo, buong pangungusap |
-| Meaning ng bawat salita | Wala | Wala | Oo |
-| Pinyin na may tono | Wala | Wala | Oo |
-| Handwriting | Oo | Oo | Oo |
-| Grammar check | Wala | Wala | Oo, karaniwang mali |
-| Traditional characters | Oo | Oo | Wala |
-| Presyo | Libre | Libre | Libre, optional ang Pro |
-
-## Chinese keyboard ng Apple
-
-Nasa bawat iPhone at iPad, mabilis, at gumagana kahit saan. Maraming layout, mula 10 Key hanggang Stroke. Pero walang meaning: sa `shi`, pader ng characters ang makikita mo. [Paano i-on](key:chinese-keyboard-iphone).
-
-## Gboard at Samsung Keyboard
-
-Maaasahan, naka-install na, at madaling magpalit ng wika. Ito ang tamang pili para sa Traditional sa Android. Tulad ng sa Apple, inaasahan nilang mababasa mo ang suggestions. [Paano i-on](key:chinese-keyboard-android).
-
-## Sogou at iba pang Chinese apps
-
-Sikat na sikat ang Sogou sa China dahil sa slang, stickers at laki ng vocabulary. Nasa Chinese ang app at settings, kaya bagay ito sa advanced na. Sa kahit anong keyboard, basahin muna kung ano ang ginagawa nito sa data mo bago magbigay ng full access.
-
-## Zhong
-
-Isang idea ang simula ng Zhong: dapat naiintindihan mo ang tina-type mo.
-
-- May Pinyin ang bawat suggestion, at sinasabi ng linya sa itaas ang meaning ng salita. Buksan ang buong listahan para ihambing ang lahat ng meaning. Sa iPhone, 11 wika kasama ang English; sa Android, English at Vietnamese. Wala pang Filipino.
-- Iguhit ang character na hindi mo mabasa at hahanapin ito ng Zhong.
-- Tinuturo nito ang karaniwang mali, tulad ng 一个书 na dapat ay 一本书, kasama ang rule at HSK level.
-- Sa phone mo tumatakbo ang lahat. Walang ipinapadala sa tina-type mo.
-
-**Ang wala pa:** Traditional characters, stickers at cloud sync. Kasama sa bayad na Zhong Pro ang unlimited na pagsasalin ng pangungusap, AI grammar suggestions, meaning sa ilalim ng bawat suggestion at karamihan ng themes.
+- **Araw-araw kang nagsusulat ng Chinese:** gamitin ang Zhong. Buong pangungusap, unang letra, mga mungkahing natututo sa iyo, walang ads, at walang ipinapadala kahit saan.
+- **Nag-aaral ka:** gamitin ang Zhong. Ipinapakita rin nito ang Pinyin at meaning, at tinitingnan ang grammar mo.
+- **Traditional ang isinusulat mo:** hindi pa para sa iyo ang Zhong. Simplified lang ang isinusulat nito.
 
 [[cta:zhong]]
 
-## Pumili sa loob ng isang minuto
+## Ano ang mahalaga kung buong araw kang nagta-type
 
-I-type ang `shijian` sa keyboard mo ngayon. Kung alam mo agad kung 时间, 事件 o 实践 ang kailangan mo, doon ka na. Kung kinailangan mong tingnan sa dictionary, tatanggalin ng learner keyboard ang step na iyon tuwing nagta-type ka.
+- **Buong pangungusap.** Ang keyboard na nagbabasa ng buong pangungusap ang pumipili ng 时间 o 事件 ayon sa konteksto. Kung isa-isang salita, ikaw ang pipili sa bawat pagkakataon.
+- **Unang letra.** Sa iPhone, ginagawang 你今天怎么样 ng Zhong ang `njtzmy`.
+- **Mapagpatawad sa maling pindot.** Sa iPhone, kung katabing key ang natamaan mo, iaalok ng Zhong ang salitang ibig mong sabihin.
+- **Natututo sa phone mismo.** Sa iPhone, umaakyat sa susunod ang mga phrase na pinipili mo. Puwede itong i-off o burahin.
+- **Privacy.** Dumadaan sa keyboard ang messages mo sa trabaho. Walang server ang Zhong at hindi humihingi ng account.
 
-Gusto mo munang subukan? Ipinapakita ng [Chinese keyboard online](key:chinese-keyboard) ang meaning sa browser.
+## Ano ang mahalaga kung nag-aaral ka
+
+- **Meanings sa keyboard.** Sa iPhone, English at 10 pang wika; sa Android, English at Vietnamese. Wala pa sa Filipino.
+- **Pinyin na may tono** sa bawat pagpipilian, para sabay mong matutunan ang tunog at character.
+- **Handwriting** para sa characters na hindi mo mabasa.
+- **Grammar check** para sa mga karaniwang mali tulad ng 一个书 sa halip na 一本书, na may HSK level.
+
+## Magkakatabi
+
+| | Zhong | Apple | Gboard, Samsung |
+|---|---|---|---|
+| Buong pangungusap sa Pinyin | Oo | Oo | Oo |
+| Meaning ng bawat salita | Oo | Wala | Wala |
+| Pinyin na may tono | Oo | Wala | Wala |
+| Chinese grammar check | Oo, mga karaniwang mali | Wala | Wala |
+| Handwriting | Oo | Oo | Oo |
+| Traditional characters | Wala | Oo | Oo |
+| Presyo | Libre, optional ang Pro | Libre | Libre |
+
+Sikat na sikat ang **Sogou** sa China dahil sa slang at stickers nito. Nasa Chinese ang app at settings, kaya bagay ito sa mga mahusay nang magbasa.
+
+## Ano ang wala sa Zhong
+
+Walang Traditional characters, stickers o cloud sync. Bahagi ng bayad na Zhong Pro ang sentence translation, mga mungkahing grammar ng AI, meaning sa ilalim ng bawat mungkahi, at karamihan ng themes.
+
+## Ang isang minutong test
+
+I-type ang `shijian` sa keyboard mo ngayon. Alam mo ba agad kung 时间, 事件 o 实践 ang kailangan mo? Saka i-type ulit ang isang mahabang pangungusap mula sa huling chat mo at bilangin ang mga itinama mo. Gawin din ito sa Zhong at itago ang may mas kaunti.
+
+Paano i-set up: [iPhone at iPad](key:chinese-keyboard-iphone), [Android](key:chinese-keyboard-android). O subukan muna ang [online keyboard](key:chinese-keyboard).

@@ -1,49 +1,51 @@
 ---
-title: Paano maglagay ng Chinese keyboard sa Android
-seo: Paano Maglagay ng Chinese Keyboard sa Android Phone
-desc: Magdagdag ng Chinese na may Pinyin o handwriting sa Gboard o Samsung Keyboard, step by step. May keyboard din na nagpapakita ng meaning ng bawat salita.
-card: Steps para sa Gboard, Samsung Keyboard at Zhong.
-lead: Kaya ng karamihan ng Android phone na mag-type ng Chinese gamit ang keyboard na nandoon na. Hanapin ang sa iyo: Gboard sa Xiaomi, realme, OPPO, vivo at iba pa, o Samsung Keyboard sa Galaxy.
+title: Paano magdagdag ng Chinese keyboard sa Android
+seo: Paano Magdagdag ng Chinese Keyboard sa Android at Samsung
+desc: I-set up ang Zhong Chinese keyboard sa Android phone mo, saka mag-type ng buong pangungusap sa Pinyin o iguhit ang characters sa kahit anong app. Libre.
+card: I-install ang Zhong, i-on, mag-type sa lahat ng app.
+lead: Ise-set up ng guide na ito ang Zhong, ang Chinese keyboard namin para sa Android. Buong pangungusap sa Pinyin ang tina-type mo, hinuhulaan nito ang susunod na salita, at ipinapakita ang meaning kapag hindi ka sigurado.
 ---
-> **Maikling sagot (Gboard):** i-tap ang text field, i-tap ang **⚙** sa itaas ng keys, saka **Languages › Add keyboard**. Piliin ang **Chinese (Simplified)**, piliin ang **Pinyin**, at i-tap ang **Done**. Pindutin nang matagal ang space bar para magpalit ng wika.
-
-## Gboard (karamihan ng phone)
-
-1. Magbukas ng app na puwedeng mag-type at i-tap ang text field.
-2. I-tap ang **⚙ Settings** icon sa itaas ng keys.
-3. I-tap ang **Languages**, saka **Add keyboard**.
-4. Piliin ang **Chinese (Simplified)** o **Chinese (Traditional)**.
-5. Pumili ng layout tulad ng **Pinyin** o **Handwriting**, saka i-tap ang **Done**.
-
-Puwede ring dumaan sa settings ng phone: **System › Keyboard › On-screen keyboard › Gboard › Languages**. Medyo iba ang pangalan sa bawat brand.
-
-**Para lumipat:** pindutin nang matagal ang space bar at piliin ang wika.
-
-## Samsung Keyboard (Galaxy)
-
-1. Buksan ang **Settings › General management › Samsung Keyboard settings**.
-2. I-tap ang **Languages and types**, saka **Manage input languages**.
-3. Hanapin ang Chinese, i-tap ang download icon, saka i-on ito.
-
-**Para lumipat:** i-tap ang globe key.
-
-## Keyboard para sa nag-aaral: Zhong
-
-Characters lang ang ipinapakita ng Gboard at Samsung Keyboard. Kapag nag-aaral ka pa, madalas hindi mo alam kung alin ang tama. Ipinapakita ng **Zhong** ang Pinyin at English meaning ng bawat salita bago ka pumili. May handwriting at grammar check din.
-
-1. I-install ang Zhong mula sa Google Play at buksan ito.
-2. I-on kapag hiningi ng app, o sa **Settings › System › Keyboard › On-screen keyboard**.
-3. Sa text field, i-tap ang keyboard icon sa ibaba ng screen at piliin ang Zhong.
+> **Maikling sagot:** i-install ang **Zhong** mula sa Google Play, buksan, at i-on kapag hiningi nito. Pagkatapos, mag-tap sa text field, i-tap ang keyboard icon sa ibaba ng screen at piliin ang Zhong.
 
 [[cta:zhong]]
 
-## I-type ang unang salita mo
+## I-on ito, hakbang-hakbang
 
-I-type ang tunog nang walang tono, halimbawa `xiexie`, at i-tap ang 谢谢 sa itaas ng keys. I-type ang `v` para sa ü: ang 绿 ay `lv`. Nasa [paano mag-type ng Chinese](key:how-to-type-chinese) ang iba pa.
+1. I-install ang **Zhong** mula sa Google Play at buksan. Libre ito. Nasa English ang app.
+2. I-on ang **Zhong** kapag hiningi ng app. Puwede rin sa **Settings › System › Keyboard › On-screen keyboard**. Sa Samsung, nasa listahan ito ng keyboards sa **Settings › General management**.
+3. Buksan ang kahit anong app at mag-tap sa text field.
+4. I-tap ang keyboard icon sa ibaba ng screen at piliin ang **Zhong**.
 
-## Kapag may problema
+Nagbababala ang Android na puwedeng kolektahin ng keyboard ang tina-type mo. Lumalabas ito sa bawat keyboard na idinadagdag mo. Sa phone mo tumatakbo ang Zhong at hindi nito ipinapadala kahit saan ang tina-type mo.
 
-- **Wala ang Chinese sa listahan:** i-update ang Gboard sa Google Play at maghanap ulit.
-- **Puro letra ang lumalabas:** nasa English o Filipino ka pa. Pindutin nang matagal ang space bar para lumipat.
-- **May lumang tip na "Google Pinyin":** wala na ang app na iyon. Gboard na ang gamitin.
-- **Hindi ka makapag-install?** Gamitin ang [Chinese keyboard online](key:chinese-keyboard) sa browser.
+## I-type ang unang pangungusap mo
+
+1. I-type nang tuloy-tuloy ang mga tunog, walang tono at walang space: `wojintianhenmang`.
+2. Lalabas sa itaas ng keys ang 我今天很忙 ("Busy ako ngayong araw"). I-tap ito.
+3. Iaalok agad ng Zhong ang mga salitang karaniwang sumusunod.
+
+[[shot:3|Pagkatapos ng 和朋友一起 ("kasama ang mga kaibigan"), iminumungkahi ng Zhong ang 去, 玩, 分享, 吃…]]
+
+Para sa tunog na ü, i-type ang `v`: `lv` ang 绿. Ang **中** key ay lumilipat sa Latin letters at pabalik.
+
+## Maging sigurado sa bawat salita
+
+Maraming salitang Chinese ang magkakatunog. I-tap ang **⌄** para makita ang lahat ng pagpipilian na may Pinyin at meaning sa English o Vietnamese, at piliin ang tama sa unang subok.
+
+[[shot:2|Ang buong listahan para sa shijian.]]
+
+- **Sulat (Write):** iguhit ang character na hindi mo alam bigkasin.
+- **Hanapin (Lookup):** Pinyin at meaning ng bawat salita sa pangungusap mo.
+- **Grammar:** minamarkahan ang mga karaniwang mali bago mo i-send.
+
+[[shot:4|Iguhit ang 学 at hahanapin ito ng Zhong.]]
+
+May dagdag na sentence translation at AI grammar check na tumatakbo sa phone ang bayad na Zhong Pro.
+
+## Kung may hindi gumana
+
+- **Wala sa listahan ang Zhong:** buksan ang app nang isang beses at i-on ito mula roon.
+- **Bumabalik ang dating keyboard:** piliin ang Zhong bilang default keyboard sa parehong settings.
+- **Letra lang ang lumalabas:** i-tap ang key sa tabi ng space bar hanggang lumabas ang 中.
+- **Kailangan mo ng Traditional characters:** Simplified ang isinusulat ng Zhong. Kaya ng aming [online keyboard](key:chinese-keyboard) na i-convert ang text.
+- **Hindi ka makapag-install:** gamitin ang [online keyboard](key:chinese-keyboard) sa browser.

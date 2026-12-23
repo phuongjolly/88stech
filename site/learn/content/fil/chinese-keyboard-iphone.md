@@ -1,57 +1,68 @@
 ---
-title: Paano maglagay ng Chinese keyboard sa iPhone at iPad
-seo: Paano Maglagay ng Chinese Keyboard sa iPhone (Pinyin)
-desc: Maglagay ng Pinyin o handwriting Chinese keyboard sa iPhone o iPad nang wala pang isang minuto. May larawan ang steps para sa iOS 27 at mas lumang version.
-card: Pinyin o handwriting sa loob ng isang minuto.
-lead: May Chinese keyboard na ang iPhone mo, kailangan mo lang itong i-on. Wala pang isang minuto, at gumagana ito sa lahat ng app.
+title: Paano magdagdag ng Chinese keyboard sa iPhone at iPad
+seo: Paano Magdagdag ng Chinese Keyboard sa iPhone at iPad
+desc: I-set up ang Zhong Chinese keyboard sa iPhone o iPad sa loob ng isang minuto. Mag-type ng buong pangungusap sa Pinyin, unang letra lang, o isulat sa kamay.
+card: I-install ang Zhong, i-on, i-type ang unang pangungusap.
+lead: Ise-set up ng guide na ito ang Zhong, ang Chinese keyboard namin para sa iPhone at iPad. Sapat ang bilis nito para sa buong araw ng messages sa trabaho, at ipinapakita nito ang meaning kapag hindi ka sigurado. Mga isang minuto lang.
 ---
-> **Maikling sagot:** buksan ang **Settings › General › Keyboard › Keyboards › Add New Keyboard**, piliin ang **Chinese, Simplified**, i-check ang **Pinyin – QWERTY** at i-tap ang **Done**. Habang nagta-type, pindutin nang matagal ang 🌐 o emoji key at piliin ang Chinese keyboard.
-
-## Step by step na paglalagay ng Chinese keyboard
-
-1. Buksan ang **Settings**, i-tap ang **General**, saka **Keyboard**.
-2. I-tap ang **Keyboards** sa itaas, saka **Add New Keyboard…**
-3. Piliin ang **Chinese, Simplified** (mainland China, Singapore) o **Chinese, Traditional** (Taiwan, Hong Kong).
-4. I-check ang **Pinyin – QWERTY**. I-check din ang **Handwriting** kung gusto mong iguhit ang characters. I-tap ang **Done**.
-
-[[screens]]
-
-Pareho ang steps sa iPad. Ilang taon na itong hindi nagbabago, kaya puwede rin sa mas lumang iOS.
-
-## Aling layout ang pipiliin?
-
-| Layout | Para kanino |
-|---|---|
-| Pinyin – QWERTY | Halos lahat. Itina-type mo ang tunog sa keyboard na alam mo na. |
-| Pinyin – 10 Key | Isang kamay na pag-type. Sikat sa China, kailangan ng praktis. |
-| Handwriting | Character na nakikita mo pero hindi mo mabasa. |
-| Stroke | Marunong sa stroke order pero hindi sa Pinyin. |
-| Zhuyin (Traditional) | Natutong bumasa sa Taiwan. |
-
-## Lumipat ng keyboard at mag-type
-
-1. I-tap ang text field, saka pindutin nang matagal ang 🌐 o emoji key. Piliin ang Chinese keyboard, na 简体拼音 ang pangalan.
-2. I-type ang tunog nang walang tono: `nihao`.
-3. I-tap ang 你好 sa itaas ng keys. Kinukuha ng space ang unang suggestion.
-
-I-type ang `v` para sa ü: ang 女 ay `nv`. May iba pang tips sa [paano mag-type ng Chinese](key:how-to-type-chinese).
-
-## Makita ang meaning habang nagta-type
-
-Ginawa ang keyboard ng Apple para sa marunong nang magbasa ng Chinese. Sa `shijian`, lalabas ang 时间, 事件 at 实践, at ikaw ang dapat makaalam kung alin ang tama. Kung nag-aaral ka pa, idagdag ang **Zhong**. Ipinapakita nito ang Pinyin ng bawat suggestion at ang meaning ng salita sa English, may handwriting, at tsine-check ang grammar.
-
-1. I-install ang Zhong at buksan ito.
-2. I-tap ang **Open Settings**, saka **Keyboards**, at i-on ang **Zhong**.
-3. Sa kahit anong app, pindutin nang matagal ang 🌐 at piliin ang Zhong.
-
-Optional ang Full Access: gumagana ang pag-type, word meanings at handwriting kahit wala ito.
+> **Maikling sagot:** i-install ang **Zhong** mula sa App Store, buksan ito, i-tap ang **Open Settings › Keyboards** at i-on ang **Zhong**. Pagkatapos, sa kahit anong app, pindutin nang matagal ang 🌐 at piliin ang Zhong.
 
 [[cta:zhong]]
 
-## Kapag may problema
+## I-on ito, hakbang-hakbang
 
-- **Walang 🌐 key:** lumalabas ito kapag may dalawa o higit pang keyboard. Kung naka-on ang emoji, pindutin nang matagal ang emoji key.
-- **Puro letra ang lumalabas:** nasa English o Filipino keyboard ka pa. Pindutin nang matagal ang 🌐 at piliin ang 简体拼音.
-- **Masyadong komplikado ang characters:** Traditional ang nailagay mo. Idagdag ang Simplified at tanggalin ang isa.
-- **Wala ang idinagdag na keyboard sa password field:** sariling keyboard ng iPhone ang laging gamit doon.
-- **Para magtanggal ng keyboard:** bumalik sa **Keyboards**, i-swipe pakaliwa at i-tap ang **Delete**.
+1. I-install ang **Zhong** at buksan. Libre ito at kailangan ng iOS 16 o mas bago. Nasa English ang app.
+2. Subukan muna sa loob ng app: i-type ang `nihao` at i-tap ang 你好.
+3. I-tap ang **Open Settings**, saka ang **Keyboards**, at i-on ang **Zhong**.
+4. Sa kahit anong app, mag-tap sa text field, pindutin nang matagal ang 🌐 key at piliin ang **Zhong**.
+
+[[screens]]
+
+**Walang nakikitang Keyboards?** Pumunta sa **Settings › General › Keyboard › Keyboards › Add New Keyboard…** at piliin ang **Zhong**.
+
+## I-type ang unang pangungusap mo
+
+1. I-type nang tuloy-tuloy ang mga tunog, walang tono at walang space: `wojintianhenmang`.
+2. Lalabas sa itaas ng keys ang 我今天很忙 ("Busy ako ngayong araw"). Pindutin ang space para tanggapin.
+3. Iaalok agad ng Zhong ang mga salitang karaniwang sumusunod. Madalas, tap na lang ang kailangan.
+
+[[shot:3|Pagkatapos ng 和朋友一起 ("kasama ang mga kaibigan"), iminumungkahi ng Zhong ang 去, 玩, 分享, 吃…]]
+
+Ang **中** key ay lumilipat sa Latin letters at pabalik.
+
+## Mag-type nang mas mabilis
+
+| Gusto mo | Gawin ito |
+|---|---|
+| Karaniwang phrase | I-type ang unang letra: `nh` 你好, `dbq` 对不起 |
+| Buong pangungusap sa ilang tap | Unang letra rin: `njtzmy` 你今天怎么样 |
+| Ang tunog na ü | I-type ang `v`: `nv` 女, `lv` 绿 |
+| Maling pindot | Magpatuloy lang. Kung katabing key ang natamaan mo, iaalok ng Zhong ang salitang ibig mong sabihin |
+| Mga phrase mo sa unahan | Gamitin mo lang. Umaakyat sa susunod ang mga pinipili mo |
+| Ilipat ang cursor | Pindutin nang matagal ang space bar at i-swipe |
+| Western punctuation, ibang theme | Sa Zhong app, buksan ang **Customize your keyboard** |
+
+## Maging sigurado sa bawat salita
+
+Ang `shijian` ay puwedeng 时间 (oras), 事件 (pangyayari) o 实践 (pagsasagawa). I-tap ang **⌄** para makita ang lahat ng pagpipilian na may Pinyin at meaning, o pindutin nang matagal ang isang salita para hanapin ito. May meanings sa English at 10 pang wika, wala pa sa Filipino.
+
+[[shot:2|Ang buong listahan para sa shijian.]]
+
+- **Sulat (Write):** iguhit ang character na hindi mo alam bigkasin.
+- **Hanapin (Lookup):** Pinyin at meaning ng bawat salita sa pangungusap mo.
+- **Grammar:** nahahanap ang mga karaniwang mali, tulad ng 一个书 sa halip na 一本书, at naaayos ang marami sa isang tap.
+
+[[shot:4|Iguhit ang 学 at hahanapin ito ng Zhong.]]
+
+## Kailangan ba ang Full Access?
+
+Hindi. Gumagana nang wala nito ang pag-type, meanings, lookup, handwriting at grammar check. Kailangan lang ito para sa sentence translation, na bahagi ng bayad na Zhong Pro sa iOS 26, at sa pag-vibrate ng keys.
+
+Ipinapakita ng iOS ang parehong babala sa bawat keyboard na idinadagdag mo. Walang server ang Zhong: nananatili sa iPhone mo ang tina-type mo. Wala rin itong natututunan sa mga field ng email, phone, code o password.
+
+## Kung may hindi gumana
+
+- **Walang 🌐 key:** kung naka-on ang emoji, pindutin nang matagal ang emoji key.
+- **Letra lang ang lumalabas:** i-tap ang **EN** sa tabi ng space bar hanggang lumabas ang 中.
+- **Nawawala ang Zhong sa password field:** doon, sariling keyboard ng iPhone ang laging ginagamit.
+- **Kailangan mo ng Traditional characters:** Simplified ang isinusulat ng Zhong. Kaya ng aming [online keyboard](key:chinese-keyboard) na i-convert ang text.

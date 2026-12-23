@@ -1,15 +1,19 @@
 ---
-title: Sesli pinyin tablosu
-seo: Sesli Pinyin Tablosu: Tüm Heceler ve 4 Ton
-desc: Etkileşimli pinyin tablosu. Bir Çince heceye dokunup dört tonunu dinleyin, örnek karakteri görün ve ton testiyle kulağınızı eğitin. Ücretsiz.
-card: Heceye dokunun, dört tonu dinleyin, testi çözün.
-lead: Mandarin Çincesinin bütün heceleri tek tabloda. Dinlemek için birine dokunun ve dört tonunu karşılaştırın. Alttaki test kulağınızı eğitir.
+title: Sesli pinyin tablosu: bo po mo fo
+seo: Sesli Pinyin Tablosu: bo po mo fo ve 4 Ton
+desc: Sesli bo po mo fo pinyin tablosu. Bir baş sese ya da son sese dokunun, her heceyi dört tonda dinleyin ve testle kulağınızı eğitin. Telefonda rahat kullanılır.
+card: Sesli bo po mo fo, dört ton ve bir test.
+lead: Mandarin Çincesinin seslerini Çinli çocuklar gibi öğrenin: bo, po, mo, fo. Dinlemek için bir harfe dokunun, sonra her hecenin dört tonunu karşılaştırın.
 ---
-## Pinyin tablosu nasıl okunur?
+## Tablo nasıl kullanılır?
 
-Bir hece en fazla iki parçadan oluşur. **Baş ses** baştaki ünsüzdür (üstte). **Son ses** gerisidir (solda). m + a = ma. Bazı hecelerin baş sesi yoktur: ilk sütunda dururlar ve y ya da w ile yazılırlar.
+Bir hecede en çok iki parça vardır. **Baş ses** baştaki ünsüzdür: b, p, m, f. **Son ses** geri kalanıdır: a, ai, ang. m + a = ma.
 
-Boş kutular Mandarin'de olmayan birleşimlerdir. Öğrenilecek yaklaşık 400 hece kalır. Tonlar da bu yüzden önemlidir: kelimeleri birbirinden ayırır.
+Ünsüz tek başına zor duyulur, bu yüzden bir ünlüyle okunur: bo, po, mo, fo, de, te, ne, le. Her düğmedeki küçük satır ne duyacağınızı gösterir. Gerçek kelimelerde yalnızca ünsüzü alın: b + a, "bo-a" değil ba'dır.
+
+**y** ve **w**, baş sesi olmayan heceleri yazmak içindir: i yi olur, u wu olur.
+
+Yalnızca 400 kadar hece vardır, tonlar bu yüzden bu kadar önemlidir: kelimeleri birbirinden ayırır. Hepsi tam tablodadır. Tayvan'da kullanılan zhuyin işaretlerini görmek için **ㄅㄆㄇㄈ** kutusunu işaretleyin.
 
 ## Dört ton
 
@@ -30,7 +34,7 @@ Bir de hafif ve işaretsiz **nötr ton** vardır: 谢谢, xièxie kelimesinin ik
 
 ## Nasıl çalışılır?
 
-1. Günde bir sütun öğrenin ve kaydı tekrar edin.
+1. **Hepsini dinle** düğmesine dokunun ve kaydın ardından tekrarlayın. Günde bir satır yeter.
 2. On tur test çözün. Hedef dokuz doğru.
 3. Sonra gerçek kelimelere geçin. Anlamı olan ses akılda daha iyi kalır.
 

@@ -34,8 +34,8 @@ Oo. Isang beses lang dina-download ang dictionary, at sa browser mo tumatakbo an
 
 ## Gusto mo ba ito sa phone?
 
-Magandang gamitin ang page na ito sa computer na bawal mag-install. Sa phone, mas mabilis ang totoong keyboard dahil gumagana ito sa lahat ng app. Ganito rin ang ginagawa ng **Zhong**: ipinapakita ang English meaning habang nagta-type, may handwriting at grammar check.
+Magagamit ang page na ito sa computer na hindi ka makapag-install. Sa phone, mas mabilis ang totoong keyboard dahil gumagana ito sa lahat ng app. Nagta-type ang **Zhong** ng buong pangungusap, hinuhulaan ang susunod na salita, at may handwriting at grammar check.
 
 [[cta:zhong]]
 
-Para sa keyboard na nasa phone mo na, sundan ang steps para sa [iPhone](key:chinese-keyboard-iphone) o [Android](key:chinese-keyboard-android).
+Mga isang minuto lang ang setup: tingnan ang mga hakbang para sa [iPhone](key:chinese-keyboard-iphone) o [Android](key:chinese-keyboard-android). Sa Mac o Windows, gamitin ang libreng keyboard namin na [KeyIn](https://www.getkeyin.app).

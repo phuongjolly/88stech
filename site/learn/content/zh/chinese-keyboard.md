@@ -34,8 +34,8 @@ lead: 电脑上没有中文输入法？在这里输入拼音，选出汉字，�
 
 ## 想在手机上用？
 
-这个网页适合临时用一台不能装软件的电脑。手机上还是装一个真正的输入法更快，因为它在每个应用里都能用。如果您或身边的朋友正在学中文，可以试试 **Zhong**：边打字边看词义，还有手写和语法检查。
+在不能安装软件的电脑上，这个页面很方便。在手机上，真正的键盘更快，因为任何应用里都能用。**Zhong** 支持整句输入、下一词预测、手写和语法检查。
 
 [[cta:zhong]]
 
-想用手机自带的输入法，请看 [iPhone 设置步骤](key:chinese-keyboard-iphone)或[安卓设置步骤](key:chinese-keyboard-android)。
+设置大约一分钟，看 [iPhone](key:chinese-keyboard-iphone) 或[安卓](key:chinese-keyboard-android)的步骤。Mac 或 Windows 电脑可以用我们的免费输入法 [KeyIn](https://www.getkeyin.app)。

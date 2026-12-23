@@ -1,56 +1,43 @@
 ---
 title: Cara mengetik Pinyin dengan tanda nada
-seo: Cara Mengetik Pinyin dengan Nada di HP, Word, dan Mac
-desc: Ketik ā á ǎ à dan ǖ ǘ ǚ ǜ di iPhone, Android, Mac, Windows, dan Word. Kombinasi tombol untuk setiap nada, tabel kode Word, dan alat online gratis.
+seo: Cara Mengetik Pinyin dengan Nada (ā á ǎ à) di HP & PC
+desc: Ketik ā á ǎ à dan ǖ ǘ ǚ ǜ di HP atau komputer mana pun dengan alat online gratis, ubah teks Mandarin ke Pinyin, atau pakai kode di Microsoft Word.
 card: ā á ǎ à dan ü di semua HP dan komputer.
-lead: Untuk mengetik Hanzi, nada tidak diperlukan. Tetapi untuk catatan, tugas, dan kartu hafalan, kamu ingin Pinyin yang benar seperti nǐ hǎo. Begini caranya di setiap perangkat.
+lead: Untuk mengetik huruf Mandarin, nada tidak diperlukan. Tapi untuk catatan, PR, dan kartu kosakata kamu butuh Pinyin lengkap seperti nǐ hǎo. Dua alat gratis kami menuliskannya untukmu di perangkat apa pun.
 ---
-> **Cara tercepat:** ketik `ni3 hao3` di [alat tanda nada](key:pinyin-tone-marks) lalu salin nǐ hǎo.
+## Cara tercepat: ketik angka nadanya
 
-## iPhone dan iPad
+1. Buka [alat tanda nada](key:pinyin-tone-marks) di HP atau komputer.
+2. Ketik angka setelah setiap suku kata: `ni3 hao3`.
+3. Salin hasilnya: nǐ hǎo.
 
-1. Tambahkan keyboard **Tionghoa Sederhana › Pinyin – QWERTY** ([langkahnya](key:chinese-keyboard-iphone)).
-2. Di keyboard itu, tahan sebuah vokal.
-3. Geser ke nada yang kamu mau: ā á ǎ à.
+Ketik `v` untuk ü: `lv4` menjadi lǜ. Nada netral tidak perlu angka.
 
-Untuk ü dan nadanya, tahan `v` (di beberapa versi, `u`).
+[[tool:pinyin-tone-marks]]
 
-## Mac
+## Sudah punya teks Mandarinnya?
 
-1. Buka **Pengaturan Sistem › Papan Ketik › Input Teks › Edit**, klik **+**, lalu tambahkan **ABC – Diperluas** (di bagian Inggris).
-2. Beralih ke keyboard itu, lalu tekan tombol berikut diikuti vokalnya:
+Kalau begitu, tidak perlu mengetik Pinyin. Tempelkan teksnya di [konverter Mandarin ke Pinyin](key:chinese-to-pinyin) dan seluruh baris langsung jadi, lengkap dengan nada dan arti setiap kata di bawahnya.
 
-| Nada | Tombol | Contoh |
-|---|---|---|
-| Nada 1 | `Option` + `A` | `Option` + `A`, lalu a → ā |
-| Nada 2 | `Option` + `E` | `Option` + `E`, lalu a → á |
-| Nada 3 | `Option` + `V` | `Option` + `V`, lalu a → ǎ |
-| Nada 4 | `Option` + `` ` `` | `Option` + `` ` ``, lalu a → à |
+[[tool:chinese-to-pinyin]]
 
-Untuk ǖ ǘ ǚ ǜ, tekan tombol nadanya lalu `V`.
+Belum punya teks? Ketik di HP dengan **Zhong**, lalu tempelkan. Keyboard ini menampilkan Pinyin bernada untuk setiap kata yang disarankan, jadi kamu bisa memeriksa nada tanpa keluar dari chat.
 
-## Windows
+[[cta:zhong]]
 
-Windows tidak punya cara bawaan untuk mengetik keempat nada.
+## Di Microsoft Word
 
-- **Di Microsoft Word:** ketik kode hurufnya lalu tekan `Alt` + `X`. Misalnya, `01CE` menjadi ǎ.
-- **Di tempat lain:** pakai [alat tanda nada](key:pinyin-tone-marks) lalu tempel.
+Word untuk Windows bisa mengubah kode menjadi huruf: ketik kodenya lalu tekan `Alt` + `X`. Misalnya, `01CE` menjadi ǎ.
 
 [[marks]]
 
-## Android
+## Di mana tandanya ditaruh?
 
-Tahan sebuah vokal di Gboard untuk melihat huruf bertandanya. ā á à biasanya ada, tetapi nada 3 ǎ sering tidak ada. Kalau begitu, salin dari [alat tanda nada](key:pinyin-tone-marks).
-
-## Di mana tandanya?
-
-- **a** dan **e** selalu diberi tanda: hǎo, xiè.
-- Pada **ou**, di o: dōu.
+- **a** dan **e** selalu mendapat tanda: hǎo, xiè.
+- Pada **ou**, tandanya di o: dōu.
 - Selain itu, di vokal terakhir: guì, liú.
-- Nada netral tidak diberi tanda: māma.
+- Nada netral tidak bertanda: māma.
 
-## Mengubah seluruh teks menjadi Pinyin
+## Simpan alatnya di layar utama
 
-Kalau sudah punya Hanzi-nya, tidak perlu mengetik Pinyin satu per satu. [Pengubah Hanzi ke Pinyin](key:chinese-to-pinyin) mengerjakannya, lengkap dengan nada.
-
-[[cta:zhong]]
+Di HP, buka alat tanda nada lalu tambahkan ke layar utama lewat tombol bagikan atau menu browser. Selanjutnya alat itu terbuka seperti aplikasi.

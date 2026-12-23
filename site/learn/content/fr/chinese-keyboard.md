@@ -34,8 +34,8 @@ Oui. Le dictionnaire est téléchargé une fois et tout fonctionne dans votre na
 
 ## Vous le voulez sur votre téléphone ?
 
-Cette page dépanne sur un ordinateur où l'on ne peut rien installer. Sur un téléphone, un vrai clavier va plus vite, car il marche dans toutes les apps. **Zhong** fait la même chose que cette page : le sens des mots pendant la frappe (en français sur iPhone), l'écriture manuscrite et la vérification de la grammaire.
+Cette page est pratique sur un ordinateur où vous ne pouvez rien installer. Sur téléphone, un vrai clavier est plus rapide, car il marche dans toutes les apps. **Zhong** écrit des phrases entières, prédit le mot suivant et ajoute l'écriture manuscrite et la grammaire.
 
 [[cta:zhong]]
 
-Pour utiliser le clavier déjà présent sur votre téléphone, suivez les étapes pour [iPhone](key:chinese-keyboard-iphone) ou [Android](key:chinese-keyboard-android).
+L'installation prend une minute : voyez les étapes pour [iPhone](key:chinese-keyboard-iphone) ou [Android](key:chinese-keyboard-android). Sur Mac ou Windows, utilisez notre clavier gratuit [KeyIn](https://www.getkeyin.app).

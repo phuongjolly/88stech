@@ -28,9 +28,9 @@ Salin huruf daripada jadual, atau guna kodnya. Dalam Microsoft Word untuk Window
 
 [[marks]]
 
-## Menaip nada tanpa halaman ini
+## Sudah ada teks Cina?
 
-Telefon dan Mac juga boleh. Langkah untuk setiap peranti ada di [cara menaip Pinyin dengan nada](key:how-to-type-pinyin).
+Kalau begitu, tidak perlu menaip: penukar kami menulis Pinyin untuk anda. Cara lain ada dalam [Cara menaip Pinyin dengan tanda nada](key:how-to-type-pinyin).
 
 [[tool:chinese-to-pinyin]]
 
