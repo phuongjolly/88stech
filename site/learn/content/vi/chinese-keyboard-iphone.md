@@ -1,15 +1,16 @@
 ---
 title: Cách cài bàn phím tiếng Trung trên iPhone và iPad
 seo: Cách cài bàn phím tiếng Trung trên iPhone, iPad (gõ Pinyin)
-desc: Cài bàn phím tiếng Trung Zhong trên iPhone, iPad trong một phút, rồi gõ cả câu bằng Pinyin, gõ tắt chữ đầu hoặc viết tay trong mọi ứng dụng. Có hình.
+desc: Hai cách cài bàn phím tiếng Trung trên iPhone, iPad: dùng Zhong gõ cả câu Pinyin có nghĩa tiếng Việt, hoặc bàn phím có sẵn của Apple. Có hình và cách sửa lỗi.
 card: Cài Zhong, bật lên và gõ câu tiếng Trung đầu tiên.
 lead: Bài này hướng dẫn cài Zhong, bàn phím tiếng Trung của chúng tôi cho iPhone và iPad. Zhong đủ nhanh để nhắn tin công việc cả ngày, và cho bạn xem nghĩa khi chưa chắc. Cài xong trong khoảng một phút.
 ---
 > **Tóm tắt:** cài **Zhong** từ App Store, mở ứng dụng, bấm **Mở Cài đặt › Bàn phím** rồi bật **Zhong**. Sau đó giữ phím 🌐 trong ứng dụng bất kỳ và chọn Zhong.
+> Muốn dùng bàn phím có sẵn của Apple? [Xem lựa chọn 2 bên dưới](#lua-chon-2-ban-phim-co-san-tren-iphone).
 
 [[cta:zhong]]
 
-## Các bước bật bàn phím
+## Lựa chọn 1: Zhong, từng bước
 
 1. Cài **Zhong** và mở ứng dụng. Ứng dụng miễn phí, cần iOS 16 trở lên.
 2. Gõ thử ngay trong ứng dụng: gõ `nihao` rồi chọn 你好.
@@ -59,6 +60,18 @@ Phím **中** chuyển sang gõ chữ tiếng Anh và ngược lại.
 Không. Gõ chữ, xem nghĩa, tra từ, viết tay và kiểm tra ngữ pháp đều chạy khi không bật. Bạn chỉ cần quyền này để dịch cả câu, một tính năng của bản trả phí Zhong Pro trên iOS 26, và để phím rung khi gõ.
 
 iOS hiện cùng một cảnh báo cho mọi bàn phím được thêm vào. Zhong không có máy chủ: những gì bạn gõ ở lại trên iPhone. Zhong cũng không học trong ô email, số điện thoại, mã xác nhận hay mật khẩu.
+
+## Lựa chọn 2: bàn phím có sẵn trên iPhone
+
+iPhone và iPad có sẵn một bàn phím tiếng Trung của Apple. Bàn phím này chỉ hiện chữ Hán, không có Pinyin hay nghĩa, nên hợp với người đã đọc tốt tiếng Trung. Nó gõ được cả chữ phồn thể, điều Zhong chưa làm được.
+
+1. Mở **Cài đặt**, chọn **Cài đặt chung**, rồi **Bàn phím**.
+2. Bấm **Bàn phím** ở trên cùng, rồi **Thêm bàn phím mới…**
+3. Chọn **Tiếng Trung giản thể** (Trung Quốc đại lục, Singapore) hoặc **Tiếng Trung phồn thể** (Đài Loan, Hồng Kông).
+4. Chọn **Pinyin – QWERTY**. Muốn vẽ chữ bằng ngón tay thì chọn thêm **Viết tay**. Bấm **Xong**.
+5. Bấm vào ô nhập chữ, giữ phím 🌐 hoặc phím biểu tượng cảm xúc. Chọn bàn phím tiếng Trung, tên hiện là 简体拼音.
+
+Bạn có thể bật cả hai. Giữ 🌐 để đổi qua lại.
 
 ## Khi gặp trục trặc
 

@@ -43,6 +43,26 @@ Windows için KeyIn, 64 bit Windows 10 ve 11'de çalışan bir erken sürümdür
 
 İkisinde de pinyin yazın, ilk öneri için boşluk tuşuna, diğerleri için `1` ile `9` arasına basın. KeyIn kelimenin dilini yanlış anlarsa `Tab`'a basın. Vietnamca yazmıyorsanız KeyIn ayarlarından kapatın.
 
+## Windows ve Mac'te hazır gelen klavyeler
+
+Windows ve macOS'in kendi Çince klavyesi vardır. KeyIn bilgisayarınızda henüz çalışmıyorsa bunu kullanın.
+
+### Windows 11 ve 10
+
+1. **Ayarlar › Saat ve dil › Dil ve bölge** yolunu açın (Windows 10'da **Dil**).
+2. **Dil ekle**'ye tıklayın ve **Çince (Basitleştirilmiş, Çin)** seçin. Görüntü dili kutusunu boş bırakabilirsiniz.
+3. Microsoft Pinyin'e geçmek için `Win` + `Boşluk` tuşlarına basın.
+4. Yazarken Çince ile harfler arasında `Shift` ile geçiş yapın.
+
+### Mac
+
+1. **Sistem Ayarları › Klavye** yolunu açın.
+2. **Metin Girişi** yanındaki **Düzenle**'ye, sonra **+** düğmesine tıklayın.
+3. **Basitleştirilmiş Çince › Pinyin – Basitleştirilmiş** seçip **Ekle**'ye tıklayın.
+4. `Control` + `Boşluk` ya da 🌐 tuşuyla geçiş yapın.
+
+Telefonda hazır gelen klavye, [iPhone](key:chinese-keyboard-iphone) ve [Android](key:chinese-keyboard-android) rehberlerinde 2. seçenektir.
+
 ## Size ait olmayan bir bilgisayarda
 
 [Online Çince klavyeyi](key:chinese-keyboard) kullanın. Kurulum olmadan tarayıcıda çalışır, geleneksel karakterlerle de yazar.

@@ -1,15 +1,16 @@
 ---
 title: Cara memasang keyboard Mandarin di iPhone dan iPad
 seo: Cara Memasang Keyboard Mandarin di iPhone & iPad (Pinyin)
-desc: Pasang keyboard Mandarin Zhong di iPhone atau iPad dalam satu menit, lalu ketik kalimat utuh dengan Pinyin, huruf awal, atau tulisan tangan. Dengan gambar.
+desc: Dua cara memasang keyboard Mandarin di iPhone atau iPad: Zhong, untuk kalimat Pinyin utuh dengan arti, atau keyboard bawaan Apple. Dengan gambar dan solusi.
 card: Pasang Zhong, aktifkan, lalu ketik kalimat pertamamu.
 lead: Panduan ini memasang Zhong, keyboard Mandarin buatan kami untuk iPhone dan iPad. Cukup cepat untuk pesan kerja seharian, dan menampilkan arti kata saat kamu ragu. Selesai dalam sekitar satu menit.
 ---
 > **Jawaban singkat:** pasang **Zhong** dari App Store, buka, ketuk **Buka Pengaturan › Papan Ketik**, lalu aktifkan **Zhong**. Setelah itu, di aplikasi mana pun, tahan 🌐 dan pilih Zhong.
+> Lebih suka keyboard bawaan Apple? [Lihat pilihan 2 di bawah](#pilihan-2-keyboard-bawaan-iphone).
 
 [[cta:zhong]]
 
-## Aktifkan langkah demi langkah
+## Pilihan 1: Zhong, langkah demi langkah
 
 1. Pasang **Zhong** lalu buka. Gratis, perlu iOS 16 atau lebih baru.
 2. Coba dulu di dalam aplikasinya: ketik `nihao` lalu ketuk 你好.
@@ -59,6 +60,18 @@ Tombol **中** berganti ke huruf Latin dan kembali lagi.
 Tidak. Mengetik, melihat arti, mencari kata, tulisan tangan, dan cek tata bahasa semuanya jalan tanpa itu. Akses Penuh hanya perlu untuk terjemahan kalimat, fitur Zhong Pro berbayar di iOS 26, dan untuk getaran tombol.
 
 iOS menampilkan peringatan yang sama untuk setiap keyboard tambahan. Zhong tidak punya server: yang kamu ketik tetap di iPhone. Zhong juga tidak belajar dari kolom email, nomor telepon, kode, atau kata sandi.
+
+## Pilihan 2: keyboard bawaan iPhone
+
+iPhone dan iPad sudah punya keyboard Mandarin dari Apple. Keyboard ini hanya menampilkan aksara, tanpa Pinyin atau arti, jadi cocok untuk yang sudah lancar membaca Mandarin. Keyboard ini juga bisa menulis aksara tradisional, yang belum bisa di Zhong.
+
+1. Buka **Pengaturan**, ketuk **Umum**, lalu **Papan Ketik**.
+2. Ketuk **Papan Ketik** di bagian atas, lalu **Tambah Papan Ketik Baru…**
+3. Pilih **Tionghoa Sederhana** (Tiongkok daratan, Singapura) atau **Tionghoa Tradisional** (Taiwan, Hong Kong).
+4. Centang **Pinyin – QWERTY**. Centang juga **Tulisan Tangan** kalau ingin menggambar huruf. Ketuk **Selesai**.
+5. Ketuk kolom teks, lalu tahan tombol 🌐 atau emoji. Pilih keyboard Mandarin yang bernama 简体拼音.
+
+Keduanya boleh aktif bersamaan. Tahan 🌐 untuk berpindah.
 
 ## Kalau ada masalah
 

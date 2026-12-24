@@ -1,15 +1,16 @@
 ---
 title: Cách cài bàn phím tiếng Trung trên Android
 seo: Cách cài bàn phím tiếng Trung trên Android, Samsung (Pinyin)
-desc: Cài bàn phím tiếng Trung Zhong trên điện thoại Android, Samsung, rồi gõ cả câu bằng Pinyin hoặc viết tay trong mọi ứng dụng. Có nghĩa tiếng Việt.
+desc: Hai cách cài bàn phím tiếng Trung trên Android: dùng Zhong gõ cả câu Pinyin có nghĩa tiếng Việt, hoặc Gboard và Bàn phím Samsung. Từng bước, dễ làm.
 card: Cài Zhong, bật lên và gõ trong mọi ứng dụng.
 lead: Bài này hướng dẫn cài Zhong, bàn phím tiếng Trung của chúng tôi cho Android. Bạn gõ cả câu bằng Pinyin, Zhong đoán từ tiếp theo và cho xem nghĩa tiếng Việt khi bạn chưa chắc.
 ---
 > **Tóm tắt:** cài **Zhong** từ Google Play, mở ứng dụng và bật khi được hỏi. Sau đó chạm vào ô nhập chữ, bấm biểu tượng bàn phím ở cuối màn hình và chọn Zhong.
+> Muốn dùng Gboard hoặc Bàn phím Samsung? [Xem lựa chọn 2 bên dưới](#lua-chon-2-ban-phim-co-san-tren-dien-thoai).
 
 [[cta:zhong]]
 
-## Các bước bật bàn phím
+## Lựa chọn 1: Zhong, từng bước
 
 1. Cài **Zhong** từ Google Play và mở ứng dụng. Ứng dụng miễn phí.
 2. Bật **Zhong** khi ứng dụng hỏi. Bạn cũng có thể vào **Cài đặt › Hệ thống › Bàn phím › Bàn phím ảo**. Trên máy Samsung, vào **Cài đặt › Quản lý chung** rồi mở danh sách bàn phím.
@@ -41,6 +42,28 @@ Nhiều từ tiếng Trung đọc giống nhau. Bấm **⌄** để xem mọi l�
 [[shot:4|Vẽ chữ 学, Zhong nhận ra ngay.]]
 
 Bản trả phí Zhong Pro có thêm dịch cả câu và kiểm tra ngữ pháp bằng AI chạy ngay trên máy.
+
+## Lựa chọn 2: bàn phím có sẵn trên điện thoại
+
+Gboard và Bàn phím Samsung cũng gõ được tiếng Trung. Chúng chỉ hiện chữ Hán, không có Pinyin hay nghĩa, nên hợp với người đã đọc tốt tiếng Trung. Chúng gõ được cả chữ phồn thể, điều Zhong chưa làm được.
+
+### Gboard (Pixel và đa số điện thoại)
+
+1. Mở một ứng dụng có thể gõ chữ và bấm vào ô nhập.
+2. Bấm biểu tượng **⚙ Cài đặt** phía trên bàn phím.
+3. Chọn **Ngôn ngữ**, rồi **Thêm bàn phím**.
+4. Chọn **Tiếng Trung (Giản thể)** hoặc **Tiếng Trung (Phồn thể)**.
+5. Chọn kiểu gõ, ví dụ **Pinyin** hoặc **Viết tay**, rồi bấm **Xong**.
+
+**Để chuyển:** giữ phím cách rồi chọn ngôn ngữ.
+
+### Bàn phím Samsung (điện thoại Galaxy)
+
+1. Mở **Cài đặt › Quản lý chung › Cài đặt Bàn phím Samsung**.
+2. Chọn **Ngôn ngữ và loại**, rồi **Quản lý ngôn ngữ nhập**.
+3. Tìm tiếng Trung trong danh sách, bấm biểu tượng tải về, rồi bật lên.
+
+**Để chuyển:** bấm phím quả địa cầu trên bàn phím.
 
 ## Khi gặp trục trặc
 

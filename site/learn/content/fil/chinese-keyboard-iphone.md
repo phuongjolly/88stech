@@ -1,15 +1,16 @@
 ---
 title: Paano magdagdag ng Chinese keyboard sa iPhone at iPad
 seo: Paano Magdagdag ng Chinese Keyboard sa iPhone at iPad
-desc: I-set up ang Zhong Chinese keyboard sa iPhone o iPad sa loob ng isang minuto. Mag-type ng buong pangungusap sa Pinyin, unang letra lang, o isulat sa kamay.
+desc: Dalawang paraan para magdagdag ng Chinese keyboard sa iPhone o iPad: Zhong, buong pangungusap sa Pinyin na may meaning, o ang keyboard ng Apple. May larawan.
 card: I-install ang Zhong, i-on, i-type ang unang pangungusap.
 lead: Ise-set up ng guide na ito ang Zhong, ang Chinese keyboard namin para sa iPhone at iPad. Sapat ang bilis nito para sa buong araw ng messages sa trabaho, at ipinapakita nito ang meaning kapag hindi ka sigurado. Mga isang minuto lang.
 ---
 > **Maikling sagot:** i-install ang **Zhong** mula sa App Store, buksan ito, i-tap ang **Open Settings › Keyboards** at i-on ang **Zhong**. Pagkatapos, sa kahit anong app, pindutin nang matagal ang 🌐 at piliin ang Zhong.
+> Mas gusto ang keyboard na kasama ng Apple? [Tingnan ang option 2 sa ibaba](#option-2-ang-keyboard-na-nasa-iphone-mo-na).
 
 [[cta:zhong]]
 
-## I-on ito, hakbang-hakbang
+## Option 1: Zhong, hakbang-hakbang
 
 1. I-install ang **Zhong** at buksan. Libre ito at kailangan ng iOS 16 o mas bago. Nasa English ang app.
 2. Subukan muna sa loob ng app: i-type ang `nihao` at i-tap ang 你好.
@@ -59,6 +60,18 @@ Ang `shijian` ay puwedeng 时间 (oras), 事件 (pangyayari) o 实践 (pagsasaga
 Hindi. Gumagana nang wala nito ang pag-type, meanings, lookup, handwriting at grammar check. Kailangan lang ito para sa sentence translation, na bahagi ng bayad na Zhong Pro sa iOS 26, at sa pag-vibrate ng keys.
 
 Ipinapakita ng iOS ang parehong babala sa bawat keyboard na idinadagdag mo. Walang server ang Zhong: nananatili sa iPhone mo ang tina-type mo. Wala rin itong natututunan sa mga field ng email, phone, code o password.
+
+## Option 2: ang keyboard na nasa iPhone mo na
+
+May kasama nang Chinese keyboard mula sa Apple ang iPhone at iPad. Characters lang ang ipinapakita nito, walang Pinyin o meaning, kaya bagay ito sa mahusay nang magbasa ng Chinese. Nakakasulat din ito ng Traditional characters, na hindi kaya ng Zhong.
+
+1. Buksan ang **Settings**, i-tap ang **General**, saka **Keyboard**.
+2. I-tap ang **Keyboards** sa itaas, saka **Add New Keyboard…**
+3. Piliin ang **Chinese, Simplified** (mainland China, Singapore) o **Chinese, Traditional** (Taiwan, Hong Kong).
+4. I-check ang **Pinyin – QWERTY**. I-check din ang **Handwriting** kung gusto mong iguhit ang characters. I-tap ang **Done**.
+5. I-tap ang text field, saka pindutin nang matagal ang 🌐 o emoji key. Piliin ang Chinese keyboard, na 简体拼音 ang pangalan.
+
+Puwedeng naka-on ang dalawa. Pindutin nang matagal ang 🌐 para lumipat.
 
 ## Kung may hindi gumana
 

@@ -1,15 +1,16 @@
 ---
 title: How to set up a Chinese keyboard on Android
 seo: Chinese Keyboard for Android: Set Up Pinyin with Zhong
-desc: Set up the Zhong Chinese keyboard on any Android phone, then type whole Pinyin sentences or draw characters in every app. Clear steps, tips and fixes.
+desc: Two ways to add a Chinese keyboard on Android: Zhong, for whole Pinyin sentences with meanings, or Gboard and Samsung Keyboard. Clear steps, tips and fixes.
 card: Install Zhong, turn it on and type in every app.
 lead: This guide sets up Zhong, our Chinese keyboard for Android. You type whole sentences in Pinyin, it predicts the next word, and it shows the meaning when you are not sure.
 ---
 > **Quick answer:** install **Zhong** from Google Play, open it and turn it on when it asks. Then tap any text field, tap the keyboard icon at the bottom of the screen and choose Zhong.
+> Prefer Gboard or Samsung Keyboard? [See option 2 below](#option-2-the-keyboard-already-on-your-phone).
 
 [[cta:zhong]]
 
-## Turn it on, step by step
+## Option 1: Zhong, step by step
 
 1. Install **Zhong** from Google Play and open it. It is free.
 2. Turn on **Zhong** when the app asks. You can also do it in **Settings › System › Keyboard › On-screen keyboard**. On Samsung phones it is **Settings › General management › Keyboard list and default**.
@@ -41,6 +42,28 @@ Many Chinese words sound alike. Tap **⌄** to see every option with its Pinyin 
 [[shot:4|Draw 学 and Zhong finds it.]]
 
 The paid Zhong Pro adds sentence translation and an AI grammar check that runs on the phone.
+
+## Option 2: the keyboard already on your phone
+
+Gboard and Samsung Keyboard can type Chinese too. They show characters only, without Pinyin or meanings, so they suit people who already read Chinese well. They can also write Traditional characters, which Zhong can't.
+
+### Gboard (Pixel and most phones)
+
+1. Open any app where you can write and tap the text field.
+2. Tap the **⚙ Settings** icon above the keys.
+3. Tap **Languages**, then **Add keyboard**.
+4. Choose **Chinese (Simplified)** or **Chinese (Traditional)**.
+5. Pick a layout, such as **Pinyin** or **Handwriting**, and tap **Done**.
+
+**To switch:** touch and hold the space bar and choose the language.
+
+### Samsung Keyboard (Galaxy phones)
+
+1. Open **Settings › General management › Samsung Keyboard settings**.
+2. Tap **Languages and types**, then **Manage input languages**.
+3. Find Chinese in the list, tap the download icon, then turn its switch on.
+
+**To switch:** tap the globe key on the keyboard.
 
 ## If something is not working
 

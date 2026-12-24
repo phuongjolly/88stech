@@ -1,15 +1,16 @@
 ---
 title: Cara tambah papan kekunci Cina di iPhone dan iPad
 seo: Cara Tambah Papan Kekunci Cina di iPhone & iPad (Pinyin)
-desc: Pasang papan kekunci Cina Zhong di iPhone atau iPad dalam seminit, kemudian taip ayat penuh dalam Pinyin, huruf pertama sahaja atau tulis tangan di mana-mana.
+desc: Dua cara tambah papan kekunci Cina di iPhone atau iPad: Zhong, untuk ayat Pinyin penuh dengan maksud, atau papan kekunci sedia ada Apple. Dengan gambar.
 card: Pasang Zhong, hidupkan, taip ayat pertama anda.
 lead: Panduan ini memasang Zhong, papan kekunci Cina kami untuk iPhone dan iPad. Ia cukup pantas untuk mesej kerja sepanjang hari, dan menunjukkan maksud apabila anda tidak pasti. Ambil masa kira-kira seminit.
 ---
 > **Jawapan ringkas:** pasang **Zhong** dari App Store, buka aplikasinya, ketik **Open Settings › Papan Kekunci** dan hidupkan **Zhong**. Kemudian dalam mana-mana aplikasi, tahan 🌐 dan pilih Zhong.
+> Lebih suka papan kekunci sedia ada Apple? [Lihat pilihan 2 di bawah](#pilihan-2-papan-kekunci-yang-sedia-ada-di-iphone).
 
 [[cta:zhong]]
 
-## Hidupkan langkah demi langkah
+## Pilihan 1: Zhong, langkah demi langkah
 
 1. Pasang **Zhong** dan buka. Ia percuma dan memerlukan iOS 16 atau lebih baharu. Aplikasinya dalam bahasa Inggeris.
 2. Cuba dahulu di dalam aplikasi: taip `nihao` dan ketik 你好.
@@ -59,6 +60,18 @@ Kekunci **中** bertukar kepada huruf Latin dan kembali semula.
 Tidak. Menaip, maksud, semakan perkataan, tulisan tangan dan semakan tatabahasa semuanya berfungsi tanpanya. Ia hanya perlu untuk terjemahan ayat, ciri Zhong Pro (berbayar) pada iOS 26, dan untuk getaran kekunci.
 
 iOS memaparkan amaran yang sama untuk setiap papan kekunci yang anda tambah. Zhong tiada pelayan: apa yang anda taip kekal di iPhone anda. Ia juga tidak belajar apa-apa dalam medan e-mel, telefon, kod atau kata laluan.
+
+## Pilihan 2: papan kekunci yang sedia ada di iPhone
+
+iPhone dan iPad sudah ada papan kekunci Cina daripada Apple. Ia hanya menunjukkan aksara, tanpa Pinyin atau maksud, jadi ia sesuai untuk yang sudah lancar membaca bahasa Cina. Ia juga boleh menulis aksara tradisional, yang Zhong tidak boleh.
+
+1. Buka **Seting**, ketik **Umum**, kemudian **Papan Kekunci**.
+2. Ketik **Papan Kekunci** di bahagian atas, kemudian **Tambah Papan Kekunci Baharu…**
+3. Pilih **Cina Ringkas** (Malaysia, Singapura, tanah besar China) atau **Cina Tradisional** (Taiwan, Hong Kong).
+4. Tandakan **Pinyin – QWERTY**. Tandakan juga **Tulisan Tangan** jika mahu melukis aksara. Ketik **Selesai**.
+5. Ketik medan teks, kemudian tekan lama kekunci 🌐 atau emoji. Pilih papan kekunci Cina yang bernama 简体拼音.
+
+Anda boleh menghidupkan kedua-duanya. Tahan 🌐 untuk bertukar.
 
 ## Jika ada yang tidak menjadi
 

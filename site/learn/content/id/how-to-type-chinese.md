@@ -43,6 +43,26 @@ KeyIn untuk Windows masih versi awal, untuk Windows 10 dan 11 64-bit.
 
 Di kedua sistem, ketik Pinyin lalu tekan spasi untuk saran pertama, atau `1` sampai `9` untuk yang lain. Kalau KeyIn salah menebak bahasa, tekan `Tab`. Kalau kamu tidak menulis bahasa Vietnam, matikan di pengaturan KeyIn.
 
+## Keyboard bawaan Windows dan Mac
+
+Windows dan macOS sudah punya keyboard Mandarin sendiri. Pakai itu kalau KeyIn belum bisa berjalan di komputermu.
+
+### Windows 11 dan 10
+
+1. Buka **Pengaturan › Waktu & bahasa › Bahasa & wilayah** (**Bahasa** di Windows 10).
+2. Klik **Tambahkan bahasa** dan pilih **Tionghoa (Sederhana, Tiongkok)**. Bahasa tampilan boleh tidak dicentang.
+3. Tekan `Win` + `Spasi` untuk beralih ke Microsoft Pinyin.
+4. Tekan `Shift` untuk berpindah antara Mandarin dan huruf Latin saat mengetik.
+
+### Mac
+
+1. Buka **Pengaturan Sistem › Papan Ketik**.
+2. Di samping **Input Teks**, klik **Edit**, lalu **+**.
+3. Pilih **Tionghoa Sederhana › Pinyin – Sederhana** dan klik **Tambah**.
+4. Beralih dengan `Control` + `Spasi` atau tombol 🌐.
+
+Di HP, keyboard bawaan ada di pilihan 2 pada panduan [iPhone](key:chinese-keyboard-iphone) dan [Android](key:chinese-keyboard-android).
+
 ## Di komputer orang lain
 
 Pakai [keyboard Mandarin online](key:chinese-keyboard). Berjalan di browser, tidak perlu dipasang, dan bisa menulis huruf Tradisional juga.

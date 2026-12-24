@@ -1,15 +1,16 @@
 ---
 title: How to set up a Chinese keyboard on iPhone and iPad
 seo: Chinese Keyboard for iPhone & iPad: Set Up Pinyin in a Minute
-desc: Set up the Zhong Chinese keyboard on iPhone or iPad, then type whole Pinyin sentences, first letters or handwriting in any app. Steps with pictures and fixes.
+desc: Two ways to add a Chinese keyboard on iPhone or iPad: Zhong, for whole Pinyin sentences with meanings, or the keyboard Apple built in. Steps with pictures and fixes.
 card: Install Zhong, turn it on and type your first sentence.
 lead: This guide sets up Zhong, our Chinese keyboard for iPhone and iPad. It is quick enough for a full day of work messages, and it shows what words mean when you are not sure. Setup takes about a minute.
 ---
 > **Quick answer:** install **Zhong** from the App Store, open it, tap **Open Settings › Keyboards** and turn on **Zhong**. Then hold 🌐 in any app and choose Zhong.
+> Prefer the keyboard Apple built in? [See option 2 below](#option-2-the-keyboard-already-on-your-iphone).
 
 [[cta:zhong]]
 
-## Turn it on, step by step
+## Option 1: Zhong, step by step
 
 1. Install **Zhong** and open it. It is free and needs iOS 16 or later.
 2. Try it inside the app first: type `nihao` and tap 你好.
@@ -59,6 +60,18 @@ The **中** key switches to English letters and back.
 No. Typing, meanings, lookup, handwriting and the grammar check all work without it. You need it only for sentence translation, which is part of the paid Zhong Pro and runs on iOS 26, and for key vibration.
 
 iOS shows the same warning for every keyboard you add. Zhong has no servers: what you type stays on your iPhone. It does not learn from email, phone number, code or password fields.
+
+## Option 2: the keyboard already on your iPhone
+
+Apple includes a Chinese keyboard with every iPhone and iPad. It shows characters only, without Pinyin or meanings, so it suits people who already read Chinese well. It can also write Traditional characters, which Zhong can't.
+
+1. Open **Settings**, tap **General**, then **Keyboard**.
+2. Tap **Keyboards** at the top, then **Add New Keyboard…**
+3. Choose **Chinese, Simplified** (mainland China, Singapore) or **Chinese, Traditional** (Taiwan, Hong Kong).
+4. Tick **Pinyin – QWERTY**. Tick **Handwriting** too if you want to draw characters. Tap **Done**.
+5. Tap any text field, then touch and hold the 🌐 or emoji key. Choose the Chinese keyboard, shown as 简体拼音.
+
+You can keep both turned on. Hold 🌐 to go from one to the other.
 
 ## If something is not working
 

@@ -43,6 +43,26 @@ KeyIn untuk Windows ialah versi awal untuk Windows 10 dan 11 64-bit.
 
 Pada kedua-duanya, taip Pinyin, kemudian tekan ruang untuk cadangan pertama atau `1` hingga `9` untuk yang lain. Jika KeyIn tersilap bahasa sesuatu perkataan, tekan `Tab`. Jika anda tidak menulis bahasa Vietnam, matikannya dalam tetapan KeyIn.
 
+## Papan kekunci yang sedia ada di Windows dan Mac
+
+Windows dan macOS mempunyai papan kekunci Cina sendiri. Gunakannya jika KeyIn belum boleh berjalan di komputer anda.
+
+### Windows 11 dan 10
+
+1. Buka **Settings › Time & language › Language & region** (**Language** dalam Windows 10).
+2. Klik **Add a language** dan pilih **Chinese (Simplified, China)**. Bahasa paparan boleh dibiarkan tidak bertanda.
+3. Tekan `Win` + `Space` untuk bertukar kepada Microsoft Pinyin.
+4. Tekan `Shift` untuk berselang antara bahasa Cina dan huruf Latin semasa menaip.
+
+### Mac
+
+1. Buka **System Settings › Keyboard**.
+2. Di sebelah **Text Input**, klik **Edit**, kemudian **+**.
+3. Pilih **Chinese, Simplified › Pinyin – Simplified** dan klik **Add**.
+4. Bertukar dengan `Control` + `Space` atau kekunci 🌐.
+
+Di telefon, papan kekunci sedia ada ialah pilihan 2 dalam panduan [iPhone](key:chinese-keyboard-iphone) dan [Android](key:chinese-keyboard-android).
+
 ## Di komputer yang bukan milik anda
 
 Gunakan [papan kekunci Cina dalam talian](key:chinese-keyboard). Ia berjalan dalam pelayar tanpa pemasangan, dan boleh menulis aksara tradisional juga.
